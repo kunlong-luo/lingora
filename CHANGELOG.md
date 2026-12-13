@@ -61,3 +61,8 @@
 ## 2026-12-13 — EDU-01 companion conversion
 - Added six English-only EN-001–006 companion drafts; 36 historical note sentences preserved, 18 grammar patterns and 36 substitutions. Visual extract limitations recorded separately.
 - Adopted owner-requested one-task-per-session handoff; EDU-01 draft scope complete, EDU-02 next. No dictionary/PDF/audio acceptance claimed.
+
+## 2026-12-13 — EDU-02 companion drafts
+- Added eight English-only speaking/IPA drafts EN-013–020; 48/48 source sentences matched exactly, 48 IPA and speech annotations, 24 grammar patterns and 48 substitutions.
+- Checked all eight Git blobs, exact byte sizes, SHA-256 and source IDs. Twenty draft scenes EN-001–020 now complete; no legacy assets changed.
+- EDU-02 DONE at draft scope; EDU-03 next for linguistic review and two companion PDFs. No new PDF or audio acceptance claimed.

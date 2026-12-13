@@ -46,3 +46,20 @@ Piper candidate: five MP3s, artifact 16663943834, expires 2027-01-12 UTC. See [n
 Six new derived speaking/IPA Markdown drafts EN-007–012 in companion directories; source blob IDs in each file. Not legacy notes or final companion PDFs. Pinned Piper rerun 49115078996 succeeded; artifact metadata ID 16676975678 observed, not independently downloaded. Existing verified candidate remains prior artifact 16663943834.
 
 EDU-01: six derived English-only Markdown drafts EN-001–006, in Volume 01 companion paths; source blob IDs and verification in [handoff](handoffs/EDU-01.md). Twelve drafts EN-001–012 total. No new PDFs or binary assets; old notes preserved.
+
+## EDU-02 derived companion drafts
+
+Eight new UTF-8 Markdown drafts, all in `volumes/volume-02-transport-and-travel/companion/`. Derived from the same-ID legacy visual text extracts in Git; source blob IDs recorded in each draft. Original assets unchanged; original English teaching content retained, no new licence asserted. Status: source and structural QA passed, full dictionary and print QA pending. SHA-256 calculated from retrieved UTF-8 Git blob content, byte counts matched Git tree sizes.
+
+| Path | Bytes | SHA-256 | Git blob |
+|---|---:|---|---|
+| EN-013_Speaking-IPA.md | 2573 | 9aba879bfdc9e8d3d76b8821ab858055decbffd5433fd66c8c449d976e6d89e8 | d398701cdbe6c97a52230d86d203aff409f29a0d |
+| EN-014_Speaking-IPA.md | 2547 | 43cffec502b0f04f0fffb6a8da2501854f6289ab5da4b56844ab8190f0157b29 | b4f09a756fd2216cfa6fe7c591d04453504e9035 |
+| EN-015_Speaking-IPA.md | 2466 | 4af84807abf9ed80caa890c062e1fa32a9f2ab95e4c3532ae4abaeb2f371eeb6 | 5efe6263ffd06c903a6ab51599f3ba9edf52c80e |
+| EN-016_Speaking-IPA.md | 2571 | 300b49e65f751010941f49b60776aa674912bcb9b9bb4914907fedffcf317d45 | b6e63ed483305c15e5cfcbff7027735acba109bb |
+| EN-017_Speaking-IPA.md | 2374 | 6b55b5cdc5737002a1b25545b353316973b5f84d6ebed0940422056df40187af | 8762aa0b9a679bb34c2ed1b130fb52c4cb23834d |
+| EN-018_Speaking-IPA.md | 2469 | 922dfdd0fce2f67fc62bda3673fc04a1d9a526489e8efe1cad69a6addb553f2b | 85b5800ec76f34c702339301dfb121468b3f7385 |
+| EN-019_Speaking-IPA.md | 2592 | 1ac228fee432dfcffd27ae2478f292a1a549a64ca1c4a3979f2ed2672bf8f65e | b6731d5952ac083e7b6d36aff5f3cef8ba30b8b2 |
+| EN-020_Speaking-IPA.md | 2422 | 41cd5f2076b30c4430776a674b43062bd3d3f2e0fe380acd9eba8f145aeae19c | 0bd16aea88fa86139e348cd8b1da5e1833a307e0 |
+
+20 draft companions EN-001–020; no new PDFs, audio or other binary assets. See [EDU-02 handoff](handoffs/EDU-02.md).
