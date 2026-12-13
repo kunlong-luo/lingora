@@ -73,7 +73,8 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 - [x] Verify three ten-page visual PDFs and ten-page Volume 03 companion page IDs and sizes.
 - [x] Recover portable v1 renderer and preflight tool; exact render parity for EN-028–030.
 - [ ] Extend structured sources to EN-001–027; validate subsequent scene generations.
-- [ ] Persist rebuilt visual PDFs / automate GitHub-based PDF build; direct large PDF batch timed out.
+- [x] Commit GitHub Actions visual build workflow (workflow file present; no run observed yet).
+- [ ] Verify first remote build and artifact contents; persist final print releases. Direct large PDF batch timed out.
 - [ ] Evaluate EN-021 audio demo for British accent, clarity and connected speech; approve voice before batch audio generation.
 - [ ] Generate Volume 03 audio, then backfill Volume 01–02 companion materials and audio.
 - [ ] Continue Volume 04 EN-031–040, then Volumes 05–06.

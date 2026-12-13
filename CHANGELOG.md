@@ -19,3 +19,5 @@
 - Rechecked 30 legacy page geometries. Volumes 02–03 pass 0.15 pt; Volume 01 passes 0.25 pt legacy tolerance due to EN-005 title positions.
 - Large rebuilt PDF batch timed out; no rebuilt visual PDF or full legacy ZIP is claimed remotely present.
 - Added owner-required direct GitHub delivery policy and documented outstanding work.
+
+- Added GitHub Actions visual build workflow, triggered by scene/source changes or manual dispatch, with preflight and 30-day artifact storage. First remote run was not yet observed at verification.

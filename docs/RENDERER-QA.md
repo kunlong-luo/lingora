@@ -33,3 +33,6 @@ Volume 02 and Volume 03: all 20 pages passed at 0.15 pt. Volume 01: 9 of 10 page
 - Check anchor semantics, leader crossings, actual page readability and IPA independently.
 - Complete original visual PDF and remaining photo uploads; keep large generated outputs out of repeated Git history.
 - Automate remote build/artifact generation and verify real workflow results before claiming success.
+
+## Remote build follow-up
+The GitHub Actions workflow is committed and configured to build all structured scene sources, preflight them and upload PDF previews. The run listing for its initial commit returned zero runs when checked; remote execution and output remain unverified. Local render parity above remains valid.

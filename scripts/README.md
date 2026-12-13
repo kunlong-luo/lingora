@@ -12,3 +12,6 @@ python scripts/check_layout.py build/EN-030.pdf --start 30
 EN-028 and EN-029 work in the same way. To perform exact comparison with a local copy of the polished legacy volume, add `--reference /path/to/volume-03.pdf --reference-page 10` to the check command. Use reference pages 8 and 9 for EN-028 and EN-029. Rebuilding may change PDF metadata or file bytes; rendered pixel parity was demonstrated with the local fonts and pinned dependencies, not guaranteed across systems.
 
 The renderer checks section counts, unique vocabulary, IPA delimiter syntax, coordinate ranges, photo dimensions, text widths and label/number-box collisions. The preflight checks page count, scene ID, image dimensions/frame, heading positions and text safe area. Visual inspection remains mandatory. Neither script is an automatic language or object recogniser. No audio generator is implemented yet.
+
+## GitHub build
+The workflow `.github/workflows/visual-build.yml` builds every structured JSON scene against its committed original photo, runs preflight, and uploads PDF previews as a 30-day `lingora-visual-previews` Actions artifact. It is configured for main-branch source changes and manual dispatch. The workflow is committed; a remote run and artifact have not yet been verified. Artifacts are previews, not durable final Releases.
