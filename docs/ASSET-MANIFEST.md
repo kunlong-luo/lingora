@@ -1,4 +1,4 @@
-# Asset manifest — 2026-12-12
+# Asset manifest — 2026-12-13
 
 Status is per actual Git path, not conversation history. All source photos were recovered locally in the verified archive; remaining binary import is in progress. See [legacy recovery](LEGACY-RECOVERY.md) and [renderer QA](RENDERER-QA.md).
 
@@ -39,4 +39,6 @@ See [remote build QA](REMOTE-BUILD-QA.md) for exact ZIP and member PDF hashes, e
 ## Audio source scripts
 Volume 03 `audio/track-scripts.json`: 10 scene drafts and 50 planned tracks; source blob IDs and counts verified. No new audio files accepted. See [audio script QA](AUDIO-SCRIPT-QA.md).
 
-EN-021 offline candidate: five local generated MP3s and manifest, hashes in [audio pilot QA](AUDIO-PILOT-QA.md). Remote temporary artifact 16650664092 independently verified; neural pilot configured but unverified. Not durable Git binary imports or approved audio.
+EN-021 offline candidate: five local generated MP3s and manifest, hashes in [audio pilot QA](AUDIO-PILOT-QA.md). Remote temporary artifact 16650664092 independently verified; neural candidate artifact 16663943834 independently verified. Not durable Git binary imports or approved audio.
+
+Piper candidate: five MP3s, artifact 16663943834, expires 2027-01-12 UTC. See [neural QA](NEURAL-AUDIO-PILOT.md) for exact hashes, provenance and technical checks. Five track roles, two engine variants; 0 approved. No new durable Git binaries.

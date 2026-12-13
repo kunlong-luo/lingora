@@ -43,3 +43,8 @@
 - Downloaded and verified the five eSpeak MP3s, ZIP digest and all 94 timeline entries.
 - Selected Piper 1.9.0 with Cori British voice; added optional neural backend, provenance checks and separate pilot workflow.
 - Local neural dependencies unavailable; actual neural generation and listening remain open.
+
+## 2026-12-13 — Neural pilot technical verification
+- Verified successful Piper run, downloaded five MP3s and checked archive/file hashes, decoding, 94 contiguous speech/pause segments, silence and peak levels.
+- Recorded voice revision and model/config/card checksums; pinned these in the neural workflow (new run not yet verified).
+- Added complete EN-021 listening checklist. No actual listening or formal audio acceptance claimed; no additional legacy assets imported.

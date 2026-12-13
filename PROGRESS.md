@@ -1,4 +1,4 @@
-# Progress — 2026-12-12
+# Progress — 2026-12-13
 
 Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/300 (one existing demo); QR: 0/60. All 30 visual text extracts and seven notes are in Git. Remote binary import: 3/30 original photos, Volume 03 original companion PDF, and EN-021 audio demo. Structured visual sources: 3/60 (EN-028–030). The three full-volume visual PDFs remain locally recovered, not remotely imported. Geometry QA is distinct from linguistic and physical-print QA; see docs/RENDERER-QA.md.
 
@@ -24,7 +24,7 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 | EN-018 | Taxi | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-019 | Car interior | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-020 | City street | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-021 | Fast-food restaurant | Reported produced | Reported produced | Demo + 5 remote-verified candidates; listening pending | Text + audio demo + companion PDF |
+| EN-021 | Fast-food restaurant | Reported produced | Reported produced | Demo + 5 eSpeak / 5 Piper candidates; listening pending | Text + audio demo + companion PDF |
 | EN-022 | Chinese restaurant | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
 | EN-023 | Western restaurant | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
 | EN-024 | Coffee shop | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
@@ -66,7 +66,7 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 | EN-060 | Dinner with friends | Planned | Planned | Pending | Not started |
 
 ## Audio preparation
-Volume 03 draft scripts: 10/10 scenes, 50 planned tracks, five locally generated and remotely verified technical candidate MP3s (EN-021), zero approved tracks. See [audio script QA](docs/AUDIO-SCRIPT-QA.md).
+Volume 03 draft scripts: 10/10 scenes, 50 planned tracks, five distinct EN-021 track roles built with two engines (10 remote-verified candidate MP3 files), zero approved tracks. See [audio script QA](docs/AUDIO-SCRIPT-QA.md).
 
 ## Next tasks
 - [x] Recover and hash the three visual PDFs, Volume 03 companion and notes, 30 original photos, audio pilot and four historical scripts locally.
@@ -84,10 +84,14 @@ Volume 03 draft scripts: 10/10 scenes, 50 planned tracks, five locally generated
 - [x] Generate five EN-021 technical candidate tracks and check MP3 format, duration and decode.
 - [x] Verify remote eSpeak workflow and downloaded audio artifact.
 - [x] Select neural voice candidate and add pilot-only backend/workflow.
-- [ ] Verify neural pilot generation, download and listening QA.
+- [x] Verify neural pilot generation, actual download, MP3 decoding and signal/timing QA.
+- [x] Pin candidate model revision and recorded hashes in workflow; prepare listening review.
+- [ ] Verify pinned workflow run and obtain actual listening approval of all five Piper tracks.
 - [ ] Batch remaining Volume 03 audio only after pilot approval; backfill Volume 01–02 companions and audio.
 - [ ] Continue Volume 04 EN-031–040, then Volumes 05–06.
 
 First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515): build, preflight and artifact upload succeeded. Artifact `lingora-visual-previews` (ID 16650508732) downloaded and independently verified; ZIP SHA-256 and CRC matched, exactly three single-page A4 landscape PDFs (EN-028–030) rendered successfully. See [remote build QA](docs/REMOTE-BUILD-QA.md) for checksums and limits.
 
 Candidate details: [audio pilot QA](docs/AUDIO-PILOT-QA.md). Formal accepted audio remains 0/300.
+
+Piper candidate: [run 49086540681](https://github.com/kunlong-luo/lingora/actions/runs/49086540681), five verified tracks, 94 utterances; [technical QA](docs/NEURAL-AUDIO-PILOT.md) and [listening checklist](docs/EN-021-LISTENING-REVIEW.md). Do not count engine variants as additional curriculum tracks.

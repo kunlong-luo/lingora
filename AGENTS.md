@@ -29,3 +29,5 @@ Volume 03 draft audio scripts now exist; read [audio script QA](docs/AUDIO-SCRIP
 EN-021 has a reproducible offline synthetic pilot and technical QA. Read [audio pilot QA](docs/AUDIO-PILOT-QA.md); verify the remote audio artifact and select a natural en-GB voice before batch synthesis. Never count the robotic candidate as accepted audio.
 
 Remote eSpeak artifact verified. Next read [neural pilot plan](docs/NEURAL-AUDIO-PILOT.md) and verify the Piper workflow's actual output before listening approval. No need to repeat the baseline download.
+
+Neural pilot generation and independent technical QA now passed; do not repeat the initial download unless checking a new build. Review docs/EN-021-LISTENING-REVIEW.md for actual auditory acceptance; model revision/checksums are pinned. While listening approval is pending, advance independent companion/source recovery tasks rather than batch unapproved audio.

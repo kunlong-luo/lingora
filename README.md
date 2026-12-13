@@ -28,4 +28,4 @@ Volume 03 now has draft [audio track scripts](volumes/volume-03-shopping-and-din
 
 The first five EN-021 offline audio candidates have been generated locally and technically checked. See [audio candidate QA](docs/AUDIO-PILOT-QA.md); the synthetic baseline is not approved teaching audio.
 
-The five offline candidates are now verified in GitHub Actions. A separate [Piper neural candidate](docs/NEURAL-AUDIO-PILOT.md) is configured; actual synthesis and listening approval pending.
+The five offline candidates are now verified in GitHub Actions. A separate [Piper neural candidate](docs/NEURAL-AUDIO-PILOT.md) has produced five independently verified MP3s. [Listening review](docs/EN-021-LISTENING-REVIEW.md) is pending. Both engines cover the same five track roles, not ten accepted curriculum tracks.

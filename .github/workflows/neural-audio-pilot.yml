@@ -26,12 +26,18 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p models/cori
-          revision=$(curl --fail --silent --show-error --retry 3 https://huggingface.co/api/models/rhasspy/piper-voices | python -c 'import json,sys; print(json.load(sys.stdin)["sha"])')
+          revision=787e2bde51f316fdd6727dbe37b765f37c766413
           [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
           base="https://huggingface.co/rhasspy/piper-voices/resolve/$revision/en/en_GB/cori/medium"
           for f in en_GB-cori-medium.onnx en_GB-cori-medium.onnx.json MODEL_CARD; do
             curl --fail --location --retry 3 --output "models/cori/$f" "$base/$f"
           done
+          (cd models/cori && sha256sum --check <<'CHECKSUMS'
+          2e0a55e140de672aa19b182602b407607bd2e6c35fc6020c0b1516053c02e995  en_GB-cori-medium.onnx
+          7204f5ead17759278419129290e51ebb414f09f7ac6cd0e567532592956bbbac  en_GB-cori-medium.onnx.json
+          b1cdf93d1b0586941518677eb69c4ebd2db65573c57daeb7e45d3a658aae6cb8  MODEL_CARD
+          CHECKSUMS
+          )
           printf '%s\n' "$revision" > models/cori/revision.txt
       - name: Build five candidate tracks
         run: |
