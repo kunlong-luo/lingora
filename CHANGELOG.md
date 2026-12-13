@@ -38,3 +38,8 @@
 - Generated five EN-021 MP3s locally (94 utterances, about 322 seconds), verified format, timeline duration and full decoding.
 - Added pilot-only offline renderer, manifest generation and GitHub Actions artifact workflow.
 - Documented local checksums, synthetic limitations and natural-voice listening gate. No accepted audio or new original binary import claimed.
+
+## 2026-12-13 — Remote audio verification and neural candidate
+- Downloaded and verified the five eSpeak MP3s, ZIP digest and all 94 timeline entries.
+- Selected Piper 1.9.0 with Cori British voice; added optional neural backend, provenance checks and separate pilot workflow.
+- Local neural dependencies unavailable; actual neural generation and listening remain open.

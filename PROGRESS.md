@@ -24,7 +24,7 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 | EN-018 | Taxi | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-019 | Car interior | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-020 | City street | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-021 | Fast-food restaurant | Reported produced | Reported produced | Demo + 5 local candidates; listening pending | Text + audio demo + companion PDF |
+| EN-021 | Fast-food restaurant | Reported produced | Reported produced | Demo + 5 remote-verified candidates; listening pending | Text + audio demo + companion PDF |
 | EN-022 | Chinese restaurant | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
 | EN-023 | Western restaurant | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
 | EN-024 | Coffee shop | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
@@ -66,7 +66,7 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 | EN-060 | Dinner with friends | Planned | Planned | Pending | Not started |
 
 ## Audio preparation
-Volume 03 draft scripts: 10/10 scenes, 50 planned tracks, five locally generated technical candidate MP3s (EN-021), zero approved tracks. See [audio script QA](docs/AUDIO-SCRIPT-QA.md).
+Volume 03 draft scripts: 10/10 scenes, 50 planned tracks, five locally generated and remotely verified technical candidate MP3s (EN-021), zero approved tracks. See [audio script QA](docs/AUDIO-SCRIPT-QA.md).
 
 ## Next tasks
 - [x] Recover and hash the three visual PDFs, Volume 03 companion and notes, 30 original photos, audio pilot and four historical scripts locally.
@@ -82,7 +82,9 @@ Volume 03 draft scripts: 10/10 scenes, 50 planned tracks, five locally generated
 - [ ] Evaluate EN-021 audio demo for British accent, clarity and connected speech; approve voice before batch audio generation.
 - [x] Recover Volume 03 draft audio scripts for all ten scenes.
 - [x] Generate five EN-021 technical candidate tracks and check MP3 format, duration and decode.
-- [ ] Verify remote audio workflow and artifact; choose natural British voice and pass listening QA.
+- [x] Verify remote eSpeak workflow and downloaded audio artifact.
+- [x] Select neural voice candidate and add pilot-only backend/workflow.
+- [ ] Verify neural pilot generation, download and listening QA.
 - [ ] Batch remaining Volume 03 audio only after pilot approval; backfill Volume 01–02 companions and audio.
 - [ ] Continue Volume 04 EN-031–040, then Volumes 05–06.
 

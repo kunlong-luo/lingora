@@ -1,0 +1,45 @@
+name: Build EN-021 neural voice candidate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/neural-audio-pilot.yml'
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install candidate engine
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install piper-tts==1.9.0
+      - name: Fetch voice and provenance
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p models/cori
+          revision=$(curl --fail --silent --show-error --retry 3 https://huggingface.co/api/models/rhasspy/piper-voices | python -c 'import json,sys; print(json.load(sys.stdin)["sha"])')
+          [[ "$revision" =~ ^[0-9a-f]{40}$ ]]
+          base="https://huggingface.co/rhasspy/piper-voices/resolve/$revision/en/en_GB/cori/medium"
+          for f in en_GB-cori-medium.onnx en_GB-cori-medium.onnx.json MODEL_CARD; do
+            curl --fail --location --retry 3 --output "models/cori/$f" "$base/$f"
+          done
+          printf '%s\n' "$revision" > models/cori/revision.txt
+      - name: Build five candidate tracks
+        run: |
+          python scripts/render_audio.py volumes/volume-03-shopping-and-dining/audio/track-scripts.json --output build/neural/EN-021 --piper-model models/cori/en_GB-cori-medium.onnx
+          cp models/cori/revision.txt build/neural/EN-021/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lingora-EN-021-neural-candidate
+          path: build/neural/EN-021/
+          if-no-files-found: error
+          retention-days: 30

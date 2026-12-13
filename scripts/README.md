@@ -20,3 +20,5 @@ First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/r
 
 ## Offline audio pilot
 Install espeak and ffmpeg, then run `python3 scripts/render_audio.py volumes/volume-03-shopping-and-dining/audio/track-scripts.json --output build/audio/EN-021`. The provisional voice is robotic and not accepted; see [audio QA](../docs/AUDIO-PILOT-QA.md). The audio-pilot workflow uploads temporary candidates; verify the actual artifact before marking remote delivery complete.
+
+Optional neural candidate: install piper-tts==1.9.0, obtain the documented model/config/card, then pass --piper-model to the same EN-021 renderer. See [neural pilot plan](../docs/NEURAL-AUDIO-PILOT.md). Not approved or locally tested.

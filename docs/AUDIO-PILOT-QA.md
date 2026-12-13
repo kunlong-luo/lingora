@@ -24,3 +24,16 @@ The pilot-only CLI deliberately prevents bulk generation before approval. The Gi
 
 ## Acceptance gate
 Before batch production, select an appropriately licensed natural British English voice, record voice ID and version, regenerate the five pilot tracks, then listen to every utterance against the printed source and companion. Check clarity, stress, weak forms, linking, pace, no omissions, and adequate practice silence. Record per-track pass/fail and corrected versions. Formal accepted audio remains 0/300 until these checks pass. Do not publish QR links to temporary artifacts. No additional original photo or full-volume PDF has been recovered here.
+
+## Remote technical verification — 2026-12-13 UTC
+Run [49055685517](https://github.com/kunlong-luo/lingora/actions/runs/49055685517), job 150895073811: success. [Artifact 16650664092](https://github.com/kunlong-luo/lingora/actions/runs/49055685517/artifacts/16650664092), 812262 bytes, expires 2027-01-12 02:19:14 UTC. Downloaded ZIP SHA-256 independently matches GitHub: 426e58cf96e697d3b894bc51461c617e99caf5aadccfe90fd1e61525ac68ac72. CRC passed; exact membership five MP3s and manifest. Each MP3 hash/size matches manifest; each fully decoded with FFmpeg and probed as mono MP3 22050 Hz. All 94 timeline text/repeat/pause entries match earlier local pilot, and frame offsets are contiguous. This checks manifest alignment, not spoken phonemes. Remote encoder FFmpeg 8.0.1 differs from local 7.1.5; MP3 bytes differ. Independent ffprobe durations total 322.455510 s; manifest duration total 322.148753 s (individual differences under 0.08 s).
+ 
+| Track | SHA-256 (remote) |
+|---|---|
+| 01 | ae07ea0b90f4a0769d2cb74be5b4127baf61698a681c2c640d31406976a6d81b |
+| 02 | b7ca8c2f75a52aa06e6f04648b137c683d8ac2f553531f5aa52b3e92b57704e2 |
+| 03 | a236306ac9fd04865fec9efe93ae60ed492945685585b7ecc6f52e60bfe3502b |
+| 04 | dfa94206d356dad88cf48830af9904548da9f23e8f814b489989f31580b8c53c |
+| 05 | d7fcaf3cb5be98f8dc775a15284ddbde6a4c43d709737786b02216cd87bb57e6 |
+
+Temporary remote delivery verified, but no accepted audio or durable new MP3 import. See [neural pilot plan](NEURAL-AUDIO-PILOT.md).

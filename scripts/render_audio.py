@@ -17,7 +17,7 @@ def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def build(source, scene_id, out):
+def build(source, scene_id, out, model=None):
     data = json.loads(source.read_text(encoding='utf-8'))
     if data['language'] != 'en-GB':
         raise ValueError('Expected en-GB source')
@@ -30,9 +30,25 @@ def build(source, scene_id, out):
     out.mkdir(parents=True, exist_ok=True)
     report = {'scene_id': scene_id, 'status': 'synthetic-candidate-not-approved',
               'source_sha256': sha256(source), 'source_blob': scene['source_blob'],
-              'engine': run('espeak', '--version').decode().strip(),
+              'engine': run('espeak', '--version').decode().strip() if model is None else 'Piper',
               'encoder': run('ffmpeg', '-version').decode().splitlines()[0],
               'voice': 'en-gb', 'base_wpm': 165, 'tracks': []}
+    voice = None
+    if model is not None:
+        from importlib.metadata import version
+        from piper_tts import PiperVoice, SynthesisConfig
+        config = Path(str(model) + '.json')
+        card = model.parent / 'MODEL_CARD'
+        if model.name != 'en_GB-cori-medium.onnx':
+            raise ValueError('Only the documented British candidate is permitted')
+        provenance = card.read_text(encoding='utf-8')
+        if 'CC BY 4.0' not in provenance or 'hifi_tts_92' not in provenance or 'en-gb-x-rp' not in provenance:
+            raise ValueError('Unexpected voice provenance; review model card')
+        voice = PiperVoice.load(str(model))
+        report.update(engine='Piper ' + version('piper-tts'), voice=model.stem, base_wpm=None,
+                      model_sha256=sha256(model), config_sha256=sha256(config), model_card_sha256=sha256(card))
+        (out / 'MODEL_CARD').write_bytes(card.read_bytes())
+        (out / 'ATTRIBUTION.txt').write_text('Synthetic speech using Piper en_GB-cori-medium, based on Cori Samuel recordings and Hi-Fi Multi-Speaker English TTS Dataset (NVIDIA Corporation), CC BY 4.0: https://www.openslr.org/109/ ; https://creativecommons.org/licenses/by/4.0/ . Audio generated and assembled by Lingora. No endorsement implied.\n', encoding='utf-8')
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td)
         for profile in data['track_profiles']:
@@ -41,7 +57,11 @@ def build(source, scene_id, out):
             chunks, timeline, pos, format_ = [], [], 0, None
             for i, item in enumerate(items):
                 wav_path = tmp / 'utterance.wav'
-                run('espeak', '-v', 'en-gb', '-s', str(speed), '-w', str(wav_path), '--', item)
+                if voice is None:
+                    run('espeak', '-v', 'en-gb', '-s', str(speed), '-w', str(wav_path), '--', item)
+                else:
+                    with wave.open(str(wav_path), 'wb') as w:
+                        voice.synthesize_wav(item, w, syn_config=SynthesisConfig(length_scale=1.0 / profile['rate'], volume=0.8))
                 with wave.open(str(wav_path), 'rb') as w:
                     params = (w.getnchannels(), w.getsampwidth(), w.getframerate())
                     frames = w.getnframes()
@@ -72,7 +92,7 @@ def build(source, scene_id, out):
             run('ffmpeg', '-v', 'error', '-xerror', '-i', str(target), '-f', 'null', '-')
             report['tracks'].append({'file': target.name, 'bytes': target.stat().st_size,
                                      'sha256': sha256(target), 'duration_seconds': duration,
-                                     'sample_rate': rate, 'wpm': speed, 'profile': profile,
+                                     'sample_rate': rate, 'wpm': speed if voice is None else None, 'profile': profile,
                                      'utterances': len(timeline), 'timeline': timeline})
     (out / 'manifest.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return report
@@ -83,6 +103,7 @@ if __name__ == '__main__':
     p.add_argument('source', type=Path)
     p.add_argument('--scene', default='EN-021', choices=['EN-021'], help='Pilot only until listening acceptance')
     p.add_argument('--output', type=Path, required=True)
+    p.add_argument('--piper-model', type=Path, help='Optional unapproved neural voice candidate')
     a = p.parse_args()
-    for track in build(a.source, a.scene, a.output)['tracks']:
+    for track in build(a.source, a.scene, a.output, a.piper_model)['tracks']:
         print(track['file'], track['utterances'], track['duration_seconds'], track['sha256'])
