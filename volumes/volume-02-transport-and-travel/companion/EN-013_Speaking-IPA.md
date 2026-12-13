@@ -14,7 +14,7 @@ Source: [EN-013 visual text](../scenes/EN-013.txt). Source Git blob: `e67fb81fc2
    Weak to /tə/ before work; the is commonly /ði/ before a vowel.
 
 2. **There are several passengers in the carriage.**  
-   /ðeər ɑː ˈsevrəl ˈpæsɪndʒəz ɪn ðə ˈkærɪdʒ/  
+   /ðeər ɑː ˈsevrəl ˈpæsəndʒəz ɪn ðə ˈkærɪdʒ/  
    Natural speech: There‿are several PASSengers‿in the CARRiage.  
    Linking /r/ in there‿are; are may be weak /ə/. Link passengers‿in.
 
@@ -41,7 +41,7 @@ Source: [EN-013 visual text](../scenes/EN-013.txt). Source Git blob: `e67fb81fc2
 ## Grammar and substitution
 
 - **I | usually | take | the underground | to work.**  
-  Subject + frequency adverb + present simple + object + destination.  
+  Subject + frequency adverb + present-simple verb + object + destination.  
   Substitution: I usually take the bus to work. / We often take the underground to school.
 
 - **She | is looking | at her phone.**  

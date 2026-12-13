@@ -14,7 +14,7 @@ Source: [EN-016 visual text](../scenes/EN-016.txt). Source Git blob: `876ec4332a
    The is commonly /ði/ before airport; link airport‿is.
 
 2. **Passengers are queuing for check-in.**  
-   /ˈpæsɪndʒəz ɑː ˈkjuːɪŋ fɔː ˈtʃek ɪn/  
+   /ˈpæsəndʒəz ɑː ˈkjuːɪŋ fɔː ˈtʃek ɪn/  
    Natural speech: PASSengers‿are QUEUing for CHECK-in.  
    Link passengers‿are; weak are /ə/ and for /fə/ before a consonant.
 

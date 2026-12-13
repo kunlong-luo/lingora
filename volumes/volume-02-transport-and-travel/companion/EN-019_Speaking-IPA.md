@@ -24,7 +24,7 @@ Source: [EN-019 visual text](../scenes/EN-019.txt). Source Git blob: `660c027832
    Linking /r/ in there‿are; weak are /ə/; link holders‿in.
 
 4. **The passenger seat is on the right.**  
-   /ðə ˈpæsɪndʒə siːt ɪz ɒn ðə raɪt/  
+   /ðə ˈpæsəndʒə siːt ɪz ɒn ðə raɪt/  
    Natural speech: The PASSenger seat‿is‿on the RIGHT.  
    Link seat‿is‿on; weak the /ðə/.
 

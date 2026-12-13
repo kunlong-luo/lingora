@@ -29,7 +29,7 @@ Source: [EN-012 visual text](../scenes/EN-012.txt). Source Git blob: `1377dc0610
    Weak can /kən/; read is /riːd/ here.
 
 5. **Some passengers are boarding the train.**  
-   /sʌm ˈpæsɪndʒəz ɑː ˈbɔːdɪŋ ðə treɪn/  
+   /sʌm ˈpæsəndʒəz ɑː ˈbɔːdɪŋ ðə treɪn/  
    Natural speech: Some PASSengers‿are BOARDing the TRAIN.  
    Some /səm/ and are /ə/ are possible when unstressed.
 
