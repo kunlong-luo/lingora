@@ -32,9 +32,9 @@ Volume 02 and Volume 03: all 20 pages passed at 0.15 pt. Volume 01: 9 of 10 page
 - Recover structured sources for 27 other existing scenes; the current renderer is proven on three, not all thirty.
 - Check anchor semantics, leader crossings, actual page readability and IPA independently.
 - Complete original visual PDF and remaining photo uploads; keep large generated outputs out of repeated Git history.
-- Automate remote build/artifact generation and verify real workflow results before claiming success.
+- Publish durable final full-volume releases after complete source recovery and QA; initial remote preview build is verified.
 
 ## Remote build follow-up
-The GitHub Actions workflow is committed and configured to build all structured scene sources, preflight them and upload PDF previews. The run listing for its initial commit returned zero runs when checked; remote execution and output remain unverified. Local render parity above remains valid.
+The GitHub Actions workflow is committed and configured to build all structured scene sources, preflight them and upload PDF previews. The first run and downloaded output are now independently verified. Local render parity above remains valid.
 
-First remote run: [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515), observed status `completed`, conclusion `success` at handoff. Artifact contents have not yet been verified.
+First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515): build/preflight/upload succeeded; actual ZIP and all three PDF previews independently verified. Artifact expires 2027-01-12 UTC; not a final release. See [remote build QA](REMOTE-BUILD-QA.md).

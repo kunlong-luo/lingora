@@ -23,3 +23,8 @@
 - Added GitHub Actions visual build workflow, triggered by scene/source changes or manual dispatch, with preflight and 30-day artifact storage. First remote run was not yet observed at verification.
 
 - First remote run: [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515), observed status `completed`, conclusion `success` at handoff. Artifact contents have not yet been verified.
+
+## 2026-12-12 — First remote artifact verification
+- Verified successful job steps and downloaded the actual artifact ZIP; SHA-256, CRC, membership and all three PDF page renders checked.
+- Recorded individual PDF hashes, expiry, structural checks and outstanding acceptance limits in docs/REMOTE-BUILD-QA.md.
+- Updated progress and asset manifest to distinguish temporary previews from durable original and release assets.

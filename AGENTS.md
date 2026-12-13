@@ -20,3 +20,6 @@ Learner-facing print and companion pages: English only, British spelling and IPA
 - A direct binary transfer is now proven: transfer exact bytes, create a Git blob, check its SHA-1 against the locally calculated Git blob ID, include it in an atomic commit, and verify the main-branch path. Check SHA-256 in the asset manifest as well. Do not commit intermediate transport encodings.
 - Work in manageable batches; confirm each remote object exists before marking it uploaded. If an upload cannot be completed, retain the source and record the precise blocker; do not falsely claim a Release, ask the owner to perform routine uploads, or mark a missing binary complete.
 - New visual scene production uses scripts/render_scene.py and scripts/check_layout.py. Read docs/RENDERER-QA.md for measured coordinates, regression evidence and the limits of the recovered template.
+
+## Latest verified handoff
+Read [remote build QA](docs/REMOTE-BUILD-QA.md): first remote preview artifact EN-028–030 is verified. Next priority is recovering/importing remaining original assets and structured sources; do not repeat initial artifact verification unless a new build needs it. Temporary artifacts do not count as durable releases.

@@ -13,7 +13,7 @@ Status is per actual Git path, not conversation history. All source photos were 
 | EN-021 listening pilot | 1 | In Git; not formal accepted audio |
 | Portable renderer and QA script | 2 | In Git; tested on three scenes |
 | Historical scripts / complete legacy ZIP | — | Recovered locally; remote import pending |
-| Rebuilt EN-028–030 visual PDFs | 0/3 | Rebuilt and locally checked; attempted batch upload timed out |
+| Rebuilt EN-028–030 visual PDFs | 3/3 previews | Verified temporary Actions artifact; 0/3 durable Git/Release imports |
 
 ## Verified binary paths
 
@@ -31,3 +31,7 @@ Provenance: recovered from the prior Lingora/Real-Life English production archiv
 
 ## Import policy
 Each new verified item must record path, exact byte size, SHA-256, Git blob or release identifier, provenance, rights status and QA status. Do not place temporary file links or transfer encodings in Git. Keep legacy accepted materials unchanged and record any new derived assets separately.
+
+## Verified temporary build artifact
+
+See [remote build QA](REMOTE-BUILD-QA.md) for exact ZIP and member PDF hashes, expiry and inspection evidence. These previews are not original full-volume PDFs or durable releases.

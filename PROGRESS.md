@@ -74,9 +74,10 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 - [x] Recover portable v1 renderer and preflight tool; exact render parity for EN-028–030.
 - [ ] Extend structured sources to EN-001–027; validate subsequent scene generations.
 - [x] Commit GitHub Actions visual build workflow (workflow file present; first run observed).
-- [ ] Verify first remote build and artifact contents; persist final print releases. Direct large PDF batch timed out.
+- [x] Verify first remote build and downloaded artifact contents (EN-028–030).
+- [ ] Persist final full-volume print releases; original full-volume PDF import remains pending.
 - [ ] Evaluate EN-021 audio demo for British accent, clarity and connected speech; approve voice before batch audio generation.
 - [ ] Generate Volume 03 audio, then backfill Volume 01–02 companion materials and audio.
 - [ ] Continue Volume 04 EN-031–040, then Volumes 05–06.
 
-First remote run: [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515), observed status `completed`, conclusion `success` at handoff. Artifact contents have not yet been verified.
+First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515): build, preflight and artifact upload succeeded. Artifact `lingora-visual-previews` (ID 16650508732) downloaded and independently verified; ZIP SHA-256 and CRC matched, exactly three single-page A4 landscape PDFs (EN-028–030) rendered successfully. See [remote build QA](docs/REMOTE-BUILD-QA.md) for checksums and limits.
