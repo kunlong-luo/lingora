@@ -28,3 +28,8 @@
 - Verified successful job steps and downloaded the actual artifact ZIP; SHA-256, CRC, membership and all three PDF page renders checked.
 - Recorded individual PDF hashes, expiry, structural checks and outstanding acceptance limits in docs/REMOTE-BUILD-QA.md.
 - Updated progress and asset manifest to distinguish temporary previews from durable original and release assets.
+
+## 2026-12-12 — Volume 03 audio script preparation
+- Recovered and structurally checked ten scene scripts (200 vocabulary entries, 120 phrases, 60 sentences) for 50 planned tracks.
+- Recorded source paths and blob hashes, draft voice/timing contract and QA limits. No new MP3 or original binary import claimed.
+- Library record located for Volume 03 Polished PDF; raw-byte materialization denied. Original recovery remains open.

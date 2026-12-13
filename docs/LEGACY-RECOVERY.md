@@ -28,3 +28,6 @@ The historical scripts are not a complete portable generator. No fresh linguisti
 ## Follow-up: direct binary transfer now verified
 
 The earlier no-binary-upload statement described the initial import only. A verified Git blob transfer now works for the three original photos (EN-028–030), original Volume 03 companion PDF and audio demo; see ASSET-MANIFEST.md. The complete ZIP and three full-volume visual PDFs are still not present remotely. The owner requires direct delivery, not routine manual uploads; the older CLI instruction is historical and is not a task assigned to the owner. Rebuilt visual PDF batch upload timed out, so it is not counted. Continue with small verified batches or repository-side builds.
+
+## Current access check
+The Library search located the Volume 03 Polished PDF record with the matching historical size; raw-byte materialization returned no authorized path. No checksum or upload was performed in this session. Keep the original import task open.

@@ -23,3 +23,5 @@ Project documentation is public at initialization. Review visibility, asset righ
 EN-028–030 have verified structured JSON, original photos and a portable renderer in Git. See [build instructions](scripts/README.md) and [renderer QA](docs/RENDERER-QA.md). Volume 03 companion PDF and EN-021 listening demo are also in Git; see the asset manifest for exact paths. Full-volume print PDFs and other original photos are not yet remotely imported.
 
 The first remote build has produced and passed independent checks of three temporary PDF previews. See [remote build QA](docs/REMOTE-BUILD-QA.md) for the artifact, hashes, expiry and outstanding acceptance gates.
+
+Volume 03 now has draft [audio track scripts](volumes/volume-03-shopping-and-dining/audio/track-scripts.json) for all ten scenes; [audio script QA](docs/AUDIO-SCRIPT-QA.md) records the source checks and pilot gate. These are not generated MP3s.

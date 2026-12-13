@@ -35,3 +35,6 @@ Each new verified item must record path, exact byte size, SHA-256, Git blob or r
 ## Verified temporary build artifact
 
 See [remote build QA](REMOTE-BUILD-QA.md) for exact ZIP and member PDF hashes, expiry and inspection evidence. These previews are not original full-volume PDFs or durable releases.
+
+## Audio source scripts
+Volume 03 `audio/track-scripts.json`: 10 scene drafts and 50 planned tracks; source blob IDs and counts verified. No new audio files accepted. See [audio script QA](AUDIO-SCRIPT-QA.md).

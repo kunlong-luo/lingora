@@ -65,6 +65,9 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 | EN-059 | Birthday party | Planned | Planned | Pending | Not started |
 | EN-060 | Dinner with friends | Planned | Planned | Pending | Not started |
 
+## Audio preparation
+Volume 03 draft scripts: 10/10 scenes, 50 planned tracks, 0 newly generated audio tracks. See [audio script QA](docs/AUDIO-SCRIPT-QA.md).
+
 ## Next tasks
 - [x] Recover and hash the three visual PDFs, Volume 03 companion and notes, 30 original photos, audio pilot and four historical scripts locally.
 - [x] Commit 30 visual page text extracts and seven study note files.
@@ -77,7 +80,8 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 - [x] Verify first remote build and downloaded artifact contents (EN-028–030).
 - [ ] Persist final full-volume print releases; original full-volume PDF import remains pending.
 - [ ] Evaluate EN-021 audio demo for British accent, clarity and connected speech; approve voice before batch audio generation.
-- [ ] Generate Volume 03 audio, then backfill Volume 01–02 companion materials and audio.
+- [x] Recover Volume 03 draft audio scripts for all ten scenes.
+- [ ] Generate and review five EN-021 pilot tracks, then batch remaining Volume 03 audio and backfill Volume 01–02 companions and audio.
 - [ ] Continue Volume 04 EN-031–040, then Volumes 05–06.
 
 First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515): build, preflight and artifact upload succeeded. Artifact `lingora-visual-previews` (ID 16650508732) downloaded and independently verified; ZIP SHA-256 and CRC matched, exactly three single-page A4 landscape PDFs (EN-028–030) rendered successfully. See [remote build QA](docs/REMOTE-BUILD-QA.md) for checksums and limits.

@@ -23,3 +23,5 @@ Learner-facing print and companion pages: English only, British spelling and IPA
 
 ## Latest verified handoff
 Read [remote build QA](docs/REMOTE-BUILD-QA.md): first remote preview artifact EN-028–030 is verified. Next priority is recovering/importing remaining original assets and structured sources; do not repeat initial artifact verification unless a new build needs it. Temporary artifacts do not count as durable releases.
+
+Volume 03 draft audio scripts now exist; read [audio script QA](docs/AUDIO-SCRIPT-QA.md). If original binaries are inaccessible, advance independent text/QA tasks without changing the original-asset status. Do not confuse script completion with audio acceptance.
