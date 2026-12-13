@@ -38,3 +38,5 @@ See [remote build QA](REMOTE-BUILD-QA.md) for exact ZIP and member PDF hashes, e
 
 ## Audio source scripts
 Volume 03 `audio/track-scripts.json`: 10 scene drafts and 50 planned tracks; source blob IDs and counts verified. No new audio files accepted. See [audio script QA](AUDIO-SCRIPT-QA.md).
+
+EN-021 offline candidate: five local generated MP3s and manifest, hashes in [audio pilot QA](AUDIO-PILOT-QA.md). Remote workflow configured; artifact verification pending. Not durable Git binary imports or approved audio.

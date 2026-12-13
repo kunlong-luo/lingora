@@ -25,3 +25,5 @@ EN-028–030 have verified structured JSON, original photos and a portable rende
 The first remote build has produced and passed independent checks of three temporary PDF previews. See [remote build QA](docs/REMOTE-BUILD-QA.md) for the artifact, hashes, expiry and outstanding acceptance gates.
 
 Volume 03 now has draft [audio track scripts](volumes/volume-03-shopping-and-dining/audio/track-scripts.json) for all ten scenes; [audio script QA](docs/AUDIO-SCRIPT-QA.md) records the source checks and pilot gate. These are not generated MP3s.
+
+The first five EN-021 offline audio candidates have been generated locally and technically checked. See [audio candidate QA](docs/AUDIO-PILOT-QA.md); the synthetic baseline is not approved teaching audio.

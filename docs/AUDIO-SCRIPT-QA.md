@@ -13,3 +13,6 @@ Each scene has five planned MP3 files: vocabulary, phrases, slow sentences, natu
 
 ## Legacy asset blocker
 The library search located the original Volume 03 Polished PDF record (52,198,456 bytes), but raw-byte materialization was denied by the available Project file access path. The complete recovery ZIP and remaining original photos were not available in the current runtime. No binary was uploaded in this task. Preserve the original assets rather than substitute newly generated photos. Resume verified original recovery/import when access is available.
+
+## Follow-up: technical audio pilot
+Five EN-021 candidate tracks now exist locally and pass format/duration/decode checks. See [audio pilot QA](AUDIO-PILOT-QA.md). The previous statement of no generated MP3 referred to script preparation only. Listening and natural voice approval remain open.

@@ -33,3 +33,8 @@
 - Recovered and structurally checked ten scene scripts (200 vocabulary entries, 120 phrases, 60 sentences) for 50 planned tracks.
 - Recorded source paths and blob hashes, draft voice/timing contract and QA limits. No new MP3 or original binary import claimed.
 - Library record located for Volume 03 Polished PDF; raw-byte materialization denied. Original recovery remains open.
+
+## 2026-12-12 — Offline audio candidate
+- Generated five EN-021 MP3s locally (94 utterances, about 322 seconds), verified format, timeline duration and full decoding.
+- Added pilot-only offline renderer, manifest generation and GitHub Actions artifact workflow.
+- Documented local checksums, synthetic limitations and natural-voice listening gate. No accepted audio or new original binary import claimed.
