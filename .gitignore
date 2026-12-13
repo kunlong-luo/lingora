@@ -1,0 +1,11 @@
+# Local secrets and temporary outputs
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+.DS_Store
+*.tmp
+build/
+dist/
+.cache/
