@@ -99,3 +99,6 @@ Piper candidate: [run 49086540681](https://github.com/kunlong-luo/lingora/action
 
 ## Parallel workstreams
 See [task board](docs/WORKSTREAMS.md). EDU: six new companion drafts EN-007–012 (36 source-matched sentences, 36 broad IPA transcriptions and speech annotations, 18 grammar patterns with 36 substitutions). Count/text checks passed; dictionary and PDF QA pending. Complete companion PDF coverage remains 10/60. Next EDU: EN-001–006 English-only conversion and EN-013–020. VIS can proceed independently; AUD awaits listening; RES retains raw access blocker.
+
+## Completion plan
+[Detailed task register and conditional schedule](docs/COMPLETION-PLAN.md), baseline 2026-12-13. Target content completion 2026-12-31 and quality/release target 2027-01-10, conditional on actual active throughput, original access and listening approval. No asset counts changed by planning. Only main branch and no open PRs observed at baseline; no independent workers started by this update.

@@ -53,3 +53,7 @@
 - Added four scoped workstreams and coordinator-only integration protocol; no actual independent sessions started.
 - Verified pinned Piper run 49115078996 success and artifact metadata (not a new artifact-byte inspection).
 - Created EN-007–012 English-only speaking/IPA drafts; all 36 original sentences matched, 18 grammar patterns drafted. Dictionary, auditory and PDF QA pending.
+
+## 2026-12-13 — Delivery planning
+- Added a dependency-aware completion register, scoped tasks and conditional milestone windows, clarified cross-volume workstream ownership and baseline counts.
+- No content assets or audio approvals changed; main-only branch/no open PRs observed. Dates are planning targets dependent on active work and unresolved gates.

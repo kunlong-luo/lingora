@@ -92,3 +92,5 @@ Portable renderer v1 and three seed scenes EN-028–030 are verified. Complete d
 
 ## Concurrent delivery
 Follow [workstream board](docs/WORKSTREAMS.md) for independent visual, audio, companion and recovery tasks. Preserve common QA gates; independent work does not wait for unrelated blockers.
+
+Detailed dependency register, volume delivery and conditional schedule: [COMPLETION-PLAN.md](docs/COMPLETION-PLAN.md). No scope expansion before v1.

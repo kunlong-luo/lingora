@@ -6,6 +6,8 @@ Lingora (formerly Real-Life English) is a British English immersive learning cur
 
 ## Start here
 
+- [Completion plan](docs/COMPLETION-PLAN.md): remaining task IDs, dependencies, acceptance gates and conditional target windows.
+
 - [Parallel workstreams](docs/WORKSTREAMS.md): task ownership and integration rules.
 - [AGENTS.md](AGENTS.md): instructions for AI collaborators and handoffs.
 - [PROGRESS.md](PROGRESS.md): per-scene status and next tasks.

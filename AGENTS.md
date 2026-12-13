@@ -34,3 +34,6 @@ Neural pilot generation and independent technical QA now passed; do not repeat t
 
 ## Parallel sessions
 See [workstream board](docs/WORKSTREAMS.md). Independent workers use scoped branches and handoff reports; only the coordinator updates shared progress, manifest and changelog. Do not imply that any worker is running unless a real session was started. Pinned Piper workflow run succeeded; listening still pending. EDU drafts EN-007–012 are in Git; next recover EN-001–006 English-only companion from existing notes and draft EN-013–020.
+
+## Completion planning
+Use [completion plan](docs/COMPLETION-PLAN.md) as the detailed task register. Worker scope clarified: EDU owns companions for all volumes, AUD owns audio for all volumes, VIS owns new visual scenes EN-031–060, RES historical visuals EN-001–030. Coordinator owns shared docs and releases. Targets are conditional planning dates, not automatic executions. Recalibrate after first five new scenes. Do not repeat solved infrastructure tasks or block unrelated deliverables.
