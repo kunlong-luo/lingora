@@ -4,12 +4,12 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 
 | Scene | Title | Visual PDF | Full companion | Audio | Repository import |
 |---|---|---|---|---|---|
-| EN-001 | Bedroom | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-002 | Living room | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-003 | Kitchen | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-004 | Dining room | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-005 | Bathroom | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-006 | Balcony | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-001 | Bedroom | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-002 | Living room | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-003 | Kitchen | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-004 | Dining room | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-005 | Bathroom | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-006 | Balcony | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
 | EN-007 | Home office | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
 | EN-008 | Laundry area | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
 | EN-009 | Wardrobe | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
@@ -98,7 +98,10 @@ Candidate details: [audio pilot QA](docs/AUDIO-PILOT-QA.md). Formal accepted aud
 Piper candidate: [run 49086540681](https://github.com/kunlong-luo/lingora/actions/runs/49086540681), five verified tracks, 94 utterances; [technical QA](docs/NEURAL-AUDIO-PILOT.md) and [listening checklist](docs/EN-021-LISTENING-REVIEW.md). Do not count engine variants as additional curriculum tracks.
 
 ## Parallel workstreams
-See [task board](docs/WORKSTREAMS.md). EDU: six new companion drafts EN-007–012 (36 source-matched sentences, 36 broad IPA transcriptions and speech annotations, 18 grammar patterns with 36 substitutions). Count/text checks passed; dictionary and PDF QA pending. Complete companion PDF coverage remains 10/60. Next EDU: EN-001–006 English-only conversion and EN-013–020. VIS can proceed independently; AUD awaits listening; RES retains raw access blocker.
+See [task board](docs/WORKSTREAMS.md). EDU: six companion drafts EN-007–012 (36 source-matched sentences, 36 broad IPA transcriptions and speech annotations, 18 grammar patterns with 36 substitutions). Count/text checks passed; dictionary and PDF QA pending. Complete companion PDF coverage remains 10/60. Next EDU: EN-013–020. VIS can proceed independently; AUD awaits listening; RES retains raw access blocker.
 
 ## Completion plan
 [Detailed task register and conditional schedule](docs/COMPLETION-PLAN.md), baseline 2026-12-13. Target content completion 2026-12-31 and quality/release target 2027-01-10, conditional on actual active throughput, original access and listening approval. No asset counts changed by planning. Only main branch and no open PRs observed at baseline; no independent workers started by this update.
+
+## EDU-01 — complete (draft scope)
+Six additional English-only drafts EN-001–006 committed; 12 draft scenes EN-001–012 in Git. 36/36 original note sentences matched; 30/36 literal visual extract matches, remaining extracts interleaved. See [handoff](docs/handoffs/EDU-01.md). Final companion PDF coverage unchanged at 10/60. Next session: EDU-02 only.

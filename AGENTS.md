@@ -37,3 +37,6 @@ See [workstream board](docs/WORKSTREAMS.md). Independent workers use scoped bran
 
 ## Completion planning
 Use [completion plan](docs/COMPLETION-PLAN.md) as the detailed task register. Worker scope clarified: EDU owns companions for all volumes, AUD owns audio for all volumes, VIS owns new visual scenes EN-031–060, RES historical visuals EN-001–030. Coordinator owns shared docs and releases. Targets are conditional planning dates, not automatic executions. Recalibrate after first five new scenes. Do not repeat solved infrastructure tasks or block unrelated deliverables.
+
+## Single-task session mode (owner instruction)
+Complete one task register ID per chat; verify deliverables, update status and handoff, commit, then stop. In a sequential coordinator session commit directly to main with expected-head check. For genuinely concurrent workers retain scoped branches/PRs. Give the next task ID and a copyable prompt for the owner to open a new chat; do not claim to open chats automatically. EDU-01 is complete at draft scope; next EDU-02, EN-013–020. See docs/handoffs/EDU-01.md.

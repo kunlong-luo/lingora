@@ -57,3 +57,7 @@
 ## 2026-12-13 — Delivery planning
 - Added a dependency-aware completion register, scoped tasks and conditional milestone windows, clarified cross-volume workstream ownership and baseline counts.
 - No content assets or audio approvals changed; main-only branch/no open PRs observed. Dates are planning targets dependent on active work and unresolved gates.
+
+## 2026-12-13 — EDU-01 companion conversion
+- Added six English-only EN-001–006 companion drafts; 36 historical note sentences preserved, 18 grammar patterns and 36 substitutions. Visual extract limitations recorded separately.
+- Adopted owner-requested one-task-per-session handoff; EDU-01 draft scope complete, EDU-02 next. No dictionary/PDF/audio acceptance claimed.

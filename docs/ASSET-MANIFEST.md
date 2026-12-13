@@ -44,3 +44,5 @@ EN-021 offline candidate: five local generated MP3s and manifest, hashes in [aud
 Piper candidate: five MP3s, artifact 16663943834, expires 2027-01-12 UTC. See [neural QA](NEURAL-AUDIO-PILOT.md) for exact hashes, provenance and technical checks. Five track roles, two engine variants; 0 approved. No new durable Git binaries.
 
 Six new derived speaking/IPA Markdown drafts EN-007–012 in companion directories; source blob IDs in each file. Not legacy notes or final companion PDFs. Pinned Piper rerun 49115078996 succeeded; artifact metadata ID 16676975678 observed, not independently downloaded. Existing verified candidate remains prior artifact 16663943834.
+
+EDU-01: six derived English-only Markdown drafts EN-001–006, in Volume 01 companion paths; source blob IDs and verification in [handoff](handoffs/EDU-01.md). Twelve drafts EN-001–012 total. No new PDFs or binary assets; old notes preserved.

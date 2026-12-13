@@ -12,7 +12,7 @@ Status: READY, BLOCKED, or DONE for the specific scope. Dates below are planning
 |---|---|---|---|---|---|
 | RES-01 | RES | Recover original PDF/ZIP bytes, rights check | Raw access | BLOCKED | Original hashes verified; import 27 remaining original photos, 3 original full PDFs and recoverable scripts/ZIP inventory, or explicitly approve a separately versioned reconstruction |
 | RES-02 | RES | EN-001–027 canonical visual sources | Original photos/geometry evidence | BLOCKED on full anchor recovery | 27 JSONs, exact label/number mapping, renderer and visual QA; may prepare partial text data without fabricated coordinates |
-| EDU-01 | EDU | English-only EN-001–006 from notes | Existing notes/text | READY | 6 full drafts, preserve original sentences |
+| EDU-01 | EDU | English-only EN-001–006 from notes | Existing notes/text | DONE | 6 full drafts, preserve original sentences |
 | EDU-02 | EDU | EN-013–020 companion drafts | Existing text | READY | 8 drafts, original sentences matched |
 | EDU-03 | EDU | Review EN-001–020 including 6 existing drafts | EDU-01, EDU-02 | READY for existing drafts | Dictionary/proofreading, 2 ten-page companion PDFs rendered and inspected |
 | VIS-04 | VIS | EN-031–040 | Locked renderer | READY | 10 photos, canonical JSON, label/linguistic QA, 10-page PDF |
@@ -50,6 +50,9 @@ Track each deliverable independently (draft, generated, technically verified, ac
 ## Next concrete work
 - Coordinator: use this plan as the task register; merge verified scoped PRs and update status only with evidence.
 - VIS: start EN-031–035, preserve fixed A4 template.
-- EDU: EN-001–006 conversion and EN-013–016 draft batch, then EN-017–020.
+- EDU: EDU-02, EN-013–020 companion drafts (one task per session). EDU-01 completed; see [handoff](handoffs/EDU-01.md).
 - AUD: listen to the five EN-021 candidate tracks; separately prepare EN-001–020 source-matched audio scripts without batch generation.
 - RES: recover original raw bytes; if denied, record blocker once and progress independent QA. No repeated identical searches or infrastructure work without new evidence.
+
+## Latest execution status
+EDU-01 DONE at defined draft scope; six new drafts, twelve total EN-001–012. No final PDF count change. Owner requests one task per session with commit and handoff; next EDU-02. Baseline dates remain planning targets, not new completion evidence.

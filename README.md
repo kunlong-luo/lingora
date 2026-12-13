@@ -34,3 +34,5 @@ The first five EN-021 offline audio candidates have been generated locally and t
 The five offline candidates are now verified in GitHub Actions. A separate [Piper neural candidate](docs/NEURAL-AUDIO-PILOT.md) has produced five independently verified MP3s. [Listening review](docs/EN-021-LISTENING-REVIEW.md) is pending. Both engines cover the same five track roles, not ten accepted curriculum tracks.
 
 Six new English-only speaking/IPA companion drafts cover EN-007–012. These are not yet dictionary-reviewed or compiled PDFs.
+
+EDU-01: six English-only companion drafts EN-001–006 recovered from historical notes; twelve new companion drafts now cover EN-001–012. See [handoff](docs/handoffs/EDU-01.md). Next task EDU-02.

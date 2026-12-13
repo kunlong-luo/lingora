@@ -6,7 +6,7 @@ Status: ready for independent ChatGPT project chats or other explicitly started 
 |---|---|---|---|---|
 | VIS | Visual curriculum EN-031–060 | new visual scene/photo/PDF paths in volumes 04–06; not companion/audio paths | Produce EN-031 photo and canonical scene, render and inspect | Ready |
 | AUD | Audio EN-001–060 | audio/ paths in all volumes, audio scripts/workflows, audio-specific QA | Actual EN-021 listening review; prepare EN-001–020 scripts independently | Listening blocked; scripts ready |
-| EDU | Companion EN-001–060 | companion directories in all volumes | EN-001–006 conversion and EN-013–020 drafts; new volumes after canonical text handoff | Ready; EN-007–012 drafts completed |
+| EDU | Companion EN-001–060 | companion directories in all volumes | EN-013–020 drafts (EDU-02); new volumes after canonical text handoff | Ready; EN-001–012 drafts completed |
 | RES | Legacy assets, integration QA | historical visual/photo paths EN-001–030, recovery-specific reports | Find original bytes; verify hashes before import | Blocked on raw access; other independent checks ready |
 
 ## Coordination rules
@@ -20,3 +20,6 @@ Status: ready for independent ChatGPT project chats or other explicitly started 
 Continue Lingora task <ID> from https://github.com/kunlong-luo/lingora. Read AGENTS.md, PROGRESS.md, docs/WORKSTREAMS.md and the production standard. Work only on assigned paths on a separate branch, verify actual artifacts, commit and open a reviewable PR, write a handoff report. Do not alter shared project status or claim unfinished checks as complete.
 
 Task IDs, dates and detailed acceptance: [completion plan](COMPLETION-PLAN.md). VIS hands off canonical text per scene to EDU and AUD; no conflicting ownership of companion/audio paths. The coordinator integrates and controls release scope.
+
+## Sequential handoff
+Owner requests one task ID per chat. After completion, commit verified output and update docs/handoffs/<task-id>.md and shared status as coordinator. Stop and give next-task prompt for a new owner-opened chat. Direct main only if no overlapping active worker, using expected-head update; otherwise follow branch/PR rules above. Current next ID: EDU-02. No automatic chat creation implied.
