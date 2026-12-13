@@ -1,39 +1,39 @@
 # Progress — baseline 2026-12-12
 
-Status below is migrated from project conversation, not independently verified in this repository. No binary asset has been imported at initialization. Reported visual production: 30/60; reported complete companion: 10/60; formal accepted audio: 0/300 (one demo); QR codes: 0/60. These are not release acceptance counts. Print readiness was reported for Volumes 01–03; individual external dictionary checks and later physical print tests remain incomplete.
+Status below is migrated from project conversation, not independently verified in this repository. No binary asset has been uploaded. Original PDFs and 30 matching photos were recovered locally and verified for sequence and dimensions; 30 text extracts and seven note files are now in Git. See docs/LEGACY-RECOVERY.md. Reported visual production: 30/60; reported complete companion: 10/60; formal accepted audio: 0/300 (one demo); QR codes: 0/60. These are not release acceptance counts. Print readiness was reported for Volumes 01–03; individual external dictionary checks and later physical print tests remain incomplete.
 
 | Scene | Title | Visual PDF | Full companion | Audio | Repository import |
 |---|---|---|---|---|---|
-| EN-001 | Bedroom | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-002 | Living room | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-003 | Kitchen | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-004 | Dining room | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-005 | Bathroom | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-006 | Balcony | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-007 | Home office | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-008 | Laundry area | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-009 | Wardrobe | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-010 | Garden | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-011 | Train carriage | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-012 | Railway station | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-013 | Underground | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-014 | Bus | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-015 | Bus stop | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-016 | Airport | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-017 | Aircraft cabin | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-018 | Taxi | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-019 | Car interior | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-020 | City street | Reported produced | Incomplete / pending | Pending | Pending import |
-| EN-021 | Fast-food restaurant | Reported produced | Reported produced | Demo only | Pending import |
-| EN-022 | Chinese restaurant | Reported produced | Reported produced | Pending | Pending import |
-| EN-023 | Western restaurant | Reported produced | Reported produced | Pending | Pending import |
-| EN-024 | Coffee shop | Reported produced | Reported produced | Pending | Pending import |
-| EN-025 | Supermarket | Reported produced | Reported produced | Pending | Pending import |
-| EN-026 | Fruit shop | Reported produced | Reported produced | Pending | Pending import |
-| EN-027 | Food market | Reported produced | Reported produced | Pending | Pending import |
-| EN-028 | Clothes shop | Reported produced | Reported produced | Pending | Pending import |
-| EN-029 | Shopping centre | Reported produced | Reported produced | Pending | Pending import |
-| EN-030 | Convenience store | Reported produced | Reported produced | Pending | Pending import |
+| EN-001 | Bedroom | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-002 | Living room | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-003 | Kitchen | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-004 | Dining room | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-005 | Bathroom | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-006 | Balcony | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-007 | Home office | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-008 | Laundry area | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-009 | Wardrobe | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-010 | Garden | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-011 | Train carriage | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-012 | Railway station | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-013 | Underground | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-014 | Bus | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-015 | Bus stop | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-016 | Airport | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-017 | Aircraft cabin | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-018 | Taxi | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-019 | Car interior | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-020 | City street | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-021 | Fast-food restaurant | Reported produced | Reported produced | Demo only | Text imported; binary pending |
+| EN-022 | Chinese restaurant | Reported produced | Reported produced | Pending | Text imported; binary pending |
+| EN-023 | Western restaurant | Reported produced | Reported produced | Pending | Text imported; binary pending |
+| EN-024 | Coffee shop | Reported produced | Reported produced | Pending | Text imported; binary pending |
+| EN-025 | Supermarket | Reported produced | Reported produced | Pending | Text imported; binary pending |
+| EN-026 | Fruit shop | Reported produced | Reported produced | Pending | Text imported; binary pending |
+| EN-027 | Food market | Reported produced | Reported produced | Pending | Text imported; binary pending |
+| EN-028 | Clothes shop | Reported produced | Reported produced | Pending | Text imported; binary pending |
+| EN-029 | Shopping centre | Reported produced | Reported produced | Pending | Text imported; binary pending |
+| EN-030 | Convenience store | Reported produced | Reported produced | Pending | Text imported; binary pending |
 | EN-031 | Office | Planned | Planned | Pending | Not started |
 | EN-032 | Meeting room | Planned | Planned | Pending | Not started |
 | EN-033 | Developer workspace | Planned | Planned | Pending | Not started |
@@ -66,8 +66,11 @@ Status below is migrated from project conversation, not independently verified i
 | EN-060 | Dinner with friends | Planned | Planned | Pending | Not started |
 
 ## Next tasks
-- [ ] Import and hash the three accepted visual PDFs, Volume 03 companion and notes, original photos and generation scripts where available.
-- [ ] Verify actual ten-page documents and recover exact template geometry.
+- [x] Recover and hash the three visual PDFs, Volume 03 companion and notes, 30 original photos, audio pilot and four historical scripts locally.
+- [x] Commit 30 visual page text extracts and seven study note files.
+- [ ] Upload verified legacy binary archive to approved storage / GitHub Release; verify remote availability.
+- [x] Verify three ten-page visual PDFs and ten-page Volume 03 companion page IDs and sizes.
+- [ ] Recover exact template geometry and make a portable generator.
 - [ ] Evaluate EN-021 audio demo for British accent, clarity and connected speech; approve voice before batch audio generation.
 - [ ] Generate Volume 03 audio, then backfill Volume 01–02 companion materials and audio.
 - [ ] Continue Volume 04 EN-031–040, then Volumes 05–06.

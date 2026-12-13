@@ -15,3 +15,7 @@ The following filenames were reported in earlier project work. They are recovery
 
 ## Import record schema
 For each verified asset record scene/volume, relative path or release URL, version, SHA-256, byte size, source/provenance, rights status, QA evidence and acceptance status. Do not put temporary sandbox URLs in permanent manifests.
+
+## Recovery update — 2026-12-12
+
+All three visual PDFs, Volume 03 companion PDF and notes, audio pilot, and 30 exact matching original photos were recovered locally; the four available historical scripts were archived. See [LEGACY-RECOVERY.md](LEGACY-RECOVERY.md) for verified PDF hashes and archive checksum. Git now stores 30 extracted scene text files and seven study note files. The binary archive is NOT yet uploaded. The initial table's pending status still applies to remote binary import, not local recovery.
