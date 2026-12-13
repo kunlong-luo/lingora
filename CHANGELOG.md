@@ -76,3 +76,8 @@
 - Produced independent EN-031 photorealistic photo, anchored JSON, actual A4 sample and inspected 2x render; fixed geometry and text checks passed locally.
 - Added ten teaching drafts (nine prospective without photo anchors), explicitly outside canonical build path. Rejected off-spec generated posters and fictitious completion graphic.
 - Recorded local asset hashes, binary-transfer blocker and same-ID handoff. No whole-volume PDF, remote photo or full VIS-04 acceptance claimed.
+
+## 2026-12-13 — VIS-04 continuation
+- Recovered unchanged EN-031 originals; generated and digitally reviewed EN-032 photo, anchors and actual A4 PDF.
+- Fixed hidden table anchor, clarified ring binder vocabulary and suggested stress; two-page preview passed 0.15 pt preflight and exact 2x raster comparison.
+- Updated anchored draft, QA and same-task handoff; eight new photos and durable binary transfer remain open.

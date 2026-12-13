@@ -1,0 +1,64 @@
+{
+  "scene": "EN-032",
+  "status": "local digital sample; remote binary and full-volume acceptance pending",
+  "photo": "AI-generated photorealistic RGB PNG; no overlay",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "effective_ppi": 205.34,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "sent": 6,
+    "adj": 3,
+    "prep": 4,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields present; no replacement character",
+  "embedded_fonts": [
+    [
+      "AAAAAA+NotoSans-Bold",
+      19280
+    ],
+    [
+      "AAAAAA+NotoSans-Regular",
+      21924
+    ]
+  ],
+  "visual": "2x inspected after correction of hidden table anchor; 20 intended objects visible and label/number separation checked; folder renamed ring binder",
+  "language": "editorial review; no new independent dictionary audit",
+  "physical_print": "not tested",
+  "two_page_preview": "EN-031 and EN-032 in order; 2x RGB raster parity with both single-page PDFs",
+  "assets": {
+    "photos/EN-032.png": {
+      "bytes": 2320559,
+      "sha256": "96a85ef29cecedb03434374301cecb3d1fbf752fa9b1ab5c2b3706df10e69610",
+      "git_blob": "1d732a792a71b5d7583b05f2e117a394f9fbeb7b"
+    },
+    "scenes/EN-032.json": {
+      "bytes": 3981,
+      "sha256": "05f6c9b44d0799685f4ed944768dfe70712922b3fb0813d6ca849528e15def49",
+      "git_blob": "5b96315a9e7724deda070edd4fe1c8baefe4d3e9"
+    },
+    "render/EN-032.pdf": {
+      "bytes": 3993022,
+      "sha256": "5252895d577b93372579a4a36989259cf4faa2d0519f5650862f2664933cc6f1",
+      "git_blob": "e30104b4030a16c92517f9bf98ed7062d3f9f97b"
+    },
+    "render/EN-032.png": {
+      "bytes": 1652647,
+      "sha256": "9716f539a1dfbd3e5eb23a1138b527fc38d8e5056be7500aaab0573f31abdfd4",
+      "git_blob": "abfa16dd1451b1e8ac546129ac2b28da04dd1f2f"
+    },
+    "Lingora_Volume-04_EN-031-032_Preview_A4.pdf": {
+      "bytes": 8540172,
+      "sha256": "dccb78c97e3c19bb0e1b0284bf7b80d3165122262ddf773b0466049a7cde6618",
+      "git_blob": "8e4330abeab3fa38e33a0301a2052ffd61b26ed4"
+    }
+  }
+}

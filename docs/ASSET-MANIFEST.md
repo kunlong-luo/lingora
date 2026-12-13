@@ -86,3 +86,5 @@ Generated companion PDF coverage 30/60. No final release or audio/physical-print
 
 ## VIS-04 partial source delivery
 Ten Volume 04 draft records under `volumes/volume-04-work-and-study/drafts/`: EN-031 anchored to an actual local generated photo; EN-032–040 proposed teaching text only. Exact local photo/PDF SHA-256 and calculated Git blob IDs recorded in [VIS-04 handoff](handoffs/VIS-04.md); not remote binary paths. No new canonical source, approved visual PDF or photo counted in Git. No license asserted.
+
+VIS-04 continuation: EN-032 anchored source draft stored in Git, exact local render-input blob `5b96315a9e7724deda070edd4fe1c8baefe4d3e9`. Original generated photo, single-page PDF and two-page preview exact hashes recorded in [QA](VIS-04-EN-032-QA.json); local only. EN-031 original hashes reverified. No new durable binary or canonical source count.

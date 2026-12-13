@@ -41,3 +41,6 @@ First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/r
 
 ## VIS-04 partial sample
 EN-031 Office actual local one-page render using unchanged v1 layout (local text copy of renderer): 0.15 pt page/frame/heading/bounds checks passed, 2x raster inspected, 20 anchors and extracted teaching text checked, embedded Noto Sans fonts. No pixel parity claim for this new scene; no full volume/physical test. See [VIS-04 handoff](handoffs/VIS-04.md).
+
+## VIS-04 EN-032 sample
+Actual A4 page generated using unchanged renderer, exact renderer source blob checked. Corrected hidden table anchor and reviewed final 2x raster. EN-031 and EN-032 combined PDF passes reproduced geometry checks at 0.15 pt and both pages match original single-page raster samples exactly at 2x. See [QA](VIS-04-EN-032-QA.json). No physical print or full-volume acceptance.
