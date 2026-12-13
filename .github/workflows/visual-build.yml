@@ -1,0 +1,56 @@
+name: Verify and build visual scenes
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visual-build.yml'
+      - 'scripts/render_scene.py'
+      - 'scripts/check_layout.py'
+      - 'requirements.txt'
+      - 'volumes/**/scenes/*.json'
+      - 'volumes/**/photos/*.png'
+
+permissions:
+  contents: read
+
+jobs:
+  visual-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-core
+          python -m pip install -r requirements.txt
+      - name: Build and preflight recovered scene sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          sources=(volumes/*/scenes/EN-*.json)
+          if (( ${#sources[@]} == 0 )); then
+            echo "No structured visual sources found" >&2
+            exit 1
+          fi
+          for scene in "${sources[@]}"; do
+            volume="$(dirname "$(dirname "$scene")")"
+            name="$(basename "$scene" .json)"
+            number="${name#EN-}"
+            output="build/$(basename "$volume")/$name.pdf"
+            python scripts/render_scene.py "$scene" --photos "$volume/photos" --output "$output"
+            python scripts/check_layout.py "$output" --start "$((10#$number))"
+          done
+      - name: Store generated PDF previews
+        uses: actions/upload-artifact@v4
+        with:
+          name: lingora-visual-previews
+          path: build/**/*.pdf
+          if-no-files-found: error
+          retention-days: 30
