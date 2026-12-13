@@ -14,7 +14,7 @@ Status: READY, BLOCKED, or DONE for the specific scope. Dates below are planning
 | RES-02 | RES | EN-001–027 canonical visual sources | Original photos/geometry evidence | BLOCKED on full anchor recovery | 27 JSONs, exact label/number mapping, renderer and visual QA; may prepare partial text data without fabricated coordinates |
 | EDU-01 | EDU | English-only EN-001–006 from notes | Existing notes/text | DONE | 6 full drafts, preserve original sentences |
 | EDU-02 | EDU | EN-013–020 companion drafts | Existing text | DONE | 8 drafts, original sentences matched |
-| EDU-03 | EDU | Review EN-001–020 including 6 existing drafts | EDU-01, EDU-02 | READY | Dictionary/proofreading, 2 ten-page companion PDFs rendered and inspected |
+| EDU-03 | EDU | Review EN-001–020 including 6 existing drafts | EDU-01, EDU-02 | DONE | Dictionary/proofreading, 2 ten-page companion PDFs rendered and inspected |
 | VIS-04 | VIS | EN-031–040 | Locked renderer | READY | 10 photos, canonical JSON, label/linguistic QA, 10-page PDF |
 | VIS-05 | VIS | EN-041–050 | Locked renderer | READY | Same |
 | VIS-06 | VIS | EN-051–060 | Locked renderer | READY | Same |
@@ -50,7 +50,7 @@ Track each deliverable independently (draft, generated, technically verified, ac
 ## Next concrete work
 - Coordinator: use this plan as the task register; merge verified scoped PRs and update status only with evidence.
 - VIS: start EN-031–035, preserve fixed A4 template.
-- EDU: EDU-03, review EN-001–020 and render/inspect two ten-page companion PDFs (one task per session). EDU-01 and EDU-02 completed at draft scope; see [EDU-02 handoff](handoffs/EDU-02.md).
+- EDU: EDU-03 complete at editorial and digital PDF QA scope; EDU-04 awaits canonical VIS-04 text. See [EDU-03 handoff](handoffs/EDU-03.md).
 - AUD: listen to the five EN-021 candidate tracks; separately prepare EN-001–020 source-matched audio scripts without batch generation.
 - RES: recover original raw bytes; if denied, record blocker once and progress independent QA. No repeated identical searches or infrastructure work without new evidence.
 
@@ -58,3 +58,5 @@ Track each deliverable independently (draft, generated, technically verified, ac
 EDU-01 DONE at defined draft scope; six new drafts, twelve total EN-001–012. No final PDF count change. Owner requests one task per session with commit and handoff; next EDU-02. Baseline dates remain planning targets, not new completion evidence.
 
 EDU-02 DONE at defined draft scope: eight additional drafts, 20/20 EN-001–020 drafts, 48/48 source sentences matched. EDU-03 READY; no final PDF or accepted audio count change. See [handoff](handoffs/EDU-02.md).
+
+EDU-03 DONE at editorial/technical PDF scope: two 10-page PDFs actual render and visual review passed, source and checksum evidence in [handoff](handoffs/EDU-03.md). Generated companion PDF coverage 30/60; final independent language and physical printing QA still pending. Next sequential ID: VIS-04. No audio/visual production status change.

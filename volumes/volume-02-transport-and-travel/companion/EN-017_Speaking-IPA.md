@@ -29,9 +29,9 @@ Source: [EN-017 visual text](../scenes/EN-017.txt). Source Git blob: `997f89c661
    Optional I would → I'd; link like‿a; weak a /ə/.
 
 5. **The clouds are outside the windows.**  
-   /ðə klaʊdz ɑː ˌaʊtˈsaɪd ðə ˈwɪndəʊz/  
-   Natural speech: The CLOUDS‿are outside the WINdows.  
-   Link clouds‿are; are may be weak /ə/.
+   /ðə klaʊdz ɑːr ˌaʊtˈsaɪd ðə ˈwɪndəʊz/  
+   Natural speech: The CLOUDS‿are‿outside the WINdows.  
+   Link clouds‿are; linking /r/ in are‿outside. Weak are /ər/ is possible before a vowel.
 
 6. **The cabin is bright and clean.**  
    /ðə ˈkæbɪn ɪz braɪt ænd kliːn/  

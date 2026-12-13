@@ -66,3 +66,8 @@
 - Added eight English-only speaking/IPA drafts EN-013–020; 48/48 source sentences matched exactly, 48 IPA and speech annotations, 24 grammar patterns and 48 substitutions.
 - Checked all eight Git blobs, exact byte sizes, SHA-256 and source IDs. Twenty draft scenes EN-001–020 now complete; no legacy assets changed.
 - EDU-02 DONE at draft scope; EDU-03 next for linguistic review and two companion PDFs. No new PDF or audio acceptance claimed.
+
+## 2026-12-13 — EDU-03 companion PDF review and build
+- Reviewed EN-001–020 language; eight Markdown source revisions; original sentences preserved. Selected Cambridge UK pronunciation evidence recorded, not exhaustive dictionary audit.
+- Added reusable companion renderer and compiled two ten-page PDFs; first layout check failed, corrected, second remote build succeeded. Actual 20-page raster previews inspected and PDF byte SHA-256 matched independent retrieval.
+- Recorded QA data and handoff, generated companion coverage 30/60. No original visual, audio or physical-print acceptance claimed. Next VIS-04.

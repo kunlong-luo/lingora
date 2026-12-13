@@ -14,7 +14,7 @@ Sources: [historical notes](EN-006_Notes.md) (blob `498590d15a21e37ebd541ac9be90
    Link the final /s/ in this to the following vowel.
 
 2. **There are some plants by the railing.**  
-   /ðeər ɑː sʌm plɑːnts baɪ ðə ˈreɪlɪŋ/  
+   /ðeər ɑː səm plɑːnts baɪ ðə ˈreɪlɪŋ/  
    Natural speech: There‿are some PLANTS by the RAILing.  
    Linking /r/ in there‿are; weak are /ə/, some /səm/ and the /ðə/.
 

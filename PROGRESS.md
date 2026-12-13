@@ -1,29 +1,29 @@
 # Progress — 2026-12-13
 
-Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/300 (one existing demo); QR: 0/60. All 30 visual text extracts and seven notes are in Git. Remote binary import: 3/30 original photos, Volume 03 original companion PDF, and EN-021 audio demo. Structured visual sources: 3/60 (EN-028–030). The three full-volume visual PDFs remain locally recovered, not remotely imported. Geometry QA is distinct from linguistic and physical-print QA; see docs/RENDERER-QA.md.
+Reported visual production: 30/60; generated companion PDF coverage: 30/60 (Volumes 01–02 digitally reviewed; Volume 03 imported); accepted audio: 0/300 (one existing demo); QR: 0/60. All 30 visual text extracts and seven notes are in Git. Remote binary import: 3/30 original photos, Volume 03 original companion PDF, and EN-021 audio demo. Structured visual sources: 3/60 (EN-028–030). The three full-volume visual PDFs remain locally recovered, not remotely imported. Geometry QA is distinct from linguistic and physical-print QA; see docs/RENDERER-QA.md.
 
 | Scene | Title | Visual PDF | Full companion | Audio | Repository import |
 |---|---|---|---|---|---|
-| EN-001 | Bedroom | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-002 | Living room | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-003 | Kitchen | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-004 | Dining room | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-005 | Bathroom | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-006 | Balcony | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-007 | Home office | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-008 | Laundry area | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-009 | Wardrobe | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-010 | Garden | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-011 | Train carriage | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-012 | Railway station | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-013 | Underground | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-014 | Bus | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-015 | Bus stop | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-016 | Airport | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-017 | Aircraft cabin | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-018 | Taxi | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-019 | Car interior | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
-| EN-020 | City street | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-001 | Bedroom | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-002 | Living room | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-003 | Kitchen | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-004 | Dining room | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-005 | Bathroom | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-006 | Balcony | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-007 | Home office | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-008 | Laundry area | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-009 | Wardrobe | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-010 | Garden | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-011 | Train carriage | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-012 | Railway station | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-013 | Underground | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-014 | Bus | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-015 | Bus stop | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-016 | Airport | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-017 | Aircraft cabin | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-018 | Taxi | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-019 | Car interior | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
+| EN-020 | City street | Reported produced | PDF rendered and digitally reviewed | Pending | Text imported; binary pending |
 | EN-021 | Fast-food restaurant | Reported produced | Reported produced | Demo + 5 eSpeak / 5 Piper candidates; listening pending | Text + audio demo + companion PDF |
 | EN-022 | Chinese restaurant | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
 | EN-023 | Western restaurant | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
@@ -88,7 +88,8 @@ Volume 03 draft scripts: 10/10 scenes, 50 planned tracks, five distinct EN-021 t
 - [x] Pin candidate model revision and recorded hashes in workflow; prepare listening review.
 - [x] Verify pinned workflow run status (success; artifact metadata observed, new ZIP not independently downloaded).
 - [ ] Obtain actual listening approval of all five Piper tracks.
-- [ ] Batch remaining Volume 03 audio only after pilot approval; backfill Volume 01–02 companions and audio.
+- [x] Review and compile Volume 01–02 companion PDFs (EDU-03).
+- [ ] Batch remaining Volume 03 audio only after pilot approval; backfill Volume 01–02 audio.
 - [ ] Continue Volume 04 EN-031–040, then Volumes 05–06.
 
 First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515): build, preflight and artifact upload succeeded. Artifact `lingora-visual-previews` (ID 16650508732) downloaded and independently verified; ZIP SHA-256 and CRC matched, exactly three single-page A4 landscape PDFs (EN-028–030) rendered successfully. See [remote build QA](docs/REMOTE-BUILD-QA.md) for checksums and limits.
@@ -98,7 +99,7 @@ Candidate details: [audio pilot QA](docs/AUDIO-PILOT-QA.md). Formal accepted aud
 Piper candidate: [run 49086540681](https://github.com/kunlong-luo/lingora/actions/runs/49086540681), five verified tracks, 94 utterances; [technical QA](docs/NEURAL-AUDIO-PILOT.md) and [listening checklist](docs/EN-021-LISTENING-REVIEW.md). Do not count engine variants as additional curriculum tracks.
 
 ## Parallel workstreams
-See [task board](docs/WORKSTREAMS.md). EDU: six companion drafts EN-007–012 (36 source-matched sentences, 36 broad IPA transcriptions and speech annotations, 18 grammar patterns with 36 substitutions). Count/text checks passed; dictionary and PDF QA pending. Complete companion PDF coverage remains 10/60. Next EDU: EDU-03, review EN-001–020 and render two companion PDFs. VIS can proceed independently; AUD awaits listening; RES retains raw access blocker.
+See [task board](docs/WORKSTREAMS.md). EDU: six companion drafts EN-007–012 (36 source-matched sentences, 36 broad IPA transcriptions and speech annotations, 18 grammar patterns with 36 substitutions). Count/text checks passed; dictionary and PDF QA pending. Companion PDF coverage now 30/60; EDU-03 editorial and digital QA completed. EDU-04 awaits VIS-04 text. VIS can proceed independently; AUD awaits listening; RES retains raw access blocker.
 
 ## Completion plan
 [Detailed task register and conditional schedule](docs/COMPLETION-PLAN.md), baseline 2026-12-13. Target content completion 2026-12-31 and quality/release target 2027-01-10, conditional on actual active throughput, original access and listening approval. No asset counts changed by planning. Only main branch and no open PRs observed at baseline; no independent workers started by this update.
@@ -108,3 +109,6 @@ Six additional English-only drafts EN-001–006 committed; 12 draft scenes EN-00
 
 ## EDU-02 — complete (draft scope)
 Eight EN-013–020 English-only companion drafts complete; 20/20 draft scenes EN-001–020 in Git. All 48 source sentences matched exactly; 48 broad IPA transcriptions, 48 speech annotations, 24 grammar patterns and 48 substitutions. See [handoff](docs/handoffs/EDU-02.md). Final companion PDF coverage remains 10/60; dictionary, PDF and listening acceptance pending. Next session: EDU-03 only.
+
+## EDU-03 — complete (editorial and digital PDF QA scope)
+20/20 scenes reviewed, 120 source sentences/IPA/speech notes, 60 grammar patterns and 120 substitutions. Two 10-page companion PDFs generated, rendered, inspected, extracted and checksummed; 30/60 companion PDF pages across three volumes now in Git. Original visual match (six interleaved extract sentences), exhaustive independent dictionary review, actual listening and physical print remain open. See [handoff](docs/handoffs/EDU-03.md), [QA data](docs/EDU-03-QA.json). Next VIS-04 only.

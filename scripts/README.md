@@ -22,3 +22,6 @@ First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/r
 Install espeak and ffmpeg, then run `python3 scripts/render_audio.py volumes/volume-03-shopping-and-dining/audio/track-scripts.json --output build/audio/EN-021`. The provisional voice is robotic and not accepted; see [audio QA](../docs/AUDIO-PILOT-QA.md). The audio-pilot workflow uploads temporary candidates; verify the actual artifact before marking remote delivery complete.
 
 Optional neural candidate: install piper-tts==1.9.0, obtain the documented model/config/card, then pass --piper-model to the same EN-021 renderer. See [neural pilot plan](../docs/NEURAL-AUDIO-PILOT.md). Not locally tested; initial connected runner build and downloaded output verified. The model revision and hashes are now pinned in the workflow, pending a new run.
+
+## Companion PDF build (EDU-03)
+On Linux with DejaVu Sans fonts installed at `/usr/share/fonts/truetype/dejavu`, run `python -m pip install reportlab==4.4.4 PyMuPDF==1.26.5 Pillow==11.3.0 fonttools==4.59.2` then `python scripts/render_companion.py`. Produces Volume 01 and 02 PDFs in each companion folder, and `build/edu03/` page images, contact sheets and QA JSON. Do not overwrite the accepted binary without versioning and review. See [EDU-03 handoff](../docs/handoffs/EDU-03.md) for remote evidence.

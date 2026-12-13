@@ -19,7 +19,7 @@ Source: [EN-009 visual text](../scenes/EN-009.txt). Source Git blob: `305e4a27a2
    Linking /r/; weak are /ə/ is possible.
 
 3. **My shoes are on the bottom shelf.**  
-   /maɪ ʃuːz ɑː ɒn ðə ˈbɒtəm ʃelf/  
+   /maɪ ʃuːz ɑːr ɒn ðə ˈbɒtəm ʃelf/  
    Natural speech: My SHOES‿are‿on the BOTTOM SHELF.  
    Link shoes‿are; linking /r/ in are‿on in non-rhotic speech.
 

@@ -63,3 +63,23 @@ Eight new UTF-8 Markdown drafts, all in `volumes/volume-02-transport-and-travel/
 | EN-020_Speaking-IPA.md | 2422 | 41cd5f2076b30c4430776a674b43062bd3d3f2e0fe380acd9eba8f145aeae19c | 0bd16aea88fa86139e348cd8b1da5e1833a307e0 |
 
 20 draft companions EN-001–020; no new PDFs, audio or other binary assets. See [EDU-02 handoff](handoffs/EDU-02.md).
+
+## EDU-03 reviewed companion PDFs — 2026-12-13
+Actual remote build, 20 rasterised pages inspected; exact PDF bytes fetched and verified against SHA-256 and Git blob. See [handoff](handoffs/EDU-03.md) and [QA data](EDU-03-QA.json). No original assets replaced. Previous EDU draft checksums above are historical snapshots; eight reviewed source revisions below.
+
+| Path | Bytes | SHA-256 | Git blob |
+|---|---:|---|---|
+| volumes/volume-01-home-and-daily-life/companion/Lingora_Volume-01_Speaking-and-IPA_Companion_A4.pdf | 82602 | 52f8d69cc32a4cad0b2fea0da5ca24629a11ba2845d16daaf15c7acedfed2973 | 553d0d54bd065ee40b073e730a9497844de5cd20 |
+| volumes/volume-02-transport-and-travel/companion/Lingora_Volume-02_Speaking-and-IPA_Companion_A4.pdf | 82962 | ab334941c45f1d14b686aa5cf1234a523bb7c132a83702eda35aca41dab2daf4 | 90d0122f5db9275a9a7df249096b78966c935e62 |
+
+Reviewed source Git blobs:
+- `volumes/volume-01-home-and-daily-life/companion/EN-006_Speaking-IPA.md`: `c2e50113485f5a475f032724860af092186dceb9`
+- `volumes/volume-01-home-and-daily-life/companion/EN-007_Speaking-IPA.md`: `e11887216c25c9d6bbd5c1281144e7404fdacc79`
+- `volumes/volume-01-home-and-daily-life/companion/EN-009_Speaking-IPA.md`: `b7a94dff620bde44dea5c203414dd085a7b365d0`
+- `volumes/volume-02-transport-and-travel/companion/EN-012_Speaking-IPA.md`: `61d3fc88328acd6c8f2b3fd9609e8b97dd7ef0cd`
+- `volumes/volume-02-transport-and-travel/companion/EN-013_Speaking-IPA.md`: `335966d5b6ba8474f89fbaca1b59f74b7ae323c9`
+- `volumes/volume-02-transport-and-travel/companion/EN-016_Speaking-IPA.md`: `5bd9196e3967aa6d6e6a238e4e44c40945752647`
+- `volumes/volume-02-transport-and-travel/companion/EN-017_Speaking-IPA.md`: `5dafba3f496d9fd93bd7691dfe195aa2ac56c93e`
+- `volumes/volume-02-transport-and-travel/companion/EN-019_Speaking-IPA.md`: `60ddaf366184c850ebac7c35d0e18c033976805b`
+
+Generated companion PDF coverage 30/60. No final release or audio/physical-print acceptance claimed.

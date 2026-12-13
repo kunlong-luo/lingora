@@ -11,7 +11,7 @@ Source: [EN-007 visual text](../scenes/EN-007.txt). Source Git blob: `0b7a957d7e
 1. **This is my home office.**  
    /ðɪs ɪz maɪ ˌhəʊm ˈɒfɪs/  
    Natural speech: This‿is my HOME OFFice.  
-   Link this‿is; keep my unstressed.
+   Link this‿is; my is often unstressed.
 
 2. **The laptop is next to the monitor.**  
    /ðə ˈlæptɒp ɪz nekst tə ðə ˈmɒnɪtə/  
@@ -34,7 +34,7 @@ Source: [EN-007 visual text](../scenes/EN-007.txt). Source Git blob: `0b7a957d7e
    Weak can /kən/ and your /jə/ are possible.
 
 6. **I take notes during meetings.**  
-   /aɪ teɪk nəʊts ˈdjʊərɪŋ ˈmiːtɪŋz/  
+   /aɪ teɪk nəʊts ˈdʒʊərɪŋ ˈmiːtɪŋz/  
    Natural speech: I take NOTES during MEETings.  
    Stress notes and meetings; no obligatory elision.
 
