@@ -62,21 +62,21 @@ def page(c,title,rows,grammar,vol,i):
     c.setFillColor(HexColor(NAVY));c.rect(M,H-32,W-2*M,3,fill=1,stroke=0)
     write(c,f'LINGORA  /  VOLUME {vol:02}  /  BRITISH ENGLISH  /  A1–A2',M,H-38,W-2*M,10,'Bold',BLUE)
     write(c,title,M,H-53,W-2*M,22,'Bold',NAVY)
-    top=H-85; gap=12; left=455; right=W-2*M-left-gap; rx=M+left+gap
+    top=H-80; gap=12; left=465; right=W-2*M-left-gap; rx=M+left+gap
     band(c,'SPEAKING PRACTICE',M,top,left)
     band(c,'GRAMMAR & SUBSTITUTION',rx,top,right)
-    y=top-29; bottom=58
-    h=(y-bottom-5*4)/6
+    y=top-28; bottom=55
+    h=(y-bottom-5*3)/6
     for sentence,ipa,natural,note in rows:
         panel(c,M,y,left,h)
-        x=M+10; ty=y-5; wid=left-20
+        x=M+10; ty=y-4; wid=left-20
         ty=write(c,sentence,x,ty,wid,11.2,'Bold',NAVY,13.2)
         ty=write(c,ipa,x,ty-1,wid,10.8,'Body',BLUE,12.7)
         ty=write(c,natural,x,ty-1,wid,10.4,'Bold',INK,12)
-        ty=write(c,note,x,ty-1,wid,9.4,'Body',INK,10.7)
-        assert ty>=y-h,(title,sentence,ty,y-h)
-        y-=h+4
-    y=top-29
+        ty=write(c,note,x,ty-1,wid,9.4,'Body',INK,10.5)
+        assert ty>=y-h+1,(title,sentence,ty,y-h)
+        y-=h+3
+    y=top-28
     for pattern,description,substitutions in grammar:
         height=105
         panel(c,rx,y,right,height)
