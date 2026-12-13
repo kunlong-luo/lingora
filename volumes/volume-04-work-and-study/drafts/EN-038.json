@@ -1,0 +1,143 @@
+{
+  "n": 38,
+  "title": "Library",
+  "ipa": "/ˈlaɪbrəri/",
+  "volume": "WORK & STUDY",
+  "status": "proposed teaching text only; photo and coordinates pending",
+  "photo_brief": "Welcoming library with shelving, reading desk, library counter and clearly visible books and stationery; no readable personal data.",
+  "vocabulary": [
+    [
+      "bookshelf",
+      "/ˈbʊkʃelf/"
+    ],
+    [
+      "book",
+      "/bʊk/"
+    ],
+    [
+      "library card",
+      "/ˈlaɪbrəri kɑːd/"
+    ],
+    [
+      "librarian",
+      "/laɪˈbreəriən/"
+    ],
+    [
+      "counter",
+      "/ˈkaʊntə/"
+    ],
+    [
+      "computer",
+      "/kəmˈpjuːtə/"
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/"
+    ],
+    [
+      "barcode scanner",
+      "/ˈbɑːkəʊd ˌskænə/"
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/"
+    ],
+    [
+      "reading table",
+      "/ˈriːdɪŋ ˌteɪbəl/"
+    ],
+    [
+      "chair",
+      "/tʃeə/"
+    ],
+    [
+      "desk lamp",
+      "/ˈdesk læmp/"
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/"
+    ],
+    [
+      "pencil",
+      "/ˈpensəl/"
+    ],
+    [
+      "bookmark",
+      "/ˈbʊkmɑːk/"
+    ],
+    [
+      "magazine",
+      "/ˌmæɡəˈziːn/"
+    ],
+    [
+      "newspaper",
+      "/ˈnjuːzpeɪpə/"
+    ],
+    [
+      "dictionary",
+      "/ˈdɪkʃənəri/"
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/"
+    ],
+    [
+      "clock",
+      "/klɒk/"
+    ]
+  ],
+  "phrases": [
+    "borrow a book",
+    "return a book",
+    "show your card",
+    "look for a title",
+    "read a magazine",
+    "use the computer",
+    "find a seat",
+    "study quietly",
+    "take some notes",
+    "ask the librarian",
+    "renew a book",
+    "keep your voice down"
+  ],
+  "adj": [
+    "quiet / noisy",
+    "available / unavailable",
+    "old / new"
+  ],
+  "prep": [
+    "on the shelf",
+    "at the counter",
+    "between the shelves",
+    "by the window"
+  ],
+  "sent": [
+    "Can I borrow this book?",
+    "When is it due back?",
+    "Where are the English books?",
+    "I'd like to renew this book.",
+    "Is anyone sitting here?",
+    "Please keep your voice down."
+  ],
+  "cs": [
+    [
+      "Can‿I BORROW this BOOK?",
+      "Weak can /kən/; linking"
+    ],
+    [
+      "When‿is‿it DUE BACK?",
+      "Linking between words"
+    ],
+    [
+      "I'd LIKE to reNEW this BOOK.",
+      "Weak to /tə/"
+    ]
+  ],
+  "q": [
+    "What can you borrow?",
+    "Where is the reading table?",
+    "What do you like to read?"
+  ],
+  "challenge": "Describe your visit to a library."
+}

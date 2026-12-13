@@ -71,3 +71,8 @@
 - Reviewed EN-001–020 language; eight Markdown source revisions; original sentences preserved. Selected Cambridge UK pronunciation evidence recorded, not exhaustive dictionary audit.
 - Added reusable companion renderer and compiled two ten-page PDFs; first layout check failed, corrected, second remote build succeeded. Actual 20-page raster previews inspected and PDF byte SHA-256 matched independent retrieval.
 - Recorded QA data and handoff, generated companion coverage 30/60. No original visual, audio or physical-print acceptance claimed. Next VIS-04.
+
+## 2026-12-13 — VIS-04 partial
+- Produced independent EN-031 photorealistic photo, anchored JSON, actual A4 sample and inspected 2x render; fixed geometry and text checks passed locally.
+- Added ten teaching drafts (nine prospective without photo anchors), explicitly outside canonical build path. Rejected off-spec generated posters and fictitious completion graphic.
+- Recorded local asset hashes, binary-transfer blocker and same-ID handoff. No whole-volume PDF, remote photo or full VIS-04 acceptance claimed.

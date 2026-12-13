@@ -1,0 +1,38 @@
+{
+  "n": 31,
+  "title": "Office",
+  "ipa": "/ˈɒfɪs/",
+  "photo": "EN-031.png",
+  "labels": [
+    ["window", "/ˈwɪndəʊ/", [160,330], [25,250]],
+    ["bookcase", "/ˈbʊkkeɪs/", [590,230], [535,20]],
+    ["clock", "/klɒk/", [1065,115], [945,210]],
+    ["noticeboard", "/ˈnəʊtɪsbɔːd/", [1395,180], [1280,20]],
+    ["filing cabinet", "/ˈfaɪlɪŋ ˌkæbɪnət/", [1104,400], [1110,290]],
+    ["printer", "/ˈprɪntə/", [1350,450], [1260,510]],
+    ["monitor", "/ˈmɒnɪtə/", [710,453], [590,290]],
+    ["desk lamp", "/ˈdesk læmp/", [925,421], [865,340]],
+    ["office chair", "/ˈɒfɪs tʃeə/", [190,680], [22,820]],
+    ["desk", "/desk/", [1190,747], [1050,800]],
+    ["keyboard", "/ˈkiːbɔːd/", [685,610], [540,730]],
+    ["notebook", "/ˈnəʊtbʊk/", [754,665], [560,840]],
+    ["telephone", "/ˈtelɪfəʊn/", [480,531], [315,600]]
+  ],
+  "nums": [
+    ["blinds", "/blaɪndz/", [215,100], [220,205]],
+    ["plant", "/plɑːnt/", [415,401], [290,350]],
+    ["mug", "/mʌɡ/", [555,556], [520,510]],
+    ["mouse", "/maʊs/", [849,630], [870,660]],
+    ["pen", "/pen/", [834,673], [930,735]],
+    ["ring binder", "/ˈrɪŋ ˌbaɪndə/", [1060,665], [1150,610]],
+    ["wastepaper bin", "/ˈweɪstpeɪpə bɪn/", [1370,805], [1450,720]]
+  ],
+  "phrases": ["sit at a desk", "turn on the monitor", "type on the keyboard", "answer the phone", "make a phone call", "check your emails", "write a note", "print a document", "file some papers", "adjust the chair", "open the blinds", "take a short break"],
+  "adj": ["tidy / messy", "bright / dark", "quiet / noisy"],
+  "prep": ["on the desk", "by the window", "behind the desk", "next to the chair"],
+  "sent": ["I usually sit at this desk.", "Could you print this for me?", "I'll check my emails first.", "The notebook is on the desk.", "Can you answer the phone?", "Let's take a short break."],
+  "cs": [["I usually SIT‿at this DESK.", "Linking: sit‿at; weak at /ət/"], ["Could you PRINT this for ME?", "Weak for /fə/ before me"], ["LET'S TAKE‿a short BREAK.", "Contraction: let us; weak a /ə/"]],
+  "q": ["What can you see on the desk?", "Where is the printer?", "What do you do at work?"],
+  "challenge": "Describe your ideal office.",
+  "volume": "WORK & STUDY"
+}

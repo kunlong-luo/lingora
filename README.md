@@ -40,3 +40,5 @@ EDU-01: six English-only companion drafts EN-001–006 recovered from historical
 EDU-02: eight additional EN-013–020 speaking/IPA drafts; all 20 scenes in Volumes 01–02 have companion Markdown drafts. See [handoff](docs/handoffs/EDU-02.md). Next EDU-03: linguistic review and two print-ready companion PDFs, subject to QA.
 
 EDU-03: EN-001–020 reviewed and compiled into two actual ten-page English-only A4 landscape PDFs. Digital QA and checksums passed; original visual-page verification, comprehensive independent dictionary/listening and physical-print checks remain. See [EDU-03 handoff](docs/handoffs/EDU-03.md) and [QA data](docs/EDU-03-QA.json). Next VIS-04.
+
+VIS-04 partial: EN-031 local rendered sample and ten Volume 04 teaching drafts; remaining photos, source promotion, full visual PDF and durable binary delivery are pending. See [VIS-04 handoff](docs/handoffs/VIS-04.md).

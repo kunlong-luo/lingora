@@ -1,0 +1,143 @@
+{
+  "n": 36,
+  "title": "Reception",
+  "ipa": "/rɪˈsepʃən/",
+  "volume": "WORK & STUDY",
+  "status": "proposed teaching text only; photo and coordinates pending",
+  "photo_brief": "Bright business reception with receptionist, visitor, reception desk, seating and check-in objects; no readable personal data.",
+  "vocabulary": [
+    [
+      "receptionist",
+      "/rɪˈsepʃənɪst/"
+    ],
+    [
+      "visitor",
+      "/ˈvɪzɪtə/"
+    ],
+    [
+      "reception desk",
+      "/rɪˈsepʃən desk/"
+    ],
+    [
+      "computer",
+      "/kəmˈpjuːtə/"
+    ],
+    [
+      "telephone",
+      "/ˈtelɪfəʊn/"
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/"
+    ],
+    [
+      "visitor badge",
+      "/ˈvɪzɪtə bædʒ/"
+    ],
+    [
+      "sign-in sheet",
+      "/ˈsaɪn ɪn ʃiːt/"
+    ],
+    [
+      "pen",
+      "/pen/"
+    ],
+    [
+      "sofa",
+      "/ˈsəʊfə/"
+    ],
+    [
+      "armchair",
+      "/ˈɑːmtʃeə/"
+    ],
+    [
+      "coffee table",
+      "/ˈkɒfi ˌteɪbəl/"
+    ],
+    [
+      "plant",
+      "/plɑːnt/"
+    ],
+    [
+      "clock",
+      "/klɒk/"
+    ],
+    [
+      "lift",
+      "/lɪft/"
+    ],
+    [
+      "door",
+      "/dɔː/"
+    ],
+    [
+      "floor",
+      "/flɔː/"
+    ],
+    [
+      "brochure",
+      "/ˈbrəʊʃə/"
+    ],
+    [
+      "magazine",
+      "/ˌmæɡəˈziːn/"
+    ],
+    [
+      "bag",
+      "/bæɡ/"
+    ]
+  ],
+  "phrases": [
+    "say hello",
+    "ask for help",
+    "sign in",
+    "show your ID",
+    "collect a badge",
+    "wait in reception",
+    "take a seat",
+    "make an appointment",
+    "ask for directions",
+    "call a colleague",
+    "use the lift",
+    "sign out"
+  ],
+  "adj": [
+    "busy / quiet",
+    "open / closed",
+    "friendly / unfriendly"
+  ],
+  "prep": [
+    "at reception",
+    "behind the desk",
+    "on the sofa",
+    "by the lift"
+  ],
+  "sent": [
+    "Good morning. How can I help?",
+    "I've got an appointment at ten.",
+    "Could you sign in, please?",
+    "Who are you here to see?",
+    "Please take a seat over there.",
+    "The lift is on your left."
+  ],
+  "cs": [
+    [
+      "I've GOT‿an appointment at TEN.",
+      "Linking: got‿an"
+    ],
+    [
+      "Could you SIGN‿in, PLEASE?",
+      "Linking: sign‿in"
+    ],
+    [
+      "The LIFT is on your LEFT.",
+      "Weak the /ðə/"
+    ]
+  ],
+  "q": [
+    "Who is behind the desk?",
+    "Where is the lift?",
+    "What do you say on arrival?"
+  ],
+  "challenge": "Check in as a visitor."
+}

@@ -1,0 +1,143 @@
+{
+  "n": 34,
+  "title": "Server room",
+  "ipa": "/ˈsɜːvə ruːm/",
+  "volume": "WORK & STUDY",
+  "status": "proposed teaching text only; photo and coordinates pending",
+  "photo_brief": "Clean data centre aisle with front-facing racks, identifiable hardware and safety signage without readable company identifiers; equipment arranged safely.",
+  "vocabulary": [
+    [
+      "server",
+      "/ˈsɜːvə/"
+    ],
+    [
+      "rack",
+      "/ræk/"
+    ],
+    [
+      "network switch",
+      "/ˈnetwɜːk swɪtʃ/"
+    ],
+    [
+      "cable",
+      "/ˈkeɪbəl/"
+    ],
+    [
+      "patch panel",
+      "/ˈpætʃ ˌpænəl/"
+    ],
+    [
+      "indicator light",
+      "/ˈɪndɪkeɪtə laɪt/"
+    ],
+    [
+      "power socket",
+      "/ˈpaʊə ˌsɒkɪt/"
+    ],
+    [
+      "vent",
+      "/vent/"
+    ],
+    [
+      "fan",
+      "/fæn/"
+    ],
+    [
+      "screen",
+      "/skriːn/"
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/"
+    ],
+    [
+      "door",
+      "/dɔː/"
+    ],
+    [
+      "handle",
+      "/ˈhændəl/"
+    ],
+    [
+      "lock",
+      "/lɒk/"
+    ],
+    [
+      "floor tile",
+      "/ˈflɔː taɪl/"
+    ],
+    [
+      "ceiling",
+      "/ˈsiːlɪŋ/"
+    ],
+    [
+      "light",
+      "/laɪt/"
+    ],
+    [
+      "label",
+      "/ˈleɪbəl/"
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/"
+    ],
+    [
+      "toolbox",
+      "/ˈtuːlbɒks/"
+    ]
+  ],
+  "phrases": [
+    "check the server",
+    "monitor the network",
+    "check the temperature",
+    "read the label",
+    "inspect a cable",
+    "report a fault",
+    "check the connection",
+    "open a ticket",
+    "check the status",
+    "close the rack door",
+    "back up the data",
+    "follow safety rules"
+  ],
+  "adj": [
+    "hot / cold",
+    "active / inactive",
+    "safe / unsafe"
+  ],
+  "prep": [
+    "in the rack",
+    "on the panel",
+    "above the switch",
+    "between the racks"
+  ],
+  "sent": [
+    "The server is running.",
+    "Is the network working?",
+    "This light is green.",
+    "We need to check the temperature.",
+    "There's a fault with the server.",
+    "Please report the issue."
+  ],
+  "cs": [
+    [
+      "The SERVER is RUNNING.",
+      "Weak the /ðə/"
+    ],
+    [
+      "Is the NETWORK WORKING?",
+      "Weak the /ðə/"
+    ],
+    [
+      "We NEED to CHECK the temperature.",
+      "Weak to /tə/"
+    ]
+  ],
+  "q": [
+    "How many racks can you see?",
+    "Where are the cables?",
+    "What does a server do?"
+  ],
+  "challenge": "Describe a server room."
+}

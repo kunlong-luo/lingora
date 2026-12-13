@@ -1,0 +1,143 @@
+{
+  "n": 35,
+  "title": "Job interview",
+  "ipa": "/ˈdʒɒb ˌɪntəvjuː/",
+  "volume": "WORK & STUDY",
+  "status": "proposed teaching text only; photo and coordinates pending",
+  "photo_brief": "Professional in-person interview, two adults across a table with application documents and visible office objects. Natural posture, no readable personal information.",
+  "vocabulary": [
+    [
+      "interviewer",
+      "/ˈɪntəvjuːə/"
+    ],
+    [
+      "candidate",
+      "/ˈkændɪdət/"
+    ],
+    [
+      "table",
+      "/ˈteɪbəl/"
+    ],
+    [
+      "chair",
+      "/tʃeə/"
+    ],
+    [
+      "CV",
+      "/ˌsiː ˈviː/"
+    ],
+    [
+      "folder",
+      "/ˈfəʊldə/"
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/"
+    ],
+    [
+      "pen",
+      "/pen/"
+    ],
+    [
+      "laptop",
+      "/ˈlæptɒp/"
+    ],
+    [
+      "glass",
+      "/ɡlɑːs/"
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/"
+    ],
+    [
+      "watch",
+      "/wɒtʃ/"
+    ],
+    [
+      "jacket",
+      "/ˈdʒækɪt/"
+    ],
+    [
+      "shirt",
+      "/ʃɜːt/"
+    ],
+    [
+      "bag",
+      "/bæɡ/"
+    ],
+    [
+      "clock",
+      "/klɒk/"
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/"
+    ],
+    [
+      "door",
+      "/dɔː/"
+    ],
+    [
+      "plant",
+      "/plɑːnt/"
+    ],
+    [
+      "name badge",
+      "/ˈneɪm bædʒ/"
+    ]
+  ],
+  "phrases": [
+    "apply for a job",
+    "introduce yourself",
+    "talk about experience",
+    "answer a question",
+    "give an example",
+    "explain your skills",
+    "ask about the role",
+    "discuss the salary",
+    "take a seat",
+    "hand over your CV",
+    "make eye contact",
+    "thank the interviewer"
+  ],
+  "adj": [
+    "confident / nervous",
+    "formal / informal",
+    "experienced / inexperienced"
+  ],
+  "prep": [
+    "at the table",
+    "opposite the candidate",
+    "on the table",
+    "by the door"
+  ],
+  "sent": [
+    "Thank you for inviting me.",
+    "I've worked in software for years.",
+    "Could you tell me about the role?",
+    "I enjoy solving problems.",
+    "When would I start?",
+    "It was nice to meet you."
+  ],
+  "cs": [
+    [
+      "Thank you for INVITING me.",
+      "Weak for /fər/ before vowel"
+    ],
+    [
+      "Could you TELL me about the ROLE?",
+      "Weak the /ðə/"
+    ],
+    [
+      "It was NICE to MEET you.",
+      "Weak to /tə/"
+    ]
+  ],
+  "q": [
+    "Who is asking questions?",
+    "What is on the table?",
+    "How would you introduce yourself?"
+  ],
+  "challenge": "Introduce yourself for a job."
+}

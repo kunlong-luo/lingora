@@ -34,16 +34,16 @@ Reported visual production: 30/60; generated companion PDF coverage: 30/60 (Volu
 | EN-028 | Clothes shop | Reported produced | Reported produced | Pending | Structured JSON + photo + companion PDF; full visual PDF pending |
 | EN-029 | Shopping centre | Reported produced | Reported produced | Pending | Structured JSON + photo + companion PDF; full visual PDF pending |
 | EN-030 | Convenience store | Reported produced | Reported produced | Pending | Structured JSON + photo + companion PDF; full visual PDF pending |
-| EN-031 | Office | Planned | Planned | Pending | Not started |
-| EN-032 | Meeting room | Planned | Planned | Pending | Not started |
-| EN-033 | Developer workspace | Planned | Planned | Pending | Not started |
-| EN-034 | Server room | Planned | Planned | Pending | Not started |
-| EN-035 | Job interview | Planned | Planned | Pending | Not started |
-| EN-036 | Reception | Planned | Planned | Pending | Not started |
-| EN-037 | Break room | Planned | Planned | Pending | Not started |
-| EN-038 | Library | Planned | Planned | Pending | Not started |
-| EN-039 | Classroom | Planned | Planned | Pending | Not started |
-| EN-040 | Factory workshop | Planned | Planned | Pending | Not started |
+| EN-031 | Office | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
+| EN-032 | Meeting room | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
+| EN-033 | Developer workspace | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
+| EN-034 | Server room | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
+| EN-035 | Job interview | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
+| EN-036 | Reception | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
+| EN-037 | Break room | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
+| EN-038 | Library | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
+| EN-039 | Classroom | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
+| EN-040 | Factory workshop | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
 | EN-041 | Park | Planned | Planned | Pending | Not started |
 | EN-042 | Gym | Planned | Planned | Pending | Not started |
 | EN-043 | Swimming pool | Planned | Planned | Pending | Not started |
@@ -112,3 +112,6 @@ Eight EN-013–020 English-only companion drafts complete; 20/20 draft scenes EN
 
 ## EDU-03 — complete (editorial and digital PDF QA scope)
 20/20 scenes reviewed, 120 source sentences/IPA/speech notes, 60 grammar patterns and 120 substitutions. Two 10-page companion PDFs generated, rendered, inspected, extracted and checksummed; 30/60 companion PDF pages across three volumes now in Git. Original visual match (six interleaved extract sentences), exhaustive independent dictionary review, actual listening and physical print remain open. See [handoff](docs/handoffs/EDU-03.md), [QA data](docs/EDU-03-QA.json). Next VIS-04 only.
+
+## VIS-04 — partial, resume same ID
+One EN-031 local independent generated photo and actual A4 sample passed digital geometry and visual review; exact photo/PDF bytes not remotely imported. Ten draft teaching records in Volume 04 drafts/ (only EN-031 has measured photo anchors). EN-032–040 photos, canonical pairs and full ten-page PDF pending. Reported historical visual count remains 30/60, canonical visual source count remains 3/60, no change to companion/audio coverage. See [VIS-04 handoff](docs/handoffs/VIS-04.md). Do not advance to EDU-04/VIS-05.

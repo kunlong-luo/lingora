@@ -38,3 +38,6 @@ Volume 02 and Volume 03: all 20 pages passed at 0.15 pt. Volume 01: 9 of 10 page
 The GitHub Actions workflow is committed and configured to build all structured scene sources, preflight them and upload PDF previews. The first run and downloaded output are now independently verified. Local render parity above remains valid.
 
 First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515): build/preflight/upload succeeded; actual ZIP and all three PDF previews independently verified. Artifact expires 2027-01-12 UTC; not a final release. See [remote build QA](REMOTE-BUILD-QA.md).
+
+## VIS-04 partial sample
+EN-031 Office actual local one-page render using unchanged v1 layout (local text copy of renderer): 0.15 pt page/frame/heading/bounds checks passed, 2x raster inspected, 20 anchors and extracted teaching text checked, embedded Noto Sans fonts. No pixel parity claim for this new scene; no full volume/physical test. See [VIS-04 handoff](handoffs/VIS-04.md).

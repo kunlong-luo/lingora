@@ -1,0 +1,143 @@
+{
+  "n": 40,
+  "title": "Factory workshop",
+  "ipa": "/ˈfæktəri ˈwɜːkʃɒp/",
+  "volume": "WORK & STUDY",
+  "status": "proposed teaching text only; photo and coordinates pending",
+  "photo_brief": "Safe, tidy light-industrial workshop with inactive machine, workbench, personal protective equipment and visible hand tools. No unsafe operations or readable company marks.",
+  "vocabulary": [
+    [
+      "workbench",
+      "/ˈwɜːkbentʃ/"
+    ],
+    [
+      "machine",
+      "/məˈʃiːn/"
+    ],
+    [
+      "toolbox",
+      "/ˈtuːlbɒks/"
+    ],
+    [
+      "spanner",
+      "/ˈspænə/"
+    ],
+    [
+      "screwdriver",
+      "/ˈskruːdraɪvə/"
+    ],
+    [
+      "pliers",
+      "/ˈplaɪəz/"
+    ],
+    [
+      "hammer",
+      "/ˈhæmə/"
+    ],
+    [
+      "tape measure",
+      "/ˈteɪp ˌmeʒə/"
+    ],
+    [
+      "vice",
+      "/vaɪs/"
+    ],
+    [
+      "drill",
+      "/drɪl/"
+    ],
+    [
+      "safety goggles",
+      "/ˈseɪfti ˌɡɒɡəlz/"
+    ],
+    [
+      "gloves",
+      "/ɡlʌvz/"
+    ],
+    [
+      "hard hat",
+      "/ˈhɑːd hæt/"
+    ],
+    [
+      "ear defenders",
+      "/ˈɪə dɪˌfendəz/"
+    ],
+    [
+      "safety boots",
+      "/ˈseɪfti buːts/"
+    ],
+    [
+      "shelf",
+      "/ʃelf/"
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/"
+    ],
+    [
+      "warning sign",
+      "/ˈwɔːnɪŋ saɪn/"
+    ],
+    [
+      "first aid kit",
+      "/ˌfɜːst ˈeɪd kɪt/"
+    ],
+    [
+      "emergency stop",
+      "/ɪˈmɜːdʒənsi stɒp/"
+    ]
+  ],
+  "phrases": [
+    "wear safety goggles",
+    "put on your gloves",
+    "follow the instructions",
+    "check your tools",
+    "measure a part",
+    "report a fault",
+    "keep the area clear",
+    "ask the supervisor",
+    "check the safety sign",
+    "tidy the workbench",
+    "put the tools away",
+    "wash your hands"
+  ],
+  "adj": [
+    "safe / unsafe",
+    "heavy / light",
+    "clean / dirty"
+  ],
+  "prep": [
+    "on the workbench",
+    "in the toolbox",
+    "by the machine",
+    "on the shelf"
+  ],
+  "sent": [
+    "Please wear your safety goggles.",
+    "Where are the gloves?",
+    "This tool is too heavy.",
+    "We need to check the machine.",
+    "Could you pass me the spanner?",
+    "Let's tidy the workbench."
+  ],
+  "cs": [
+    [
+      "Please WEAR your safety GOGGLES.",
+      "Weak your /jə/"
+    ],
+    [
+      "Where‿are the GLOVES?",
+      "Linking r before are"
+    ],
+    [
+      "We NEED to CHECK the machine.",
+      "Weak to /tə/"
+    ]
+  ],
+  "q": [
+    "What safety equipment can you see?",
+    "Where are the tools?",
+    "Why do we wear goggles?"
+  ],
+  "challenge": "Describe a safe workshop."
+}

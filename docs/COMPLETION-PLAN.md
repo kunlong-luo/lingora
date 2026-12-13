@@ -15,7 +15,7 @@ Status: READY, BLOCKED, or DONE for the specific scope. Dates below are planning
 | EDU-01 | EDU | English-only EN-001–006 from notes | Existing notes/text | DONE | 6 full drafts, preserve original sentences |
 | EDU-02 | EDU | EN-013–020 companion drafts | Existing text | DONE | 8 drafts, original sentences matched |
 | EDU-03 | EDU | Review EN-001–020 including 6 existing drafts | EDU-01, EDU-02 | DONE | Dictionary/proofreading, 2 ten-page companion PDFs rendered and inspected |
-| VIS-04 | VIS | EN-031–040 | Locked renderer | READY | 10 photos, canonical JSON, label/linguistic QA, 10-page PDF |
+| VIS-04 | VIS | EN-031–040 | Locked renderer | READY (partial) | 10 photos, canonical JSON, label/linguistic QA, 10-page PDF |
 | VIS-05 | VIS | EN-041–050 | Locked renderer | READY | Same |
 | VIS-06 | VIS | EN-051–060 | Locked renderer | READY | Same |
 | EDU-04 | EDU | EN-031–040 companions | VIS-04 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
@@ -60,3 +60,5 @@ EDU-01 DONE at defined draft scope; six new drafts, twelve total EN-001–012. N
 EDU-02 DONE at defined draft scope: eight additional drafts, 20/20 EN-001–020 drafts, 48/48 source sentences matched. EDU-03 READY; no final PDF or accepted audio count change. See [handoff](handoffs/EDU-02.md).
 
 EDU-03 DONE at editorial/technical PDF scope: two 10-page PDFs actual render and visual review passed, source and checksum evidence in [handoff](handoffs/EDU-03.md). Generated companion PDF coverage 30/60; final independent language and physical printing QA still pending. Next sequential ID: VIS-04. No audio/visual production status change.
+
+VIS-04 partial: one local digitally checked EN-031 sample, ten draft teaching records, nine independent photos and full-volume PDF still pending; no durable new visual binary. Resume same task, [handoff](handoffs/VIS-04.md). EDU-04 awaits canonical text. Do not revise throughput forecast from an incomplete first batch.

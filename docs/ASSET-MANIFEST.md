@@ -83,3 +83,6 @@ Reviewed source Git blobs:
 - `volumes/volume-02-transport-and-travel/companion/EN-019_Speaking-IPA.md`: `60ddaf366184c850ebac7c35d0e18c033976805b`
 
 Generated companion PDF coverage 30/60. No final release or audio/physical-print acceptance claimed.
+
+## VIS-04 partial source delivery
+Ten Volume 04 draft records under `volumes/volume-04-work-and-study/drafts/`: EN-031 anchored to an actual local generated photo; EN-032–040 proposed teaching text only. Exact local photo/PDF SHA-256 and calculated Git blob IDs recorded in [VIS-04 handoff](handoffs/VIS-04.md); not remote binary paths. No new canonical source, approved visual PDF or photo counted in Git. No license asserted.

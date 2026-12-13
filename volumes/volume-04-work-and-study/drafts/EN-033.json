@@ -1,0 +1,143 @@
+{
+  "n": 33,
+  "title": "Developer workspace",
+  "ipa": "/dɪˈveləpə ˈwɜːkspeɪs/",
+  "volume": "WORK & STUDY",
+  "status": "proposed teaching text only; photo and coordinates pending",
+  "photo_brief": "Software developer desk with dual screens, clearly visible computer peripherals, small tools and stationery; no invented code as teaching text.",
+  "vocabulary": [
+    [
+      "monitor",
+      "/ˈmɒnɪtə/"
+    ],
+    [
+      "laptop",
+      "/ˈlæptɒp/"
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/"
+    ],
+    [
+      "mouse",
+      "/maʊs/"
+    ],
+    [
+      "headphones",
+      "/ˈhedfəʊnz/"
+    ],
+    [
+      "webcam",
+      "/ˈwebkæm/"
+    ],
+    [
+      "microphone",
+      "/ˈmaɪkrəfəʊn/"
+    ],
+    [
+      "desk",
+      "/desk/"
+    ],
+    [
+      "chair",
+      "/tʃeə/"
+    ],
+    [
+      "mouse mat",
+      "/ˈmaʊs mæt/"
+    ],
+    [
+      "cable",
+      "/ˈkeɪbəl/"
+    ],
+    [
+      "charger",
+      "/ˈtʃɑːdʒə/"
+    ],
+    [
+      "socket",
+      "/ˈsɒkɪt/"
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/"
+    ],
+    [
+      "pen",
+      "/pen/"
+    ],
+    [
+      "mug",
+      "/mʌɡ/"
+    ],
+    [
+      "desk lamp",
+      "/ˈdesk læmp/"
+    ],
+    [
+      "phone",
+      "/fəʊn/"
+    ],
+    [
+      "USB hub",
+      "/ˌjuː es ˈbiː hʌb/"
+    ],
+    [
+      "computer",
+      "/kəmˈpjuːtə/"
+    ]
+  ],
+  "phrases": [
+    "write some code",
+    "fix a bug",
+    "run a test",
+    "save a file",
+    "open a terminal",
+    "check the logs",
+    "review the code",
+    "join a call",
+    "plug in the charger",
+    "use a keyboard",
+    "restart the computer",
+    "push a change"
+  ],
+  "adj": [
+    "fast / slow",
+    "online / offline",
+    "simple / complex"
+  ],
+  "prep": [
+    "on the screen",
+    "at the desk",
+    "next to the laptop",
+    "behind the monitor"
+  ],
+  "sent": [
+    "I'm working on a new feature.",
+    "Could you check this code?",
+    "There's a bug in the app.",
+    "I'll run the tests again.",
+    "The server is back online.",
+    "Let's fix this issue first."
+  ],
+  "cs": [
+    [
+      "I'm WORKING‿on a new FEATURE.",
+      "Linking: working‿on"
+    ],
+    [
+      "There's a BUG‿in the APP.",
+      "Linking: bug‿in"
+    ],
+    [
+      "I'll RUN the TESTS again.",
+      "Contraction: I will"
+    ]
+  ],
+  "q": [
+    "What is on the desk?",
+    "What do you use to type?",
+    "What are you working on?"
+  ],
+  "challenge": "Describe your workspace."
+}

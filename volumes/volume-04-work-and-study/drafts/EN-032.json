@@ -1,0 +1,143 @@
+{
+  "n": 32,
+  "title": "Meeting room",
+  "ipa": "/ˈmiːtɪŋ ruːm/",
+  "volume": "WORK & STUDY",
+  "status": "proposed teaching text only; photo and coordinates pending",
+  "photo_brief": "Bright UK office conference room, one large table, presentation equipment and individually visible stationery; no captions or text overlays.",
+  "vocabulary": [
+    [
+      "meeting table",
+      "/ˈmiːtɪŋ ˌteɪbəl/"
+    ],
+    [
+      "chair",
+      "/tʃeə/"
+    ],
+    [
+      "whiteboard",
+      "/ˈwaɪtbɔːd/"
+    ],
+    [
+      "screen",
+      "/skriːn/"
+    ],
+    [
+      "projector",
+      "/prəˈdʒektə/"
+    ],
+    [
+      "laptop",
+      "/ˈlæptɒp/"
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/"
+    ],
+    [
+      "pen",
+      "/pen/"
+    ],
+    [
+      "marker",
+      "/ˈmɑːkə/"
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/"
+    ],
+    [
+      "glass",
+      "/ɡlɑːs/"
+    ],
+    [
+      "folder",
+      "/ˈfəʊldə/"
+    ],
+    [
+      "document",
+      "/ˈdɒkjəmənt/"
+    ],
+    [
+      "remote control",
+      "/rɪˌməʊt kənˈtrəʊl/"
+    ],
+    [
+      "clock",
+      "/klɒk/"
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/"
+    ],
+    [
+      "door",
+      "/dɔː/"
+    ],
+    [
+      "socket",
+      "/ˈsɒkɪt/"
+    ],
+    [
+      "cable",
+      "/ˈkeɪbəl/"
+    ],
+    [
+      "plant",
+      "/plɑːnt/"
+    ]
+  ],
+  "phrases": [
+    "join a meeting",
+    "take a seat",
+    "share an idea",
+    "ask a question",
+    "write on the board",
+    "open the laptop",
+    "connect the projector",
+    "take some notes",
+    "give a presentation",
+    "discuss the plan",
+    "agree on a date",
+    "end the meeting"
+  ],
+  "adj": [
+    "early / late",
+    "full / empty",
+    "formal / informal"
+  ],
+  "prep": [
+    "at the table",
+    "on the board",
+    "under the table",
+    "by the door"
+  ],
+  "sent": [
+    "Is this seat free?",
+    "Shall we start the meeting?",
+    "Can you share your screen?",
+    "I've got a question.",
+    "Let's discuss the plan.",
+    "Thanks for your time."
+  ],
+  "cs": [
+    [
+      "IS this seat FREE?",
+      "Stress: free"
+    ],
+    [
+      "Shall we START the MEETING?",
+      "Weak the /ðə/"
+    ],
+    [
+      "I've GOT‿a QUESTION.",
+      "Linking: got‿a; weak a /ə/"
+    ]
+  ],
+  "q": [
+    "What is on the table?",
+    "Where is the whiteboard?",
+    "How do you start a meeting?"
+  ],
+  "challenge": "Describe a meeting at work."
+}

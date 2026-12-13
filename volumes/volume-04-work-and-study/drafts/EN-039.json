@@ -1,0 +1,143 @@
+{
+  "n": 39,
+  "title": "Classroom",
+  "ipa": "/ˈklɑːsruːm/",
+  "volume": "WORK & STUDY",
+  "status": "proposed teaching text only; photo and coordinates pending",
+  "photo_brief": "Realistic adult language classroom with teacher, learners, board, classroom furniture and stationery. Avoid readable names or distracting text.",
+  "vocabulary": [
+    [
+      "teacher",
+      "/ˈtiːtʃə/"
+    ],
+    [
+      "student",
+      "/ˈstjuːdənt/"
+    ],
+    [
+      "whiteboard",
+      "/ˈwaɪtbɔːd/"
+    ],
+    [
+      "marker",
+      "/ˈmɑːkə/"
+    ],
+    [
+      "eraser",
+      "/ɪˈreɪzə/"
+    ],
+    [
+      "desk",
+      "/desk/"
+    ],
+    [
+      "chair",
+      "/tʃeə/"
+    ],
+    [
+      "textbook",
+      "/ˈtekstbʊk/"
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/"
+    ],
+    [
+      "pencil",
+      "/ˈpensəl/"
+    ],
+    [
+      "pen",
+      "/pen/"
+    ],
+    [
+      "ruler",
+      "/ˈruːlə/"
+    ],
+    [
+      "pencil case",
+      "/ˈpensəl keɪs/"
+    ],
+    [
+      "school bag",
+      "/ˈskuːl bæɡ/"
+    ],
+    [
+      "clock",
+      "/klɒk/"
+    ],
+    [
+      "map",
+      "/mæp/"
+    ],
+    [
+      "poster",
+      "/ˈpəʊstə/"
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/"
+    ],
+    [
+      "door",
+      "/dɔː/"
+    ],
+    [
+      "projector",
+      "/prəˈdʒektə/"
+    ]
+  ],
+  "phrases": [
+    "open your book",
+    "listen to the teacher",
+    "raise your hand",
+    "ask a question",
+    "answer a question",
+    "write a sentence",
+    "read aloud",
+    "work in pairs",
+    "practise speaking",
+    "check your answers",
+    "do your homework",
+    "take a test"
+  ],
+  "adj": [
+    "easy / difficult",
+    "right / wrong",
+    "clear / unclear"
+  ],
+  "prep": [
+    "at the front",
+    "on the board",
+    "under the desk",
+    "next to a student"
+  ],
+  "sent": [
+    "Could you say that again?",
+    "What does this word mean?",
+    "How do you spell it?",
+    "I don't understand this sentence.",
+    "Let's practise in pairs.",
+    "I've finished my homework."
+  ],
+  "cs": [
+    [
+      "Could you SAY that‿again?",
+      "Linking: that‿again"
+    ],
+    [
+      "What does this WORD MEAN?",
+      "Weak does /dəz/ possible"
+    ],
+    [
+      "How do you SPELL‿it?",
+      "Linking: spell‿it"
+    ]
+  ],
+  "q": [
+    "What is the teacher doing?",
+    "What is on your desk?",
+    "How do you ask for help?"
+  ],
+  "challenge": "Describe an English lesson."
+}
