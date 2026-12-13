@@ -21,3 +21,5 @@
 - Added owner-required direct GitHub delivery policy and documented outstanding work.
 
 - Added GitHub Actions visual build workflow, triggered by scene/source changes or manual dispatch, with preflight and 30-day artifact storage. First remote run was not yet observed at verification.
+
+- First remote run: [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515), observed status `completed`, conclusion `success` at handoff. Artifact contents have not yet been verified.

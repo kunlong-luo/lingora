@@ -36,3 +36,5 @@ Volume 02 and Volume 03: all 20 pages passed at 0.15 pt. Volume 01: 9 of 10 page
 
 ## Remote build follow-up
 The GitHub Actions workflow is committed and configured to build all structured scene sources, preflight them and upload PDF previews. The run listing for its initial commit returned zero runs when checked; remote execution and output remain unverified. Local render parity above remains valid.
+
+First remote run: [#49054278515](https://github.com/kunlong-luo/lingora/actions/runs/49054278515), observed status `completed`, conclusion `success` at handoff. Artifact contents have not yet been verified.
