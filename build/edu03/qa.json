@@ -1,0 +1,200 @@
+[
+  {
+    "path": "volumes/volume-01-home-and-daily-life/companion/Lingora_Volume-01_Speaking-and-IPA_Companion_A4.pdf",
+    "bytes": 82602,
+    "sha256": "52f8d69cc32a4cad0b2fea0da5ca24629a11ba2845d16daaf15c7acedfed2973",
+    "git_blob": "553d0d54bd065ee40b073e730a9497844de5cd20",
+    "pages": 10,
+    "audit": [
+      {
+        "id": "EN-001",
+        "visual_literal": 4,
+        "notes_literal": 6,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-002",
+        "visual_literal": 4,
+        "notes_literal": 6,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-003",
+        "visual_literal": 5,
+        "notes_literal": 6,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-004",
+        "visual_literal": 5,
+        "notes_literal": 6,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-005",
+        "visual_literal": 6,
+        "notes_literal": 6,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-006",
+        "visual_literal": 6,
+        "notes_literal": 6,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-007",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-008",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-009",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-010",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      }
+    ]
+  },
+  {
+    "path": "volumes/volume-02-transport-and-travel/companion/Lingora_Volume-02_Speaking-and-IPA_Companion_A4.pdf",
+    "bytes": 82962,
+    "sha256": "ab334941c45f1d14b686aa5cf1234a523bb7c132a83702eda35aca41dab2daf4",
+    "git_blob": "90d0122f5db9275a9a7df249096b78966c935e62",
+    "pages": 10,
+    "audit": [
+      {
+        "id": "EN-011",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-012",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-013",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-014",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-015",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-016",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-017",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-018",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-019",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      },
+      {
+        "id": "EN-020",
+        "visual_literal": 6,
+        "notes_literal": null,
+        "sentences": 6,
+        "ipa": 6,
+        "grammar": 3,
+        "substitutions": 6
+      }
+    ]
+  }
+]
