@@ -1,0 +1,304 @@
+{
+  "n": 28,
+  "title": "Clothes shop",
+  "ipa": "/ˈkləʊðz ʃɒp/",
+  "photo": "EN-028.png",
+  "labels": [
+    [
+      "mannequin",
+      "/ˈmænɪkɪn/",
+      [
+        127,
+        147
+      ],
+      [
+        16,
+        18
+      ]
+    ],
+    [
+      "jacket",
+      "/ˈdʒækɪt/",
+      [
+        65,
+        319
+      ],
+      [
+        8,
+        230
+      ]
+    ],
+    [
+      "coat",
+      "/kəʊt/",
+      [
+        248,
+        371
+      ],
+      [
+        215,
+        85
+      ]
+    ],
+    [
+      "dress",
+      "/dres/",
+      [
+        364,
+        643
+      ],
+      [
+        243,
+        674
+      ]
+    ],
+    [
+      "shirt",
+      "/ʃɜːt/",
+      [
+        523,
+        394
+      ],
+      [
+        460,
+        305
+      ]
+    ],
+    [
+      "trousers",
+      "/ˈtraʊzəz/",
+      [
+        674,
+        479
+      ],
+      [
+        570,
+        488
+      ]
+    ],
+    [
+      "jumper",
+      "/ˈdʒʌmpə/",
+      [
+        803,
+        481
+      ],
+      [
+        745,
+        560
+      ]
+    ],
+    [
+      "jeans",
+      "/dʒiːnz/",
+      [
+        1002,
+        535
+      ],
+      [
+        954,
+        451
+      ]
+    ],
+    [
+      "handbag",
+      "/ˈhændbæɡ/",
+      [
+        693,
+        116
+      ],
+      [
+        640,
+        20
+      ]
+    ],
+    [
+      "mirror",
+      "/ˈmɪrə/",
+      [
+        1400,
+        470
+      ],
+      [
+        1260,
+        92
+      ]
+    ],
+    [
+      "counter",
+      "/ˈkaʊntə/",
+      [
+        1197,
+        536
+      ],
+      [
+        1110,
+        650
+      ]
+    ],
+    [
+      "trainers",
+      "/ˈtreɪnəz/",
+      [
+        683,
+        890
+      ],
+      [
+        541,
+        925
+      ]
+    ],
+    [
+      "shoes",
+      "/ʃuːz/",
+      [
+        863,
+        848
+      ],
+      [
+        900,
+        912
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "hanger",
+      "/ˈhæŋə/",
+      [
+        550,
+        270
+      ],
+      [
+        575,
+        220
+      ]
+    ],
+    [
+      "price tag",
+      "/ˈpraɪs tæɡ/",
+      [
+        810,
+        400
+      ],
+      [
+        868,
+        425
+      ]
+    ],
+    [
+      "T-shirt",
+      "/ˈtiː ʃɜːt/",
+      [
+        594,
+        685
+      ],
+      [
+        548,
+        635
+      ]
+    ],
+    [
+      "shelf",
+      "/ʃelf/",
+      [
+        780,
+        250
+      ],
+      [
+        854,
+        195
+      ]
+    ],
+    [
+      "clothes rail",
+      "/ˈkləʊðz reɪl/",
+      [
+        726,
+        259
+      ],
+      [
+        713,
+        190
+      ]
+    ],
+    [
+      "display table",
+      "/dɪˈspleɪ ˌteɪbəl/",
+      [
+        1045,
+        702
+      ],
+      [
+        1127,
+        748
+      ]
+    ],
+    [
+      "till",
+      "/tɪl/",
+      [
+        1141,
+        390
+      ],
+      [
+        1188,
+        317
+      ]
+    ]
+  ],
+  "phrases": [
+    "shop for clothes",
+    "look at the price tag",
+    "try on a shirt",
+    "ask for a different size",
+    "choose a colour",
+    "find the right fit",
+    "wear a pair of jeans",
+    "put on a jacket",
+    "take off a coat",
+    "look in the mirror",
+    "pay by card",
+    "ask for a receipt"
+  ],
+  "adj": [
+    "loose / tight",
+    "cheap / expensive",
+    "plain / patterned"
+  ],
+  "prep": [
+    "on the rail",
+    "on the shelf",
+    "in the mirror",
+    "at the counter"
+  ],
+  "sent": [
+    "Can I try this on?",
+    "Do you have this in a larger size?",
+    "How much is this jacket?",
+    "I like the colour of this shirt.",
+    "These jeans fit me well.",
+    "I'll take this one, please."
+  ],
+  "cs": [
+    [
+      "Can‿I TRY this‿ON?",
+      "Linking: can‿I; weak can /kən/"
+    ],
+    [
+      "Do you HAVE this‿in a LARGer SIZE?",
+      "Linking: this‿in; weak form: a /ə/"
+    ],
+    [
+      "I'll TAKE this ONE, PLEASE.",
+      "Contraction: I will = I’ll"
+    ]
+  ],
+  "q": [
+    "What clothes can you see?",
+    "Which item would you try on?",
+    "What colours do you usually wear?"
+  ],
+  "challenge": "Describe what you would buy.",
+  "volume": "SHOPPING & DINING"
+}

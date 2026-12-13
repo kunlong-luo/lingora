@@ -9,7 +9,14 @@
 6. Keep changes scoped; preserve accepted originals. Prefer an atomic commit or reviewable PR. Never force-push. Do not publish private or unlicensed content.
 
 ## Resume priority
-Import and verify the existing three volumes first; recover the exact accepted PDF template and source coordinates. Then validate the audio sample, finish Volume 03 audio, backfill Volumes 01–02 companions and audio, and produce Volumes 04–06 using the same template. Owner may reprioritize.
+Continue verified legacy binary import in batches; use the recovered portable renderer and complete missing structured scene sources. Then validate the audio sample, finish Volume 03 audio, backfill Volumes 01–02 companions and audio, and produce Volumes 04–06 using the same template. Owner may reprioritize.
 
 ## Output language
 Learner-facing print and companion pages: English only, British spelling and IPA. Project communication may be in Chinese. Follow the production standard; no invented file links, placeholder photos or fictitious completion.
+
+## Direct GitHub delivery (owner requirement)
+- Every execution must begin with the current main branch and end with a verified GitHub commit for completed work. The owner does not want routine manual uploads.
+- Commit actual source data, scripts, and reasonable-sized binary deliverables; prefer GitHub Releases or build artifacts for larger generated files when supported. Avoid repeated binary versions in ordinary Git history.
+- A direct binary transfer is now proven: transfer exact bytes, create a Git blob, check its SHA-1 against the locally calculated Git blob ID, include it in an atomic commit, and verify the main-branch path. Check SHA-256 in the asset manifest as well. Do not commit intermediate transport encodings.
+- Work in manageable batches; confirm each remote object exists before marking it uploaded. If an upload cannot be completed, retain the source and record the precise blocker; do not falsely claim a Release, ask the owner to perform routine uploads, or mark a missing binary complete.
+- New visual scene production uses scripts/render_scene.py and scripts/check_layout.py. Read docs/RENDERER-QA.md for measured coordinates, regression evidence and the limits of the recovered template.

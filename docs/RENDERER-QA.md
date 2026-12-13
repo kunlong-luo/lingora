@@ -1,0 +1,35 @@
+# Renderer v1 — local verification, 2026-12-12
+
+## Verified reconstruction
+The original EN-028–030 data was recovered from historical scripts, including the polished shelf and balcony anchor edits and the EN-030 connected-speech correction. A portable renderer accepts JSON, original PNG, output path and font directory; it no longer requires historical absolute paths or imports. Exact source blobs were verified before commit.
+
+| Scene | Reference | Structural preflight | Pixel parity (1.7x, 2x, 3x) |
+|---|---|---|---|
+| EN-028 | Volume 03 Polished page 8 | Pass | Pass / Pass / Pass |
+| EN-029 | Volume 03 Polished page 9 | Pass | Pass / Pass / Pass |
+| EN-030 | Volume 03 Polished page 10 | Pass | Pass / Pass / Pass |
+
+Local test: PyMuPDF 1.26.7, Pillow 12.3.0, ReportLab 4.4.9, system NotoSans-Regular.ttf and NotoSans-Bold.ttf. Pixel equality compares decoded rendered RGB samples, not byte identity of PDF containers. No revalidation of language or original photographs was claimed. Rebuilt PDFs were generated locally; the combined remote upload attempt timed out, and the expected objects were absent from Git.
+
+## Geometry (points, top-left origin)
+| Element | x | y | width | height |
+|---|---:|---:|---:|---:|
+| Page | 0 | 0 | 841.88977 | 595.27557 |
+| Header | 51.024 | 28.346 | 739.842 | 36.85 |
+| Photo | 51.024 | 76.535 | 538.583 | 359.055 |
+| More vocabulary header | 600.94 | 76.535 | 189.92 | 17.5 |
+| Everyday phrases header | 600.94 | 189.9 | 189.92 | 17.5 |
+| Adjectives header | 600.94 | 334.5 | 189.92 | 17.5 |
+| Prepositions header | 600.94 | 394 | 189.92 | 17.5 |
+| Speaking panel | 51.024 | 447.87 | 266.46 | 119.06 |
+| Connected speech panel | 328.82 | 447.87 | 255.1 | 119.06 |
+| Think in English panel | 595.275 | 447.87 | 195.59 | 119.06 |
+
+## Legacy recheck
+Volume 02 and Volume 03: all 20 pages passed at 0.15 pt. Volume 01: 9 of 10 pages passed strict heading positions; EN-005 has heading offsets around 0.22 pt (approximately 0.08 mm). All 10 passed a 0.25 pt legacy tolerance. The difference does not warrant reprinting solely on that basis; preserve the original. No physical print test was conducted.
+
+## Remaining work
+- Recover structured sources for 27 other existing scenes; the current renderer is proven on three, not all thirty.
+- Check anchor semantics, leader crossings, actual page readability and IPA independently.
+- Complete original visual PDF and remaining photo uploads; keep large generated outputs out of repeated Git history.
+- Automate remote build/artifact generation and verify real workflow results before claiming success.

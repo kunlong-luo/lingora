@@ -24,3 +24,7 @@ gh release create legacy-v0.1 Lingora-Legacy-Assets.zip --repo kunlong-luo/lingo
 ```
 
 The historical scripts are not a complete portable generator. No fresh linguistic or physical print QA was undertaken. Do not count the audio sample as formal audio.
+
+## Follow-up: direct binary transfer now verified
+
+The earlier no-binary-upload statement described the initial import only. A verified Git blob transfer now works for the three original photos (EN-028–030), original Volume 03 companion PDF and audio demo; see ASSET-MANIFEST.md. The complete ZIP and three full-volume visual PDFs are still not present remotely. The owner requires direct delivery, not routine manual uploads; the older CLI instruction is historical and is not a task assigned to the owner. Rebuilt visual PDF batch upload timed out, so it is not counted. Continue with small verified batches or repository-side builds.

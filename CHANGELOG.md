@@ -11,3 +11,11 @@
 - Imported seven Markdown notes and 30 PDF text extracts into Git.
 - Prepared and verified a local binary recovery archive with 77 manifest-listed assets. Binary remote upload remains pending; no release was created.
 - Recorded checksum and precise remaining import limitations in docs/LEGACY-RECOVERY.md.
+
+## 2026-12-12 — Reproducible visual template and verified binary import
+- Added portable renderer, geometry preflight, pinned dependencies and three structured scene sources.
+- Rebuilt EN-028–030 from original photos and verified pixel equality to Volume 03 Polished at 1.7x, 2x and 3x.
+- Directly imported original photos EN-028–030, original Volume 03 companion PDF and EN-021 audio demo, with exact Git blob hashes.
+- Rechecked 30 legacy page geometries. Volumes 02–03 pass 0.15 pt; Volume 01 passes 0.25 pt legacy tolerance due to EN-005 title positions.
+- Large rebuilt PDF batch timed out; no rebuilt visual PDF or full legacy ZIP is claimed remotely present.
+- Added owner-required direct GitHub delivery policy and documented outstanding work.

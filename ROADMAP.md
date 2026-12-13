@@ -86,3 +86,6 @@
 - Backfill missing companion materials for Volumes 01–02.
 - Produce and review Volumes 04–06.
 - Perform whole-curriculum QA and publish only approved assets.
+
+## Current engineering milestone
+Portable renderer v1 and three seed scenes EN-028–030 are verified. Complete direct binary import and source recovery for EN-001–027; use the renderer and preflight for future volumes. Deliver through GitHub, keep generated binaries immutable and avoid unnecessary duplicate history. See PROGRESS.md for the next concrete task.

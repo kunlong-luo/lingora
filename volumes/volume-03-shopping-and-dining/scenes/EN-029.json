@@ -1,0 +1,304 @@
+{
+  "n": 29,
+  "title": "Shopping centre",
+  "ipa": "/ˈʃɒpɪŋ ˌsentə/",
+  "photo": "EN-029.png",
+  "labels": [
+    [
+      "skylight",
+      "/ˈskaɪlaɪt/",
+      [
+        1100,
+        87
+      ],
+      [
+        960,
+        10
+      ]
+    ],
+    [
+      "balcony",
+      "/ˈbælkəni/",
+      [
+        465,
+        250
+      ],
+      [
+        295,
+        180
+      ]
+    ],
+    [
+      "glass railing",
+      "/ɡlɑːs ˈreɪlɪŋ/",
+      [
+        314,
+        135
+      ],
+      [
+        90,
+        65
+      ]
+    ],
+    [
+      "shop window",
+      "/ˈʃɒp ˌwɪndəʊ/",
+      [
+        258,
+        535
+      ],
+      [
+        55,
+        410
+      ]
+    ],
+    [
+      "mannequin",
+      "/ˈmænɪkɪn/",
+      [
+        150,
+        686
+      ],
+      [
+        8,
+        770
+      ]
+    ],
+    [
+      "shop entrance",
+      "/ˈʃɒp ˌentrəns/",
+      [
+        656,
+        658
+      ],
+      [
+        460,
+        488
+      ]
+    ],
+    [
+      "shopper",
+      "/ˈʃɒpə/",
+      [
+        715,
+        676
+      ],
+      [
+        566,
+        780
+      ]
+    ],
+    [
+      "escalator",
+      "/ˈeskəleɪtə/",
+      [
+        1275,
+        661
+      ],
+      [
+        1245,
+        817
+      ]
+    ],
+    [
+      "handrail",
+      "/ˈhændreɪl/",
+      [
+        1333,
+        660
+      ],
+      [
+        1330,
+        400
+      ]
+    ],
+    [
+      "tree",
+      "/triː/",
+      [
+        957,
+        550
+      ],
+      [
+        862,
+        360
+      ]
+    ],
+    [
+      "planter",
+      "/ˈplɑːntə/",
+      [
+        1050,
+        809
+      ],
+      [
+        1060,
+        712
+      ]
+    ],
+    [
+      "bench",
+      "/bentʃ/",
+      [
+        920,
+        845
+      ],
+      [
+        790,
+        898
+      ]
+    ],
+    [
+      "floor tiles",
+      "/flɔː taɪlz/",
+      [
+        590,
+        938
+      ],
+      [
+        374,
+        927
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "ceiling",
+      "/ˈsiːlɪŋ/",
+      [
+        700,
+        146
+      ],
+      [
+        741,
+        84
+      ]
+    ],
+    [
+      "light",
+      "/laɪt/",
+      [
+        1098,
+        348
+      ],
+      [
+        1115,
+        300
+      ]
+    ],
+    [
+      "upper floor",
+      "/ˌʌpə ˈflɔː/",
+      [
+        1255,
+        235
+      ],
+      [
+        1340,
+        270
+      ]
+    ],
+    [
+      "corridor",
+      "/ˈkɒrɪdɔː/",
+      [
+        812,
+        758
+      ],
+      [
+        803,
+        680
+      ]
+    ],
+    [
+      "backpack",
+      "/ˈbækpæk/",
+      [
+        715,
+        660
+      ],
+      [
+        670,
+        617
+      ]
+    ],
+    [
+      "steps",
+      "/steps/",
+      [
+        1408,
+        670
+      ],
+      [
+        1472,
+        800
+      ]
+    ],
+    [
+      "clothes rail",
+      "/ˈkləʊðz reɪl/",
+      [
+        57,
+        665
+      ],
+      [
+        37,
+        615
+      ]
+    ]
+  ],
+  "phrases": [
+    "go to the shopping centre",
+    "look in the shop windows",
+    "take the escalator",
+    "go up to the next floor",
+    "walk along the corridor",
+    "meet a friend",
+    "sit on the bench",
+    "look for a clothes shop",
+    "browse the shops",
+    "ask for directions",
+    "go downstairs",
+    "do some shopping"
+  ],
+  "adj": [
+    "busy / quiet",
+    "bright / dark",
+    "wide / narrow"
+  ],
+  "prep": [
+    "on the upper floor",
+    "by the shop window",
+    "along the corridor",
+    "under the skylight"
+  ],
+  "sent": [
+    "There are shops on both sides.",
+    "People are going up the escalator.",
+    "The bench is next to the tree.",
+    "Where is the nearest clothes shop?",
+    "Can I get there from this floor?",
+    "Let's meet by the escalator."
+  ],
+  "cs": [
+    [
+      "There‿are SHOPS on both SIDES.",
+      "Linking /r/: there‿are; weak are /ə/"
+    ],
+    [
+      "Can‿I GET there from this FLOOR?",
+      "Linking: can‿I; weak can /kən/"
+    ],
+    [
+      "Let's MEET by the ESCAlator.",
+      "Contraction: let us = let’s"
+    ]
+  ],
+  "q": [
+    "What can you see in the centre?",
+    "Where are the shoppers going?",
+    "What would you do here?"
+  ],
+  "challenge": "Describe a visit to the centre.",
+  "volume": "SHOPPING & DINING"
+}

@@ -1,6 +1,6 @@
-# Progress — baseline 2026-12-12
+# Progress — 2026-12-12
 
-Status below is migrated from project conversation, not independently verified in this repository. No binary asset has been uploaded. Original PDFs and 30 matching photos were recovered locally and verified for sequence and dimensions; 30 text extracts and seven note files are now in Git. See docs/LEGACY-RECOVERY.md. Reported visual production: 30/60; reported complete companion: 10/60; formal accepted audio: 0/300 (one demo); QR codes: 0/60. These are not release acceptance counts. Print readiness was reported for Volumes 01–03; individual external dictionary checks and later physical print tests remain incomplete.
+Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/300 (one existing demo); QR: 0/60. All 30 visual text extracts and seven notes are in Git. Remote binary import: 3/30 original photos, Volume 03 original companion PDF, and EN-021 audio demo. Structured visual sources: 3/60 (EN-028–030). The three full-volume visual PDFs remain locally recovered, not remotely imported. Geometry QA is distinct from linguistic and physical-print QA; see docs/RENDERER-QA.md.
 
 | Scene | Title | Visual PDF | Full companion | Audio | Repository import |
 |---|---|---|---|---|---|
@@ -24,16 +24,16 @@ Status below is migrated from project conversation, not independently verified i
 | EN-018 | Taxi | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-019 | Car interior | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-020 | City street | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-021 | Fast-food restaurant | Reported produced | Reported produced | Demo only | Text imported; binary pending |
-| EN-022 | Chinese restaurant | Reported produced | Reported produced | Pending | Text imported; binary pending |
-| EN-023 | Western restaurant | Reported produced | Reported produced | Pending | Text imported; binary pending |
-| EN-024 | Coffee shop | Reported produced | Reported produced | Pending | Text imported; binary pending |
-| EN-025 | Supermarket | Reported produced | Reported produced | Pending | Text imported; binary pending |
-| EN-026 | Fruit shop | Reported produced | Reported produced | Pending | Text imported; binary pending |
-| EN-027 | Food market | Reported produced | Reported produced | Pending | Text imported; binary pending |
-| EN-028 | Clothes shop | Reported produced | Reported produced | Pending | Text imported; binary pending |
-| EN-029 | Shopping centre | Reported produced | Reported produced | Pending | Text imported; binary pending |
-| EN-030 | Convenience store | Reported produced | Reported produced | Pending | Text imported; binary pending |
+| EN-021 | Fast-food restaurant | Reported produced | Reported produced | Demo only | Text + audio demo + companion PDF |
+| EN-022 | Chinese restaurant | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
+| EN-023 | Western restaurant | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
+| EN-024 | Coffee shop | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
+| EN-025 | Supermarket | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
+| EN-026 | Fruit shop | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
+| EN-027 | Food market | Reported produced | Reported produced | Pending | Text + companion PDF; photo pending |
+| EN-028 | Clothes shop | Reported produced | Reported produced | Pending | Structured JSON + photo + companion PDF; full visual PDF pending |
+| EN-029 | Shopping centre | Reported produced | Reported produced | Pending | Structured JSON + photo + companion PDF; full visual PDF pending |
+| EN-030 | Convenience store | Reported produced | Reported produced | Pending | Structured JSON + photo + companion PDF; full visual PDF pending |
 | EN-031 | Office | Planned | Planned | Pending | Not started |
 | EN-032 | Meeting room | Planned | Planned | Pending | Not started |
 | EN-033 | Developer workspace | Planned | Planned | Pending | Not started |
@@ -68,9 +68,12 @@ Status below is migrated from project conversation, not independently verified i
 ## Next tasks
 - [x] Recover and hash the three visual PDFs, Volume 03 companion and notes, 30 original photos, audio pilot and four historical scripts locally.
 - [x] Commit 30 visual page text extracts and seven study note files.
-- [ ] Upload verified legacy binary archive to approved storage / GitHub Release; verify remote availability.
+- [x] Verify direct Git binary transfer for original photos, companion PDF and audio demo.
+- [ ] Continue direct import of remaining 27 original photos, three visual PDFs and historical source assets. Full legacy ZIP not uploaded. No manual owner upload required in normal workflow.
 - [x] Verify three ten-page visual PDFs and ten-page Volume 03 companion page IDs and sizes.
-- [ ] Recover exact template geometry and make a portable generator.
+- [x] Recover portable v1 renderer and preflight tool; exact render parity for EN-028–030.
+- [ ] Extend structured sources to EN-001–027; validate subsequent scene generations.
+- [ ] Persist rebuilt visual PDFs / automate GitHub-based PDF build; direct large PDF batch timed out.
 - [ ] Evaluate EN-021 audio demo for British accent, clarity and connected speech; approve voice before batch audio generation.
 - [ ] Generate Volume 03 audio, then backfill Volume 01–02 companion materials and audio.
 - [ ] Continue Volume 04 EN-031–040, then Volumes 05–06.

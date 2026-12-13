@@ -1,21 +1,33 @@
-# Legacy asset import manifest
+# Asset manifest — 2026-12-12
 
-The following filenames were reported in earlier project work. They are recovery candidates, not repository links. Actual bytes, file hashes, provenance, licensing and acceptance must be verified before publishing. Prefer exact originals; do not regenerate approved resources just to rename them.
+Status is per actual Git path, not conversation history. All source photos were recovered locally in the verified archive; remaining binary import is in progress. See [legacy recovery](LEGACY-RECOVERY.md) and [renderer QA](RENDERER-QA.md).
 
-| Resource | Legacy filename | Import status |
-|---|---|---|
-| Volume 01 visual | Real-Life-English_Volume-01_EN-001-010_Final_A4.pdf | Pending |
-| Volume 02 visual | Real-Life-English_Volume-02_EN-011-020_Revised_A4.pdf | Pending |
-| Volume 03 visual | Real-Life-English_Volume-03_EN-021-030_Polished_A4.pdf | Pending |
-| Volume 03 companion | Real-Life-English_Volume-03_Speaking-and-IPA_Companion_A4.pdf | Pending |
-| Volume 03 study notes | Real-Life-English_Volume-03_Speaking-and-IPA_Companion.md | Pending |
-| EN-021 audio pilot | EN-021_British-English_Listening_Demo.mp3 | Pending; not formal audio |
-| EN-001–030 original photos | Recover actual original filenames | Pending |
-| PDF generation scripts/templates | Recover canonical source | Pending |
+| Resource | Count | Status |
+|---|---:|---|
+| Legacy visual page text extracts | 30 | In Git |
+| Legacy study notes | 7 | In Git |
+| Structured visual JSON | 3 | In Git, EN-028–030 |
+| Original photos | 3/30 | In Git, EN-028–030; remaining 27 recovered locally |
+| Original Volume 01–03 full visual PDFs | 0/3 | Recovered locally; remote import pending |
+| Volume 03 companion PDF | 1 | In Git; exact original |
+| EN-021 listening pilot | 1 | In Git; not formal accepted audio |
+| Portable renderer and QA script | 2 | In Git; tested on three scenes |
+| Historical scripts / complete legacy ZIP | — | Recovered locally; remote import pending |
+| Rebuilt EN-028–030 visual PDFs | 0/3 | Rebuilt and locally checked; attempted batch upload timed out |
 
-## Import record schema
-For each verified asset record scene/volume, relative path or release URL, version, SHA-256, byte size, source/provenance, rights status, QA evidence and acceptance status. Do not put temporary sandbox URLs in permanent manifests.
+## Verified binary paths
 
-## Recovery update — 2026-12-12
+All paths below are relative to `volumes/volume-03-shopping-and-dining/`. Bytes and SHA-256 refer to the original file; Git blob SHA was independently matched during upload.
 
-All three visual PDFs, Volume 03 companion PDF and notes, audio pilot, and 30 exact matching original photos were recovered locally; the four available historical scripts were archived. See [LEGACY-RECOVERY.md](LEGACY-RECOVERY.md) for verified PDF hashes and archive checksum. Git now stores 30 extracted scene text files and seven study note files. The binary archive is NOT yet uploaded. The initial table's pending status still applies to remote binary import, not local recovery.
+| Path | Bytes | SHA-256 | Git blob |
+|---|---:|---|---|
+| photos/EN-028.png | 2708244 | 91336f935e233aeb1deea6884b59fbaa005173952320813187bfd706027822fb | eee334f246994d8d24916a8078e33366052fd535 |
+| photos/EN-029.png | 2682589 | 8015b7269766b83c9f968b6807cfcdc9356bab3e291bb76cca7fe9b082c0b483 | d20379e9ae8730e435e92670c624269156828633 |
+| photos/EN-030.png | 2821981 | 38700e413fd8db3198fc809f9902d8eb53a84b1b42a92b47c621a260d1a12333 | e2269acb100cc80b4cca4f66fc7ff94073fc16b0 |
+| companion/Real-Life-English_Volume-03_Speaking-and-IPA_Companion_A4.pdf | 92034 | 820605769f6111b90e1609c7874200dbafd5c2fae7551280cc043d8846ab09e7 | d0ef1f9ab35de030bb9f623bfd3b768f80ea65af |
+| audio/EN-021_British-English_Listening_Demo.mp3 | 194986 | 219afd19a3a1a271a58db03a59a25b49d9686824574b058dc42b7845dc7c06ac | 9d07cd02612eb2997afd609ad264d278dc03b5a3 |
+
+Provenance: recovered from the prior Lingora/Real-Life English production archive; photos match the polished PDF image pixels. The original companion PDF was not regenerated. Audio is a synthetic pilot awaiting auditory acceptance. No additional licence is asserted.
+
+## Import policy
+Each new verified item must record path, exact byte size, SHA-256, Git blob or release identifier, provenance, rights status and QA status. Do not place temporary file links or transfer encodings in Git. Keep legacy accepted materials unchanged and record any new derived assets separately.

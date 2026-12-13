@@ -1,0 +1,304 @@
+{
+  "n": 30,
+  "title": "Convenience store",
+  "ipa": "/kənˈviːniəns stɔː/",
+  "photo": "EN-030.png",
+  "labels": [
+    [
+      "cereal",
+      "/ˈsɪəriəl/",
+      [
+        210,
+        110
+      ],
+      [
+        270,
+        20
+      ]
+    ],
+    [
+      "crisps",
+      "/krɪsps/",
+      [
+        153,
+        354
+      ],
+      [
+        20,
+        210
+      ]
+    ],
+    [
+      "biscuits",
+      "/ˈbɪskɪts/",
+      [
+        105,
+        850
+      ],
+      [
+        16,
+        735
+      ]
+    ],
+    [
+      "chocolate bar",
+      "/ˈtʃɒklət bɑː/",
+      [
+        410,
+        886
+      ],
+      [
+        265,
+        921
+      ]
+    ],
+    [
+      "shelf",
+      "/ʃelf/",
+      [
+        385,
+        640
+      ],
+      [
+        410,
+        700
+      ]
+    ],
+    [
+      "fridge",
+      "/frɪdʒ/",
+      [
+        856,
+        187
+      ],
+      [
+        730,
+        100
+      ]
+    ],
+    [
+      "bottled water",
+      "/ˈbɒtəld ˈwɔːtə/",
+      [
+        741,
+        255
+      ],
+      [
+        560,
+        178
+      ]
+    ],
+    [
+      "soft drink",
+      "/ˌsɒft ˈdrɪŋk/",
+      [
+        938,
+        351
+      ],
+      [
+        908,
+        405
+      ]
+    ],
+    [
+      "till",
+      "/tɪl/",
+      [
+        1213,
+        403
+      ],
+      [
+        1080,
+        283
+      ]
+    ],
+    [
+      "card reader",
+      "/ˈkɑːd ˌriːdə/",
+      [
+        1290,
+        568
+      ],
+      [
+        1190,
+        680
+      ]
+    ],
+    [
+      "paper bag",
+      "/ˈpeɪpə bæɡ/",
+      [
+        1410,
+        505
+      ],
+      [
+        1318,
+        290
+      ]
+    ],
+    [
+      "counter",
+      "/ˈkaʊntə/",
+      [
+        1155,
+        650
+      ],
+      [
+        1060,
+        786
+      ]
+    ],
+    [
+      "aisle",
+      "/aɪl/",
+      [
+        795,
+        855
+      ],
+      [
+        680,
+        920
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "price label",
+      "/ˈpraɪs ˌleɪbəl/",
+      [
+        189,
+        455
+      ],
+      [
+        240,
+        490
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1255,
+        181
+      ],
+      [
+        1364,
+        125
+      ]
+    ],
+    [
+      "basket",
+      "/ˈbɑːskɪt/",
+      [
+        1164,
+        579
+      ],
+      [
+        1100,
+        635
+      ]
+    ],
+    [
+      "banana",
+      "/bəˈnɑːnə/",
+      [
+        1118,
+        400
+      ],
+      [
+        1091,
+        372
+      ]
+    ],
+    [
+      "orange",
+      "/ˈɒrɪndʒ/",
+      [
+        1149,
+        418
+      ],
+      [
+        1088,
+        455
+      ]
+    ],
+    [
+      "light",
+      "/laɪt/",
+      [
+        580,
+        42
+      ],
+      [
+        660,
+        85
+      ]
+    ],
+    [
+      "door handle",
+      "/ˈdɔː ˌhændəl/",
+      [
+        1457,
+        730
+      ],
+      [
+        1488,
+        811
+      ]
+    ]
+  ],
+  "phrases": [
+    "pop into the shop",
+    "pick up a few things",
+    "buy a packet of crisps",
+    "get a bottle of water",
+    "look at the price label",
+    "choose a snack",
+    "open the fridge door",
+    "pay at the till",
+    "pay by card",
+    "pay in cash",
+    "ask for a receipt",
+    "put it in a bag"
+  ],
+  "adj": [
+    "cheap / expensive",
+    "open / closed",
+    "full / empty"
+  ],
+  "prep": [
+    "on the shelf",
+    "in the fridge",
+    "at the till",
+    "next to the counter"
+  ],
+  "sent": [
+    "I need a bottle of water.",
+    "How much is this packet of crisps?",
+    "Can I pay by card?",
+    "Do you have any chocolate?",
+    "Could I have a bag, please?",
+    "That's all, thank you."
+  ],
+  "cs": [
+    [
+      "I NEED‿a bottle of WAter.",
+      "Linking: need‿a; weak a /ə/"
+    ],
+    [
+      "Can‿I PAY by CARD?",
+      "Linking: can‿I; weak can /kən/"
+    ],
+    [
+      "Could‿I HAVE‿a BAG, please?",
+      "Linking: could‿I, have‿a; weak a /ə/"
+    ]
+  ],
+  "q": [
+    "What snacks can you see?",
+    "Where are the cold drinks?",
+    "What would you buy here?"
+  ],
+  "challenge": "Describe a quick shopping trip.",
+  "volume": "SHOPPING & DINING"
+}

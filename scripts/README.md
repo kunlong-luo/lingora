@@ -1,3 +1,14 @@
-# Scripts
+# Visual generation and QA
 
-Recover or implement reproducible PDF, image export, audio and QA utilities. Document dependencies, commands, font requirements and input/output paths. Do not claim scripts exist until committed and tested.
+Python 3, dependencies in ../requirements.txt. Install Noto Sans Regular/Bold using your operating system package manager (Ubuntu: fonts-noto-core); the default font directory is /usr/share/fonts/truetype/noto. No fonts are bundled. Run from the repository root.
+
+```sh
+python -m pip install -r requirements.txt
+V=volumes/volume-03-shopping-and-dining
+python scripts/render_scene.py "$V/scenes/EN-030.json" --photos "$V/photos" --output build/EN-030.pdf
+python scripts/check_layout.py build/EN-030.pdf --start 30
+```
+
+EN-028 and EN-029 work in the same way. To perform exact comparison with a local copy of the polished legacy volume, add `--reference /path/to/volume-03.pdf --reference-page 10` to the check command. Use reference pages 8 and 9 for EN-028 and EN-029. Rebuilding may change PDF metadata or file bytes; rendered pixel parity was demonstrated with the local fonts and pinned dependencies, not guaranteed across systems.
+
+The renderer checks section counts, unique vocabulary, IPA delimiter syntax, coordinate ranges, photo dimensions, text widths and label/number-box collisions. The preflight checks page count, scene ID, image dimensions/frame, heading positions and text safe area. Visual inspection remains mandatory. Neither script is an automatic language or object recogniser. No audio generator is implemented yet.
