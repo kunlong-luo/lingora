@@ -49,7 +49,7 @@ Track each deliverable independently (draft, generated, technically verified, ac
 
 ## Next concrete work
 - Coordinator: use this plan as the task register; merge verified scoped PRs and update status only with evidence.
-- VIS: start EN-031–035, preserve fixed A4 template.
+- VIS: resume EN-034–040; preserve fixed A4 template and EN-031–033 local checked originals.
 - EDU: EDU-03 complete at editorial and digital PDF QA scope; EDU-04 awaits canonical VIS-04 text. See [EDU-03 handoff](handoffs/EDU-03.md).
 - AUD: listen to the five EN-021 candidate tracks; separately prepare EN-001–020 source-matched audio scripts without batch generation.
 - RES: recover original raw bytes; if denied, record blocker once and progress independent QA. No repeated identical searches or infrastructure work without new evidence.
@@ -61,6 +61,4 @@ EDU-02 DONE at defined draft scope: eight additional drafts, 20/20 EN-001–020 
 
 EDU-03 DONE at editorial/technical PDF scope: two 10-page PDFs actual render and visual review passed, source and checksum evidence in [handoff](handoffs/EDU-03.md). Generated companion PDF coverage 30/60; final independent language and physical printing QA still pending. Next sequential ID: VIS-04. No audio/visual production status change.
 
-VIS-04 partial: one local digitally checked EN-031 sample, ten draft teaching records, nine independent photos and full-volume PDF still pending; no durable new visual binary. Resume same task, [handoff](handoffs/VIS-04.md). EDU-04 awaits canonical text. Do not revise throughput forecast from an incomplete first batch.
-
-VIS-04 remains READY (partial): two local digitally checked samples EN-031–032 and ten drafts; eight independent photos and full-volume PDF pending. Exact local binaries not remotely imported. Resume EN-033; no change to downstream task gates.
+VIS-04 remains READY (partial): EN-031–033: three independent local photorealistic scenes, anchored JSON, actual one-page PDFs and three-page preview checked. Ten teaching drafts in Git, three measured anchor sets. Seven independent photos and full ten-page PDF pending. Remote binary and canonical counts unchanged. Resume EN-034, not VIS-05 or EDU-04. No change to downstream task gates or conditional forecast; see [handoff](handoffs/VIS-04.md).

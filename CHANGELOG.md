@@ -81,3 +81,8 @@
 - Recovered unchanged EN-031 originals; generated and digitally reviewed EN-032 photo, anchors and actual A4 PDF.
 - Fixed hidden table anchor, clarified ring binder vocabulary and suggested stress; two-page preview passed 0.15 pt preflight and exact 2x raster comparison.
 - Updated anchored draft, QA and same-task handoff; eight new photos and durable binary transfer remain open.
+
+## 2026-12-13 — VIS-04 developer workspace sample
+- Generated and digitally reviewed EN-033 independent scene photo, anchored source, and actual A4 page; preserved EN-031–032 unchanged.
+- Checked selected Cambridge UK IPA and added mouse mat secondary stress. Three-page preview passed 0.15 pt geometry and exact 2x raster comparisons.
+- Recorded local binary hashes and synchronized stale progress/handoff summaries. VIS-04 remains partial; seven photos and durable binary delivery pending.

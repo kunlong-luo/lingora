@@ -2,6 +2,12 @@
 
 Base main `48088488610e0aefdad63bc51d6d1bc6222553f2`. Scope EN-031–040 only. VIS-04 remains READY to resume; not DONE. No VIS-05, EDU-04 or audio task was started.
 
+## Current state — resume EN-034
+
+EN-031–033: three independent local photorealistic scenes, anchored JSON, actual one-page PDFs and three-page preview checked. Ten teaching drafts in Git, three measured anchor sets. Seven independent photos and full ten-page PDF pending. Remote binary and canonical counts unchanged. Resume EN-034, not VIS-05 or EDU-04.
+
+Current local bundle `Lingora_VIS-04_EN-031-033_samples.zip` (18 files, ZIP integrity test passed). Current preview `Lingora_Volume-04_EN-031-033_Preview_A4.pdf` (3 pages). EN-033 exact local source and asset hashes: [QA](../VIS-04-EN-033-QA.json). Prior samples below are historical execution records, not current counts.
+
 ## Actual local output
 
 EN-031 Office: independently AI-generated photorealistic RGB PNG, 1536 × 1024, original bytes retained; 20 visible vocabulary terms (13 direct labels, 7 numbered anchors), 12 phrases, 6 sentences, 3 adjective pairs, 4 prepositions, 3 connected-speech examples, 3 questions and challenge. Actual one-page A4 landscape PDF rendered with a local text copy of main's v1 renderer; no intentional template change. Structural preflight reproduced the repository coordinate checks at 0.15 pt: page, one image at fixed frame, seven headings and safe text bounds passed. PyMuPDF 2x raster visually inspected: all 20 anchors point to the intended objects, labels do not overlap, no visible clipping; exact teaching text extraction and embedded Noto Sans fonts checked. Approx. 205 effective PPI, not native 300. Physical print not tested.
@@ -24,10 +30,13 @@ Batch image generation produced unrelated portrait teaching posters instead of i
 
 ## Resume VIS-04 only
 
-1. Recover the exact EN-031 local original bytes from the sample bundle if accessible; compare SHA-256 and Git blob ID before direct binary import. If unavailable, record blocker; never silently substitute a different image.
-2. Generate EN-032–040 one at a time from scene-specific briefs; require independent 1536×1024 RGB photo, no overlays. Inspect actual photo before creating anchors. Do not batch through an image generator that emits posters.
+1. Recover exact EN-031–033 original bytes from latest sample bundle if needed; verify against prior SHA-256 and Git blob IDs before direct binary import. If unavailable, record blocker; never silently substitute a different image.
+2. Generate EN-034–040 one at a time from scene-specific briefs; require independent 1536×1024 RGB photo, no overlays. Inspect actual photo before creating anchors. Do not batch through an image generator that emits posters.
 3. Promote each matched source/photo pair, render using main scripts, run check_layout.py, inspect all 20 anchors, text, IPA and actual page. Build/inspect ten-page A4 landscape PDF with sequence EN-031–040.
 4. Verify remote objects and update manifest, progress, changelog and handoff. Keep VIS-04 open until ten photos, ten canonical JSONs and actual ten-page PDF pass digital QA. Physical print and comprehensive independent dictionary QA remain explicit gates. EDU-04 only after canonical text handoff; do not move to VIS-05 yet.
 
 ## VIS-04 continuation — EN-032 local sample
 EN-031 original photo, PDF and JSON were recovered unchanged; all three SHA-256 and Git blob IDs matched the previous handoff. EN-032 Meeting room now has an independent generated 1536 × 1024 RGB photo, anchored teaching JSON and actual A4 sample, using the unchanged renderer (local renderer blob matched main). After visual review, corrected a hidden meeting-table anchor, renamed folder to ring binder, and clarified suggested sentence stress. Both pages pass reproduced repository geometry checks at 0.15 pt. A two-page preview preserves both single-page 2x raster outputs exactly; all EN-032 teaching fields extracted, embedded fonts checked. See [EN-032 QA](../VIS-04-EN-032-QA.json) for exact local binary hashes. EN-032 draft Git blob equals local render input. No new comprehensive independent dictionary or physical-print QA. EN-033 image attempts returned incorrect labelled Office posters, excluded. Local DNS still cannot resolve GitHub; no binary transfer claimed. Two local verified samples, ten draft records, eight remaining independent photos. Remote canonical and binary counts unchanged. Resume VIS-04 at EN-033; recover/upload EN-031–032 exact bytes before promotion. Local bundle: Lingora_VIS-04_EN-031-032_samples.zip; two-page PDF is a preview, not completed Volume 04.
+
+## VIS-04 continuation — EN-033 local sample
+EN-033 Developer workspace generated as independent 1536×1024 RGB photo. All 20 anchors visually checked, final page rendered in Poppler and PyMuPDF, selected Cambridge entries checked and mouse mat secondary stress added. All 3 page geometry and 2x raster parity checks passed; all prior local photo/JSON/PDF hashes matched. Exact renderer source matched main, local reproduced checker blob differs from main. Two EN-034 attempts returned an incorrect lesson poster and a misleading completion graphic; both rejected. Local network still cannot resolve github.com; no new binary transfer method available. No claimed upload, physical print, or full-volume acceptance. Resume EN-034.

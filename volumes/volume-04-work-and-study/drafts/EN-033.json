@@ -2,89 +2,249 @@
   "n": 33,
   "title": "Developer workspace",
   "ipa": "/dɪˈveləpə ˈwɜːkspeɪs/",
-  "volume": "WORK & STUDY",
-  "status": "proposed teaching text only; photo and coordinates pending",
-  "photo_brief": "Software developer desk with dual screens, clearly visible computer peripherals, small tools and stationery; no invented code as teaching text.",
-  "vocabulary": [
+  "photo": "EN-033.png",
+  "labels": [
     [
       "monitor",
-      "/ˈmɒnɪtə/"
+      "/ˈmɒnɪtə/",
+      [
+        650,
+        330
+      ],
+      [
+        470,
+        100
+      ]
     ],
     [
       "laptop",
-      "/ˈlæptɒp/"
+      "/ˈlæptɒp/",
+      [
+        320,
+        565
+      ],
+      [
+        200,
+        470
+      ]
     ],
     [
       "keyboard",
-      "/ˈkiːbɔːd/"
+      "/ˈkiːbɔːd/",
+      [
+        927,
+        670
+      ],
+      [
+        775,
+        740
+      ]
     ],
     [
       "mouse",
-      "/maʊs/"
+      "/maʊs/",
+      [
+        1194,
+        631
+      ],
+      [
+        1170,
+        685
+      ]
     ],
     [
       "headphones",
-      "/ˈhedfəʊnz/"
+      "/ˈhedfəʊnz/",
+      [
+        1224,
+        511
+      ],
+      [
+        1290,
+        565
+      ]
     ],
     [
       "webcam",
-      "/ˈwebkæm/"
+      "/ˈwebkæm/",
+      [
+        765,
+        198
+      ],
+      [
+        795,
+        115
+      ]
     ],
     [
       "microphone",
-      "/ˈmaɪkrəfəʊn/"
+      "/ˈmaɪkrəfəʊn/",
+      [
+        1035,
+        499
+      ],
+      [
+        950,
+        370
+      ]
     ],
     [
       "desk",
-      "/desk/"
+      "/desk/",
+      [
+        820,
+        845
+      ],
+      [
+        750,
+        900
+      ]
     ],
     [
       "chair",
-      "/tʃeə/"
-    ],
-    [
-      "mouse mat",
-      "/ˈmaʊs mæt/"
-    ],
-    [
-      "cable",
-      "/ˈkeɪbəl/"
-    ],
-    [
-      "charger",
-      "/ˈtʃɑːdʒə/"
-    ],
-    [
-      "socket",
-      "/ˈsɒkɪt/"
+      "/tʃeə/",
+      [
+        1430,
+        790
+      ],
+      [
+        1340,
+        890
+      ]
     ],
     [
       "notebook",
-      "/ˈnəʊtbʊk/"
-    ],
-    [
-      "pen",
-      "/pen/"
+      "/ˈnəʊtbʊk/",
+      [
+        590,
+        850
+      ],
+      [
+        440,
+        920
+      ]
     ],
     [
       "mug",
-      "/mʌɡ/"
+      "/mʌɡ/",
+      [
+        645,
+        675
+      ],
+      [
+        455,
+        680
+      ]
     ],
     [
       "desk lamp",
-      "/ˈdesk læmp/"
-    ],
-    [
-      "phone",
-      "/fəʊn/"
-    ],
-    [
-      "USB hub",
-      "/ˌjuː es ˈbiː hʌb/"
+      "/ˈdesk læmp/",
+      [
+        325,
+        198
+      ],
+      [
+        50,
+        85
+      ]
     ],
     [
       "computer",
-      "/kəmˈpjuːtə/"
+      "/kəmˈpjuːtə/",
+      [
+        1370,
+        350
+      ],
+      [
+        1300,
+        185
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "mouse mat",
+      "/ˈmaʊs ˌmæt/",
+      [
+        1100,
+        735
+      ],
+      [
+        1080,
+        780
+      ]
+    ],
+    [
+      "cable",
+      "/ˈkeɪbəl/",
+      [
+        205,
+        777
+      ],
+      [
+        160,
+        735
+      ]
+    ],
+    [
+      "charger",
+      "/ˈtʃɑːdʒə/",
+      [
+        47,
+        730
+      ],
+      [
+        45,
+        800
+      ]
+    ],
+    [
+      "socket",
+      "/ˈsɒkɪt/",
+      [
+        137,
+        713
+      ],
+      [
+        105,
+        650
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        650,
+        798
+      ],
+      [
+        720,
+        810
+      ]
+    ],
+    [
+      "phone",
+      "/fəʊn/",
+      [
+        285,
+        852
+      ],
+      [
+        345,
+        930
+      ]
+    ],
+    [
+      "USB hub",
+      "/ˌjuː es ˈbiː hʌb/",
+      [
+        754,
+        600
+      ],
+      [
+        770,
+        565
+      ]
     ]
   ],
   "phrases": [
@@ -139,5 +299,6 @@
     "What do you use to type?",
     "What are you working on?"
   ],
-  "challenge": "Describe your workspace."
+  "challenge": "Describe your workspace.",
+  "volume": "WORK & STUDY"
 }

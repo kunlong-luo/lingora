@@ -44,3 +44,6 @@ EN-031 Office actual local one-page render using unchanged v1 layout (local text
 
 ## VIS-04 EN-032 sample
 Actual A4 page generated using unchanged renderer, exact renderer source blob checked. Corrected hidden table anchor and reviewed final 2x raster. EN-031 and EN-032 combined PDF passes reproduced geometry checks at 0.15 pt and both pages match original single-page raster samples exactly at 2x. See [QA](VIS-04-EN-032-QA.json). No physical print or full-volume acceptance.
+
+## VIS-04 EN-033 sample
+Actual local EN-033 page uses exact main renderer blob `f4008e395848b96f9f31af1b347000f1b42fd64b`. Initial PyMuPDF 2x and final Poppler 144 DPI render inspected; all teaching text extracted, two Noto Sans fonts embedded, local reproduced coordinate checks passed at 0.15 pt. Three-page preview exact 2x RGB parity with each single page. The local checker blob differs from main; recorded as reproduced coordinate check, not exact checker source parity. No full-volume, exhaustive dictionary or physical acceptance. See [QA](VIS-04-EN-033-QA.json).

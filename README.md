@@ -41,4 +41,4 @@ EDU-02: eight additional EN-013–020 speaking/IPA drafts; all 20 scenes in Volu
 
 EDU-03: EN-001–020 reviewed and compiled into two actual ten-page English-only A4 landscape PDFs. Digital QA and checksums passed; original visual-page verification, comprehensive independent dictionary/listening and physical-print checks remain. See [EDU-03 handoff](docs/handoffs/EDU-03.md) and [QA data](docs/EDU-03-QA.json). Next VIS-04.
 
-VIS-04 partial: EN-031 local rendered sample and ten Volume 04 teaching drafts; remaining photos, source promotion, full visual PDF and durable binary delivery are pending. See [VIS-04 handoff](docs/handoffs/VIS-04.md).
+VIS-04 partial: EN-031–033 local rendered samples and ten Volume 04 teaching drafts; seven remaining photos, source promotion, full visual PDF and durable binary delivery are pending. See [VIS-04 handoff](docs/handoffs/VIS-04.md).

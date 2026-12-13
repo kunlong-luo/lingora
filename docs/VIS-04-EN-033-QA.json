@@ -1,0 +1,73 @@
+{
+  "scene": "EN-033",
+  "status": "local digital sample; remote binaries and full volume pending",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "sent": 6,
+    "adj": 3,
+    "prep": 4,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields present; no replacement character",
+  "embedded_fonts": [
+    [
+      "AAAAAA+NotoSans-Bold",
+      19280
+    ],
+    [
+      "AAAAAA+NotoSans-Regular",
+      21772
+    ]
+  ],
+  "language": "editorial review; Cambridge UK webcam, mouse mat, USB, hub checked; mouse mat secondary stress added; compound USB hub illustrative, no exhaustive independent dictionary audit",
+  "dictionary_urls": [
+    "https://dictionary.cambridge.org/pronunciation/english/webcam",
+    "https://dictionary.cambridge.org/es/pronunciaci%C3%B3n/ingles/mouse-mat",
+    "https://dictionary.cambridge.org/pronunciation/english/usb",
+    "https://dictionary.cambridge.org/pronunciation/english/hub"
+  ],
+  "previous_assets": "EN-031 and EN-032 local photo, JSON, PDF hashes match previous records",
+  "combined_preview": "3 pages EN-031–033; geometry pass and 2x RGB raster parity with all single pages",
+  "physical_print": "not tested",
+  "renderer_git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+  "checker_git_blob": "23f5171fde095aa58e5c89b3d9f895377e8121b3",
+  "assets": {
+    "photos/EN-033.png": {
+      "bytes": 2498702,
+      "sha256": "44f6f09454f851f4480a514c99de568409c065a05d362da44857ce6ee7bad805",
+      "git_blob": "1881a10eab00551456b83c3ad5da85f6d38d26b3"
+    },
+    "scenes/EN-033.json": {
+      "bytes": 3972,
+      "sha256": "f9d139d7738f342a1d6852d6add5e226c0413efbee0b0d18dce4e501fbf1fd42",
+      "git_blob": "3bf69101f7d652bf8da319e11cd4cb3d0a532706"
+    },
+    "render/EN-033.pdf": {
+      "bytes": 4529399,
+      "sha256": "e188b56fec780dc2e63dc78353d1598bc5b31c8578a0f373f493f0fe9b0b5b8f",
+      "git_blob": "4fa35abe40235f6f75c8447f124d41f4c4590240"
+    },
+    "render/EN-033.png": {
+      "bytes": 1861694,
+      "sha256": "81bf3fd4d46c4da9c8d74905fa00910cf5638f2539c7095cceb6dbeb3a115e00",
+      "git_blob": "82f5678c8c6a13c16bdcdd5cdfda3b6c2cff42b3"
+    },
+    "Lingora_Volume-04_EN-031-033_Preview_A4.pdf": {
+      "bytes": 13054979,
+      "sha256": "e15fe18a4990470df3ac4cf7570da152726aca1275897a200f859b30e98f6e9f",
+      "git_blob": "4b0f8523066a2d9dd169f373b36bd4b0b3d40243"
+    }
+  },
+  "visual_review": "Initial PyMuPDF 2x and final Poppler 144 DPI page inspected: object-anchor correspondence, label separation, no visible text clipping. Checker is local reproduced coordinate check; renderer exact Git blob match."
+}
