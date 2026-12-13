@@ -89,3 +89,6 @@
 
 ## Current engineering milestone
 Portable renderer v1 and three seed scenes EN-028–030 are verified. Complete direct binary import and source recovery for EN-001–027; use the renderer and preflight for future volumes. Deliver through GitHub, keep generated binaries immutable and avoid unnecessary duplicate history. See PROGRESS.md for the next concrete task.
+
+## Concurrent delivery
+Follow [workstream board](docs/WORKSTREAMS.md) for independent visual, audio, companion and recovery tasks. Preserve common QA gates; independent work does not wait for unrelated blockers.

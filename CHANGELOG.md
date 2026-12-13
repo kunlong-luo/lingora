@@ -48,3 +48,8 @@
 - Verified successful Piper run, downloaded five MP3s and checked archive/file hashes, decoding, 94 contiguous speech/pause segments, silence and peak levels.
 - Recorded voice revision and model/config/card checksums; pinned these in the neural workflow (new run not yet verified).
 - Added complete EN-021 listening checklist. No actual listening or formal audio acceptance claimed; no additional legacy assets imported.
+
+## 2026-12-13 — Parallel workstream handoff and companion drafts
+- Added four scoped workstreams and coordinator-only integration protocol; no actual independent sessions started.
+- Verified pinned Piper run 49115078996 success and artifact metadata (not a new artifact-byte inspection).
+- Created EN-007–012 English-only speaking/IPA drafts; all 36 original sentences matched, 18 grammar patterns drafted. Dictionary, auditory and PDF QA pending.

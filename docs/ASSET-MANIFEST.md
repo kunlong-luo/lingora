@@ -42,3 +42,5 @@ Volume 03 `audio/track-scripts.json`: 10 scene drafts and 50 planned tracks; sou
 EN-021 offline candidate: five local generated MP3s and manifest, hashes in [audio pilot QA](AUDIO-PILOT-QA.md). Remote temporary artifact 16650664092 independently verified; neural candidate artifact 16663943834 independently verified. Not durable Git binary imports or approved audio.
 
 Piper candidate: five MP3s, artifact 16663943834, expires 2027-01-12 UTC. See [neural QA](NEURAL-AUDIO-PILOT.md) for exact hashes, provenance and technical checks. Five track roles, two engine variants; 0 approved. No new durable Git binaries.
+
+Six new derived speaking/IPA Markdown drafts EN-007–012 in companion directories; source blob IDs in each file. Not legacy notes or final companion PDFs. Pinned Piper rerun 49115078996 succeeded; artifact metadata ID 16676975678 observed, not independently downloaded. Existing verified candidate remains prior artifact 16663943834.

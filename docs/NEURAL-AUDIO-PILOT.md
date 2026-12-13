@@ -33,3 +33,6 @@ Total: 298.292244 s (ffprobe container durations); manifest reports 297.961362 s
 
 ### Remaining gate
 A human listening review has not been performed. Use [EN-021 listening review](EN-021-LISTENING-REVIEW.md), preferably with a British English proficient reviewer. No formal MP3 acceptance, durable release, QR publication or bulk generation. The model revision and runner-reported hashes are now pinned in the workflow to prevent silent changes; this new pinned configuration has not yet run.
+
+## Pinned workflow rerun
+[Run 49115078996](https://github.com/kunlong-luo/lingora/actions/runs/49115078996), job 151083402380, completed successfully including fetch/provenance and build/upload steps. Artifact 16676975678, 970426 bytes, digest reported by GitHub sha256:16e548b0e0ec3099e4faccdd70737407fd158c4d64f71f9e2615bbbd529dbffe, expires 2027-01-12 13:25:04 UTC. The new ZIP was not downloaded in this session; previous independent technical verification remains attached to artifact 16663943834. Actual listening acceptance remains pending.

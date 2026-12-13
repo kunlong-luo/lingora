@@ -10,12 +10,12 @@ Reported visual production: 30/60; complete companion: 10/60; accepted audio: 0/
 | EN-004 | Dining room | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-005 | Bathroom | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-006 | Balcony | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-007 | Home office | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-008 | Laundry area | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-009 | Wardrobe | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-010 | Garden | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-011 | Train carriage | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
-| EN-012 | Railway station | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
+| EN-007 | Home office | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-008 | Laundry area | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-009 | Wardrobe | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-010 | Garden | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-011 | Train carriage | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
+| EN-012 | Railway station | Reported produced | Speaking/IPA draft in Git | Pending | Text imported; binary pending |
 | EN-013 | Underground | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-014 | Bus | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
 | EN-015 | Bus stop | Reported produced | Incomplete / pending | Pending | Text imported; binary pending |
@@ -86,7 +86,8 @@ Volume 03 draft scripts: 10/10 scenes, 50 planned tracks, five distinct EN-021 t
 - [x] Select neural voice candidate and add pilot-only backend/workflow.
 - [x] Verify neural pilot generation, actual download, MP3 decoding and signal/timing QA.
 - [x] Pin candidate model revision and recorded hashes in workflow; prepare listening review.
-- [ ] Verify pinned workflow run and obtain actual listening approval of all five Piper tracks.
+- [x] Verify pinned workflow run status (success; artifact metadata observed, new ZIP not independently downloaded).
+- [ ] Obtain actual listening approval of all five Piper tracks.
 - [ ] Batch remaining Volume 03 audio only after pilot approval; backfill Volume 01–02 companions and audio.
 - [ ] Continue Volume 04 EN-031–040, then Volumes 05–06.
 
@@ -95,3 +96,6 @@ First remote run [#49054278515](https://github.com/kunlong-luo/lingora/actions/r
 Candidate details: [audio pilot QA](docs/AUDIO-PILOT-QA.md). Formal accepted audio remains 0/300.
 
 Piper candidate: [run 49086540681](https://github.com/kunlong-luo/lingora/actions/runs/49086540681), five verified tracks, 94 utterances; [technical QA](docs/NEURAL-AUDIO-PILOT.md) and [listening checklist](docs/EN-021-LISTENING-REVIEW.md). Do not count engine variants as additional curriculum tracks.
+
+## Parallel workstreams
+See [task board](docs/WORKSTREAMS.md). EDU: six new companion drafts EN-007–012 (36 source-matched sentences, 36 broad IPA transcriptions and speech annotations, 18 grammar patterns with 36 substitutions). Count/text checks passed; dictionary and PDF QA pending. Complete companion PDF coverage remains 10/60. Next EDU: EN-001–006 English-only conversion and EN-013–020. VIS can proceed independently; AUD awaits listening; RES retains raw access blocker.

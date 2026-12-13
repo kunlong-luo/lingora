@@ -31,3 +31,6 @@ EN-021 has a reproducible offline synthetic pilot and technical QA. Read [audio 
 Remote eSpeak artifact verified. Next read [neural pilot plan](docs/NEURAL-AUDIO-PILOT.md) and verify the Piper workflow's actual output before listening approval. No need to repeat the baseline download.
 
 Neural pilot generation and independent technical QA now passed; do not repeat the initial download unless checking a new build. Review docs/EN-021-LISTENING-REVIEW.md for actual auditory acceptance; model revision/checksums are pinned. While listening approval is pending, advance independent companion/source recovery tasks rather than batch unapproved audio.
+
+## Parallel sessions
+See [workstream board](docs/WORKSTREAMS.md). Independent workers use scoped branches and handoff reports; only the coordinator updates shared progress, manifest and changelog. Do not imply that any worker is running unless a real session was started. Pinned Piper workflow run succeeded; listening still pending. EDU drafts EN-007–012 are in Git; next recover EN-001–006 English-only companion from existing notes and draft EN-013–020.

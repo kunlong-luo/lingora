@@ -6,6 +6,7 @@ Lingora (formerly Real-Life English) is a British English immersive learning cur
 
 ## Start here
 
+- [Parallel workstreams](docs/WORKSTREAMS.md): task ownership and integration rules.
 - [AGENTS.md](AGENTS.md): instructions for AI collaborators and handoffs.
 - [PROGRESS.md](PROGRESS.md): per-scene status and next tasks.
 - [ROADMAP.md](ROADMAP.md): six-volume curriculum and delivery plan.
@@ -29,3 +30,5 @@ Volume 03 now has draft [audio track scripts](volumes/volume-03-shopping-and-din
 The first five EN-021 offline audio candidates have been generated locally and technically checked. See [audio candidate QA](docs/AUDIO-PILOT-QA.md); the synthetic baseline is not approved teaching audio.
 
 The five offline candidates are now verified in GitHub Actions. A separate [Piper neural candidate](docs/NEURAL-AUDIO-PILOT.md) has produced five independently verified MP3s. [Listening review](docs/EN-021-LISTENING-REVIEW.md) is pending. Both engines cover the same five track roles, not ten accepted curriculum tracks.
+
+Six new English-only speaking/IPA companion drafts cover EN-007–012. These are not yet dictionary-reviewed or compiled PDFs.
