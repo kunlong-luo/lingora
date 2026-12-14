@@ -1,6 +1,6 @@
 # VIS-04 photo production queue — 2026-12-14
 
-EN-031–038 local checked; EN-039–040 reviewed drafts only. [Verified eight-page checkpoint](VIS-04-CHECKPOINT.json). Preserve existing originals; generate EN-039 and EN-040 as independent raw photos.
+EN-031–039 local checked; EN-040 reviewed draft only. [Verified nine-page checkpoint](VIS-04-CHECKPOINT.json). Preserve existing originals; generate EN-040 as an independent raw photo.
 
 ## EN-034 — Server room (local sample checked)
 
@@ -42,13 +42,13 @@ Photo verification: Verify card, scanner, bookmark and publications; do not infe
 
 [Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-038.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-038-QA.json).
 
-## EN-039 — Classroom (photo pending)
+## EN-039 — Classroom (local sample checked)
 
 Single landscape photograph of an adult English classroom with teacher, students, whiteboard, marker, projector, desks, textbooks, pencil rubber, ruler and pencil case.
 
 Photo verification: Use UK rubber for a pencil eraser, not a board eraser; verify school bag and stationery.
 
-[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-039.json); photo and anchors pending.
+[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-039.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-039-QA.json).
 
 ## EN-040 — Factory workshop
 

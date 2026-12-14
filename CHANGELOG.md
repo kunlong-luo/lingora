@@ -121,3 +121,8 @@
 - Generated and digitally checked EN-038 independent library scene; adapted four vocabulary items to visible objects, corrected label overlap.
 - Eight-page preview and exact checker passed; 24 raster comparisons passed; 21 previous core assets unchanged.
 - Updated current checkpoint, source draft, per-scene QA and documentation. Two scenes and binary delivery pending.
+
+## VIS-04 — Classroom sample
+- Generated and digitally checked EN-039 independent adult classroom photo; all reviewed teaching fields retained and 20 objects anchored.
+- Nine-page preview and exact checker passed; 27 raster comparisons passed; 24 previous core assets unchanged.
+- Updated checkpoint, source draft, per-scene QA and documentation. Final scene and binary delivery pending.

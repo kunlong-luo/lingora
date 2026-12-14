@@ -2,11 +2,11 @@
 
 Base main `48088488610e0aefdad63bc51d6d1bc6222553f2`. Scope EN-031–040 only. VIS-04 remains READY to resume; not DONE. No VIS-05, EDU-04 or audio task was started.
 
-## Current state — resume EN-039
+## Current state — resume EN-040
 
-VIS-04 remains READY (partial): eight digitally checked local pages/photos EN-031–038 and eight matching anchored drafts in Git; EN-039–040 are two editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-039 (Classroom). No downstream task started.
+VIS-04 remains READY (partial): nine digitally checked local pages/photos EN-031–039 and nine matching anchored drafts in Git; EN-040 is the last editorially reviewed prospective draft. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-040 (Factory workshop). No downstream task started.
 
-EN-038 Library: independent generated RGB 1536×1024 photo. Replaced prospective library card, computer, keyboard and dictionary with plant, monitor, printer and backpack; retained all 12 phrases and six sentences. Initial notebook/trolley overlap corrected; actual Poppler raster inspected. All 20 anchors, teaching-text extraction, embedded Noto fonts and exact checker geometry at 0.15 pt passed. All 21 prior core assets matched previous ZIP bytes. All 24 single-to-combined raster comparisons at 1.7x, 2x, 3x passed. Local bundle Lingora_VIS-04_EN-031-038_samples.zip (48 entries, 100256671 bytes, CRC passed), preview Lingora_Volume-04_EN-031-038_Preview_A4.pdf (36061732 bytes). Local GitHub DNS lookup failed; no binary import. No new exhaustive independent dictionary, listening or physical print acceptance.
+EN-039 Classroom: independent generated RGB 1536×1024 photo. All 20 original vocabulary items, 12 phrases, six sentences and other teaching fields retained. First actual render passed; Poppler 144 DPI inspected, all anchors checked, no visible label overlap or clipping. Exact renderer/checker blobs verified; all teaching text extracted, two fonts embedded, 0.15 pt geometry passed. All 24 prior core source/photo/PDF files matched previous ZIP bytes. All 27 single-to-combined raster comparisons at 1.7x, 2x, 3x passed. Local bundle Lingora_VIS-04_EN-031-039_samples.zip (54 entries, 113322067 bytes, CRC passed), preview Lingora_Volume-04_EN-031-039_Preview_A4.pdf (40540133 bytes). Local GitHub DNS lookup failed; no binary import. Prior editorial review retained; no new exhaustive independent dictionary, listening or physical print acceptance.
 
 [Current checkpoint manifest](../VIS-04-CHECKPOINT.json) · [Photo queue](../VIS-04-PHOTO-QUEUE.md). All execution records below are historical and must not be read as current counts.
 
@@ -32,8 +32,8 @@ Batch image generation produced unrelated portrait teaching posters instead of i
 
 ## Resume VIS-04 only
 
-1. Recover EN-031–038 exact original bytes from the current eight-page bundle if needed; use the current checkpoint manifest to verify hashes. Do not silently substitute different images.
-2. Generate EN-039–040 one at a time as independent 1536×1024 RGB photos, no overlays. Inspect the actual photo before creating anchors. If repeated generation produces dashboards, reject and resume in a fresh chat.
+1. Recover EN-031–039 exact original bytes from the current nine-page bundle if needed; use the current checkpoint manifest to verify hashes. Do not silently substitute different images.
+2. Generate EN-040 as independent 1536×1024 RGB photos, no overlays. Inspect the actual photo before creating anchors. If repeated generation produces dashboards, reject and resume in a fresh chat.
 3. Promote each matched source/photo pair, render using main scripts, run check_layout.py, inspect all 20 anchors, text, IPA and actual page. Build/inspect ten-page A4 landscape PDF with sequence EN-031–040.
 4. Verify remote objects and update manifest, progress, changelog and handoff. Keep VIS-04 open until ten photos, ten canonical JSONs and actual ten-page PDF pass digital QA. Physical print and comprehensive independent dictionary QA remain explicit gates. EDU-04 only after canonical text handoff; do not move to VIS-05 yet.
 
@@ -66,3 +66,7 @@ EN-037 Break room: independent generated 1536×1024 RGB image. Replaced prospect
 ## Latest continuation — EN-038 local sample
 EN-038 Library: independent generated RGB 1536×1024 photo. Replaced prospective library card, computer, keyboard and dictionary with plant, monitor, printer and backpack; retained all 12 phrases and six sentences. Initial notebook/trolley overlap corrected; actual Poppler raster inspected. All 20 anchors, teaching-text extraction, embedded Noto fonts and exact checker geometry at 0.15 pt passed. All 21 prior core assets matched previous ZIP bytes. All 24 single-to-combined raster comparisons at 1.7x, 2x, 3x passed. Local bundle Lingora_VIS-04_EN-031-038_samples.zip (48 entries, 100256671 bytes, CRC passed), preview Lingora_Volume-04_EN-031-038_Preview_A4.pdf (36061732 bytes). Local GitHub DNS lookup failed; no binary import. No new exhaustive independent dictionary, listening or physical print acceptance.
 [QA](../VIS-04-EN-038-QA.json). Next EN-039, then EN-040; full volume QA and binary import remain open.
+
+## Latest continuation — EN-039 local sample
+EN-039 Classroom: independent generated RGB 1536×1024 photo. All 20 original vocabulary items, 12 phrases, six sentences and other teaching fields retained. First actual render passed; Poppler 144 DPI inspected, all anchors checked, no visible label overlap or clipping. Exact renderer/checker blobs verified; all teaching text extracted, two fonts embedded, 0.15 pt geometry passed. All 24 prior core source/photo/PDF files matched previous ZIP bytes. All 27 single-to-combined raster comparisons at 1.7x, 2x, 3x passed. Local bundle Lingora_VIS-04_EN-031-039_samples.zip (54 entries, 113322067 bytes, CRC passed), preview Lingora_Volume-04_EN-031-039_Preview_A4.pdf (40540133 bytes). Local GitHub DNS lookup failed; no binary import. Prior editorial review retained; no new exhaustive independent dictionary, listening or physical print acceptance.
+[QA](../VIS-04-EN-039-QA.json). Next EN-040; then final ten-page digital QA and binary import. Do not start VIS-05 or EDU-04 before the applicable gates pass.

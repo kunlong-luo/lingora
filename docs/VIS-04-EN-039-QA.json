@@ -1,0 +1,73 @@
+{
+  "scene": "EN-039",
+  "status": "local digital sample; remote binary and full volume pending",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "photo_provenance": "independent AI-generated photorealistic adult classroom",
+  "effective_ppi": 205.3388242852077,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields present; no replacement character",
+  "embedded_fonts": [
+    [
+      "AAAAAA+NotoSans-Bold",
+      19280
+    ],
+    [
+      "AAAAAA+NotoSans-Regular",
+      21484
+    ]
+  ],
+  "renderer_git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+  "checker_git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+  "prior_assets": "24 prior source/photo/PDF byte-for-byte comparisons with previous ZIP passed",
+  "combined_preview": "9 pages; exact checker geometry and 27 single-to-combined RGB comparisons at 1.7x, 2x, 3x passed",
+  "visual_review": "Poppler 144 DPI render inspected; all 20 proposed objects visible, no visible label overlap/clipping; no content substitutions",
+  "language": "prior editorial review retained; no new exhaustive independent dictionary or listening review",
+  "physical_print": "not tested",
+  "assets": {
+    "photos/EN-039.png": {
+      "bytes": 2493717,
+      "sha256": "03f5421ccc56eb5e4bec0f4e3a573a6c21cfcaafc184f877fa899a14d5a7312e",
+      "git_blob": "35fed39ee63321a033417c9a7062254295c6f0f2"
+    },
+    "scenes/EN-039.json": {
+      "bytes": 3945,
+      "sha256": "6579c192cf9cab60e2d796424560c5bc375a4d1a696719e7726b6e75cad58553",
+      "git_blob": "75dd49c1876187a92c096aeedab1f9c3796e137a"
+    },
+    "render/EN-039.pdf": {
+      "bytes": 4574877,
+      "sha256": "701006485bf05c415a0252a7b7174b3e5dd6d4307f4fc0a55bd366069fb623dd",
+      "git_blob": "e0af362554cce89f040542e077f4f46853e9e3e0"
+    },
+    "render/EN-039.png": {
+      "bytes": 1859362,
+      "sha256": "d0d3a4872dfbd51c8477562460b114fcd8abbb6a5325e6736bc0da857287d5f0",
+      "git_blob": "8c7566089fc72fb4f59fa11c53d53aae3fd02a70"
+    },
+    "render/EN-039-poppler.png": {
+      "bytes": 1389772,
+      "sha256": "82b76e5101fe74c72a751b9ded59eb3ce6e225a46c2a8947d5975a8011288363",
+      "git_blob": "825f659304324c3d163bcb2b239aa9d04475b78e"
+    },
+    "Lingora_Volume-04_EN-031-039_Preview_A4.pdf": {
+      "bytes": 40540133,
+      "sha256": "04aae4ff34fe31c223dfd5d63d0254aa569f733f580011a4c6d6c6a6f92c5937",
+      "git_blob": "300d6826c2b66aea8b5f3482b79a0348524a6bd6"
+    }
+  }
+}

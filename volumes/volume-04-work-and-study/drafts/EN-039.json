@@ -2,89 +2,249 @@
   "n": 39,
   "title": "Classroom",
   "ipa": "/ˈklɑːsruːm/",
-  "volume": "WORK & STUDY",
-  "status": "editorially reviewed teaching draft; selected dictionary checks; independent photo and measured anchors pending",
-  "photo_brief": "Single landscape photograph of an adult English classroom with teacher, students, whiteboard, marker, projector, desks, textbooks, pencil rubber, ruler and pencil case.",
-  "vocabulary": [
+  "photo": "EN-039.png",
+  "labels": [
     [
-      "teacher",
-      "/ˈtiːtʃə/"
-    ],
-    [
-      "student",
-      "/ˈstjuːdənt/"
-    ],
-    [
-      "whiteboard",
-      "/ˈwaɪtbɔːd/"
-    ],
-    [
-      "marker",
-      "/ˈmɑːkə/"
-    ],
-    [
-      "rubber",
-      "/ˈrʌbə/"
-    ],
-    [
-      "desk",
-      "/desk/"
-    ],
-    [
-      "chair",
-      "/tʃeə/"
-    ],
-    [
-      "textbook",
-      "/ˈtekstbʊk/"
-    ],
-    [
-      "notebook",
-      "/ˈnəʊtbʊk/"
-    ],
-    [
-      "pencil",
-      "/ˈpensəl/"
-    ],
-    [
-      "pen",
-      "/pen/"
-    ],
-    [
-      "ruler",
-      "/ˈruːlə/"
-    ],
-    [
-      "pencil case",
-      "/ˈpensəl keɪs/"
-    ],
-    [
-      "school bag",
-      "/ˈskuːl bæɡ/"
-    ],
-    [
-      "clock",
-      "/klɒk/"
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        235,
+        185
+      ],
+      [
+        22,
+        115
+      ]
     ],
     [
       "map",
-      "/mæp/"
-    ],
-    [
-      "poster",
-      "/ˈpəʊstə/"
-    ],
-    [
-      "window",
-      "/ˈwɪndəʊ/"
-    ],
-    [
-      "door",
-      "/dɔː/"
+      "/mæp/",
+      [
+        486,
+        280
+      ],
+      [
+        410,
+        140
+      ]
     ],
     [
       "projector",
-      "/prəˈdʒektə/"
+      "/prəˈdʒektə/",
+      [
+        712,
+        77
+      ],
+      [
+        480,
+        24
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1043,
+        98
+      ],
+      [
+        1100,
+        25
+      ]
+    ],
+    [
+      "whiteboard",
+      "/ˈwaɪtbɔːd/",
+      [
+        945,
+        245
+      ],
+      [
+        820,
+        150
+      ]
+    ],
+    [
+      "teacher",
+      "/ˈtiːtʃə/",
+      [
+        710,
+        353
+      ],
+      [
+        570,
+        265
+      ]
+    ],
+    [
+      "student",
+      "/ˈstjuːdənt/",
+      [
+        1190,
+        440
+      ],
+      [
+        950,
+        490
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        45,
+        723
+      ],
+      [
+        15,
+        505
+      ]
+    ],
+    [
+      "school bag",
+      "/ˈskuːl bæɡ/",
+      [
+        275,
+        798
+      ],
+      [
+        135,
+        900
+      ]
+    ],
+    [
+      "textbook",
+      "/ˈtekstbʊk/",
+      [
+        754,
+        774
+      ],
+      [
+        535,
+        620
+      ]
+    ],
+    [
+      "pencil case",
+      "/ˈpensəl keɪs/",
+      [
+        1340,
+        675
+      ],
+      [
+        1290,
+        530
+      ]
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/",
+      [
+        1410,
+        861
+      ],
+      [
+        1360,
+        780
+      ]
+    ],
+    [
+      "desk",
+      "/desk/",
+      [
+        550,
+        945
+      ],
+      [
+        395,
+        925
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "marker",
+      "/ˈmɑːkə/",
+      [
+        868,
+        398
+      ],
+      [
+        925,
+        355
+      ]
+    ],
+    [
+      "rubber",
+      "/ˈrʌbə/",
+      [
+        1126,
+        897
+      ],
+      [
+        1195,
+        912
+      ]
+    ],
+    [
+      "pencil",
+      "/ˈpensəl/",
+      [
+        1282,
+        783
+      ],
+      [
+        1260,
+        755
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        1000,
+        878
+      ],
+      [
+        930,
+        900
+      ]
+    ],
+    [
+      "ruler",
+      "/ˈruːlə/",
+      [
+        1155,
+        953
+      ],
+      [
+        1260,
+        995
+      ]
+    ],
+    [
+      "poster",
+      "/ˈpəʊstə/",
+      [
+        1250,
+        255
+      ],
+      [
+        1320,
+        230
+      ]
+    ],
+    [
+      "door",
+      "/dɔː/",
+      [
+        1465,
+        238
+      ],
+      [
+        1440,
+        190
+      ]
     ]
   ],
   "phrases": [
@@ -139,5 +299,6 @@
     "What is on your desk?",
     "How do you ask for help?"
   ],
-  "challenge": "Describe an English lesson."
+  "challenge": "Describe an English lesson.",
+  "volume": "WORK & STUDY"
 }

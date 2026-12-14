@@ -49,7 +49,7 @@ Track each deliverable independently (draft, generated, technically verified, ac
 
 ## Next concrete work
 - Coordinator: use this plan as the task register; merge verified scoped PRs and update status only with evidence.
-- VIS: resume EN-039–040; preserve fixed A4 template and EN-031–038 local checked originals.
+- VIS: resume EN-040; preserve fixed A4 template and EN-031–039 local checked originals.
 - EDU: EDU-03 complete at editorial and digital PDF QA scope; EDU-04 awaits canonical VIS-04 text. See [EDU-03 handoff](handoffs/EDU-03.md).
 - AUD: listen to the five EN-021 candidate tracks; separately prepare EN-001–020 source-matched audio scripts without batch generation.
 - RES: recover original raw bytes; if denied, record blocker once and progress independent QA. No repeated identical searches or infrastructure work without new evidence.
@@ -61,5 +61,5 @@ EDU-02 DONE at defined draft scope: eight additional drafts, 20/20 EN-001–020 
 
 EDU-03 DONE at editorial/technical PDF scope: two 10-page PDFs actual render and visual review passed, source and checksum evidence in [handoff](handoffs/EDU-03.md). Generated companion PDF coverage 30/60; final independent language and physical printing QA still pending. Next sequential ID: VIS-04. No audio/visual production status change.
 
-VIS-04 remains READY (partial): eight digitally checked local pages/photos EN-031–038 and eight matching anchored drafts in Git; EN-039–040 are two editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-039 (Classroom). No downstream task started.
-Eight-page checkpoint verified; remaining two independent photos and binary delivery are the immediate production bottlenecks. No new daily throughput evidence or revised completion forecast. See [checkpoint](VIS-04-CHECKPOINT.json) and [handoff](handoffs/VIS-04.md). All downstream acceptance gates unchanged.
+VIS-04 remains READY (partial): nine digitally checked local pages/photos EN-031–039 and nine matching anchored drafts in Git; EN-040 is the last editorially reviewed prospective draft. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-040 (Factory workshop). No downstream task started.
+Nine-page checkpoint verified; final independent photo, full-volume QA and binary delivery are the immediate production bottlenecks. No new daily throughput evidence or revised completion forecast. See [checkpoint](VIS-04-CHECKPOINT.json) and [handoff](handoffs/VIS-04.md). All downstream acceptance gates unchanged.

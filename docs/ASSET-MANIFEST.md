@@ -17,8 +17,8 @@ Status is per actual Git path, not conversation history. All source photos were 
 
 ## Current Volume 04 checkpoint (local only)
 
-VIS-04 remains READY (partial): eight digitally checked local pages/photos EN-031–038 and eight matching anchored drafts in Git; EN-039–040 are two editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-039 (Classroom). No downstream task started.
-[Machine-readable checkpoint](VIS-04-CHECKPOINT.json) records 24 core assets, two exact scripts, the eight-page combined PDF, the full ZIP SHA-256, and ten remote text/script paths. A local hash is not evidence of a remote binary. Historical import records below remain unchanged.
+VIS-04 remains READY (partial): nine digitally checked local pages/photos EN-031–039 and nine matching anchored drafts in Git; EN-040 is the last editorially reviewed prospective draft. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-040 (Factory workshop). No downstream task started.
+[Machine-readable checkpoint](VIS-04-CHECKPOINT.json) records 27 core assets, two exact scripts, the nine-page combined PDF, the full ZIP SHA-256, and eleven remote text/script paths. A local hash is not evidence of a remote binary. Historical import records below remain unchanged.
 
 ## Verified binary paths
 
@@ -113,3 +113,6 @@ Anchored draft in Git, exact local render-input blob `e98dac8f86946b3906e5cf1d0c
 
 ## VIS-04 EN-038 local sample
 Exact render-input draft blob `43fe8ad29d0b4ac8d645342b105fe39c7441b1f0`. [QA](VIS-04-EN-038-QA.json) records local photo, PDF and preview hashes; [checkpoint](VIS-04-CHECKPOINT.json) is current. No new durable binary or canonical source count.
+
+## VIS-04 EN-039 local sample
+Exact render-input draft blob `75dd49c1876187a92c096aeedab1f9c3796e137a`. [QA](VIS-04-EN-039-QA.json) records local photo, PDF and preview hashes; [checkpoint](VIS-04-CHECKPOINT.json) is current. No new durable binary or canonical source count.
