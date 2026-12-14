@@ -91,3 +91,8 @@
 - Reviewed seven remaining teaching drafts; corrected selected word/IPA and linking/stress details; all 42 sentences and 84 phrases preserved.
 - Recovered exact main checker and passed geometry and nine raster comparisons for EN-031–033.
 - Added photo queue and review evidence. Three off-spec worksheets rejected. No new binary, page, or final volume; VIS-04 remains open.
+
+## 2026-12-14 — VIS-04 server room sample
+- Generated and digitally checked EN-034 independent photo, anchored source and actual A4 page; adapted vocabulary to visible items.
+- Exact renderer/checker and four-page preview preflight passed; twelve raster comparisons passed, previous originals unchanged.
+- Recorded hashes and handoff. Six independent photos and binary import remain open.

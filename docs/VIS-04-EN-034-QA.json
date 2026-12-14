@@ -1,0 +1,79 @@
+{
+  "scene": "EN-034",
+  "status": "local digital sample; remote binary and full volume pending",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "photo_provenance": "independent AI-generated photorealistic scene; no overlays",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields present; no replacement character",
+  "embedded_fonts": [
+    [
+      "AAAAAA+NotoSans-Bold",
+      19200
+    ],
+    [
+      "AAAAAA+NotoSans-Regular",
+      21936
+    ]
+  ],
+  "renderer_git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+  "checker_git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+  "prior_assets": "all nine EN-031–033 source/photo/PDF SHA-256 matched prior manifest",
+  "combined_preview": "4 pages; exact checker geometry and 12 single-page-to-combined RGB raster comparisons at 1.7x,2x,3x passed",
+  "visual_review": "PyMuPDF 2x first pass and final Poppler 144 DPI inspected; 20 object anchors and text checked; no visible overlaps or clipping. Shortened security camera to camera to meet existing width limit; used British extension lead. Replaced ambiguous patch panel, fan, lock and power socket with visible cable tray, camera, mouse and extension lead; vent refined to floor vent. Prepositions revised to on the trolley, above the racks, beside the racks; all original 12 phrases and six sentences retained.",
+  "language": "editorial review; selected Cambridge UK entries extension lead, trolley, tray, vent checked. Compounds illustrative; exhaustive independent dictionary review and listening pending.",
+  "dictionary_urls": [
+    "https://dictionary.cambridge.org/pronunciation/english/extension-lead",
+    "https://dictionary.cambridge.org/pronunciation/english/trolley",
+    "https://dictionary.cambridge.org/us/pronunciation/english/tray",
+    "https://dictionary.cambridge.org/pronunciation/english/vent"
+  ],
+  "physical_print": "not tested",
+  "assets": {
+    "photos/EN-034.png": {
+      "bytes": 2879236,
+      "sha256": "4b42edbca89f6b476f2ba033cec200b91a96482ddfb517ce44ff780580e42624",
+      "git_blob": "5c48f29507938da24ffdffe622d8d525674cb6c9"
+    },
+    "scenes/EN-034.json": {
+      "bytes": 4024,
+      "sha256": "51ca8c24ae4fef990d78abbbf80170441351cc69a207c5434d217fd82ad33cf2",
+      "git_blob": "d255cdd83f610e5275d9cb7b5a787fcf191ae983"
+    },
+    "render/EN-034.pdf": {
+      "bytes": 4459599,
+      "sha256": "2071af7e6300f48c03882101b9dcb772fe49864831f4bf51bd49020b659766e6",
+      "git_blob": "f1da5c88e06049fd0a5432da4a9bfaf90d0b937d"
+    },
+    "render/EN-034.png": {
+      "bytes": 1831048,
+      "sha256": "5908fe30e60d57e5d0a19ff8d0f4a402e5bc8057a3066e4481927960a35d12ce",
+      "git_blob": "3783af0601dd8e88abec7386b4b0d495b0bd5eb3"
+    },
+    "render/EN-034-poppler.png": {
+      "bytes": 1525363,
+      "sha256": "6d33eda1555d37bf5189d24302b410e07804a92ead1e9c59126b0419191268f0",
+      "git_blob": "47bf73f83aa7b8900d7a50b2df18d85f5cfb77a4"
+    },
+    "Lingora_Volume-04_EN-031-034_Preview_A4.pdf": {
+      "bytes": 17513480,
+      "sha256": "7a9994d86e1da26b15f42519604b5a6b5ec55997e820e272895ebfd6c193a1bf",
+      "git_blob": "6c7db1e38880a844299c1123c9c928382e22aba2"
+    }
+  }
+}

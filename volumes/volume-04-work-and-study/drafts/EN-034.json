@@ -2,89 +2,249 @@
   "n": 34,
   "title": "Server room",
   "ipa": "/ˈsɜːvə ruːm/",
-  "volume": "WORK & STUDY",
-  "status": "editorially reviewed teaching draft; selected dictionary checks; independent photo and measured anchors pending",
-  "photo_brief": "Single landscape photograph of a data-centre aisle with rack fronts, distinct network equipment, green LEDs, console, maintenance trolley, overhead lights, access hardware and floor tiles.",
-  "vocabulary": [
-    [
-      "server",
-      "/ˈsɜːvə/"
-    ],
-    [
-      "rack",
-      "/ræk/"
-    ],
+  "photo": "EN-034.png",
+  "labels": [
     [
       "network switch",
-      "/ˈnetwɜːk swɪtʃ/"
+      "/ˈnetwɜːk swɪtʃ/",
+      [
+        261,
+        112
+      ],
+      [
+        160,
+        8
+      ]
     ],
     [
       "cable",
-      "/ˈkeɪbəl/"
+      "/ˈkeɪbəl/",
+      [
+        333,
+        221
+      ],
+      [
+        350,
+        165
+      ]
     ],
     [
-      "patch panel",
-      "/ˈpætʃ ˌpænəl/"
+      "server",
+      "/ˈsɜːvə/",
+      [
+        302,
+        519
+      ],
+      [
+        210,
+        395
+      ]
     ],
     [
-      "indicator light",
-      "/ˈɪndɪkeɪtə laɪt/"
+      "rack",
+      "/ræk/",
+      [
+        570,
+        420
+      ],
+      [
+        540,
+        290
+      ]
     ],
     [
-      "power socket",
-      "/ˈpaʊə ˌsɒkɪt/"
-    ],
-    [
-      "vent",
-      "/vent/"
-    ],
-    [
-      "fan",
-      "/fæn/"
-    ],
-    [
-      "screen",
-      "/skriːn/"
-    ],
-    [
-      "keyboard",
-      "/ˈkiːbɔːd/"
-    ],
-    [
-      "door",
-      "/dɔː/"
-    ],
-    [
-      "handle",
-      "/ˈhændəl/"
-    ],
-    [
-      "lock",
-      "/lɒk/"
-    ],
-    [
-      "floor tile",
-      "/ˈflɔː taɪl/"
-    ],
-    [
-      "ceiling",
-      "/ˈsiːlɪŋ/"
+      "cable tray",
+      "/ˈkeɪbəl treɪ/",
+      [
+        674,
+        105
+      ],
+      [
+        690,
+        15
+      ]
     ],
     [
       "ceiling light",
-      "/ˈsiːlɪŋ laɪt/"
+      "/ˈsiːlɪŋ laɪt/",
+      [
+        1060,
+        28
+      ],
+      [
+        970,
+        85
+      ]
     ],
     [
-      "label",
-      "/ˈleɪbəl/"
+      "door",
+      "/dɔː/",
+      [
+        1173,
+        365
+      ],
+      [
+        1040,
+        300
+      ]
     ],
     [
-      "trolley",
-      "/ˈtrɒli/"
+      "screen",
+      "/skriːn/",
+      [
+        1325,
+        460
+      ],
+      [
+        1320,
+        315
+      ]
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/",
+      [
+        1280,
+        574
+      ],
+      [
+        1130,
+        600
+      ]
     ],
     [
       "toolbox",
-      "/ˈtuːlbɒks/"
+      "/ˈtuːlbɒks/",
+      [
+        1270,
+        700
+      ],
+      [
+        970,
+        685
+      ]
+    ],
+    [
+      "extension lead",
+      "/ɪkˈstenʃən ˌliːd/",
+      [
+        1315,
+        833
+      ],
+      [
+        1040,
+        820
+      ]
+    ],
+    [
+      "floor vent",
+      "/ˈflɔː vent/",
+      [
+        800,
+        943
+      ],
+      [
+        590,
+        795
+      ]
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/",
+      [
+        1455,
+        880
+      ],
+      [
+        1370,
+        950
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "indicator light",
+      "/ˈɪndɪkeɪtə laɪt/",
+      [
+        333,
+        451
+      ],
+      [
+        400,
+        421
+      ]
+    ],
+    [
+      "handle",
+      "/ˈhændəl/",
+      [
+        530,
+        523
+      ],
+      [
+        585,
+        550
+      ]
+    ],
+    [
+      "floor tile",
+      "/ˈflɔː taɪl/",
+      [
+        1040,
+        950
+      ],
+      [
+        980,
+        940
+      ]
+    ],
+    [
+      "ceiling",
+      "/ˈsiːlɪŋ/",
+      [
+        880,
+        35
+      ],
+      [
+        915,
+        45
+      ]
+    ],
+    [
+      "label",
+      "/ˈleɪbəl/",
+      [
+        600,
+        121
+      ],
+      [
+        615,
+        70
+      ]
+    ],
+    [
+      "mouse",
+      "/maʊs/",
+      [
+        1397,
+        584
+      ],
+      [
+        1450,
+        600
+      ]
+    ],
+    [
+      "camera",
+      "/ˈkæmərə/",
+      [
+        1299,
+        198
+      ],
+      [
+        1350,
+        160
+      ]
     ]
   ],
   "phrases": [
@@ -108,9 +268,9 @@
   ],
   "prep": [
     "in the rack",
-    "on the panel",
-    "above the switch",
-    "between the racks"
+    "on the trolley",
+    "above the racks",
+    "beside the racks"
   ],
   "sent": [
     "The server is running.",
@@ -139,5 +299,6 @@
     "Where are the cables?",
     "What does a server do?"
   ],
-  "challenge": "Describe a server room."
+  "challenge": "Describe a server room.",
+  "volume": "WORK & STUDY"
 }

@@ -93,3 +93,6 @@ VIS-04 continuation: EN-033 anchored draft stored in Git; exact local render-inp
 
 ## VIS-04 draft review — 2026-12-14
 Seven revised draft JSON records EN-034–040; previous blobs and count checks in [review](VIS-04-DRAFT-REVIEW.json). These are prospective vocabulary and reviewed teaching text, not canonical visual sources. No new durable binary or local sample count. Exact checker blob verified, previous three sample pages unchanged.
+
+## VIS-04 EN-034 local sample
+Anchored draft in Git, exact local render input blob `d255cdd83f610e5275d9cb7b5a787fcf191ae983`. Local photo, PDF and four-page preview byte sizes and hashes in [QA](VIS-04-EN-034-QA.json). Prior nine original assets SHA-256 matched. No new durable binary or canonical source count.

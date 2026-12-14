@@ -44,3 +44,5 @@ Complete one task register ID per chat; verify deliverables, update status and h
 VIS-04 is partially executed, not complete; read [VIS-04 handoff](docs/handoffs/VIS-04.md) and resume VIS-04 before starting VIS-05 or EDU-04. Ten teaching drafts are outside canonical build paths; EN-031–033 have actual local samples; resume EN-034. Do not treat generated summary graphics as evidence.
 
 VIS-04 (2026-12-14): seven remaining teaching drafts editorially reviewed, no new photo or PDF accepted. Resume EN-034 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Exact main checker recovered; do not repeat solved checker recovery. Remain within VIS-04.
+
+VIS-04 latest continuation: four local checked sample pages EN-031–034; resume EN-035 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Preserve originals and exact checker. Do not advance task ID or claim binary upload until verified.

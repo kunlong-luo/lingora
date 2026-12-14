@@ -2,7 +2,7 @@
 
 Base main `48088488610e0aefdad63bc51d6d1bc6222553f2`. Scope EN-031–040 only. VIS-04 remains READY to resume; not DONE. No VIS-05, EDU-04 or audio task was started.
 
-## Current state — resume EN-034 (2026-12-14)
+## Current state — resume EN-035
 
 EN-031–033: three independent local photorealistic scenes, anchored JSON, actual one-page PDFs and three-page preview checked. Ten teaching drafts in Git, three measured anchor sets. Seven independent photos and full ten-page PDF pending. Remote binary and canonical counts unchanged. Resume EN-034, not VIS-05 or EDU-04.
 
@@ -44,3 +44,7 @@ EN-033 Developer workspace generated as independent 1536×1024 RGB photo. All 20
 ## 2026-12-14 — Draft review and exact checker revalidation
 2026-12-14: EN-034–040 editorially reviewed (140 proposed vocabulary entries, 84 phrases, 42 sentences and 21 connected-speech examples; original sentences and phrases preserved and speech examples source-matched). Selected Cambridge UK entries checked; not exhaustive. Three off-spec labelled worksheet images rejected. EN-031–033 exact main checker recovered and Git blob verified; 0.15 pt geometry and all nine 1.7x/2x/3x single-vs-combined raster comparisons passed. Previous checker differed only in CLI argument declaration line grouping. Local checked visual pages remain 3/10; seven independent photos, complete ten-page PDF and binary import pending.
 Use [photo queue](../VIS-04-PHOTO-QUEUE.md) and [review evidence](../VIS-04-DRAFT-REVIEW.json). Keep existing three-page bundle. Do not repeat checker recovery. Generate one independent raw photo per remaining scene; reject educational overlays and keep draft outside canonical path until paired with verified photo. No VIS-05, EDU-04 or audio work started. No remote binary claimed.
+
+## Latest continuation — EN-034 local sample
+EN-031–034: four independent local photos, anchored JSON, actual one-page PDFs and four-page preview digitally checked. Ten draft records in Git, four measured anchor sets. Six photos and full ten-page PDF pending. Remote canonical and binary counts unchanged. Resume EN-035; do not start VIS-05 or EDU-04.
+EN-034 Server room: generated an independent 1536×1024 RGB original; retained all 12 phrases and six sentences, adapted visible object vocabulary and prepositions. Initial render rejected security camera IPA width, shortened to camera without changing template. British extension lead verified alongside selected Cambridge entries. Actual final Poppler render inspected; exact renderer/checker blobs matched main; 0.15 pt geometry, teaching-text extraction and embedded font checks passed. All nine prior source/photo/PDF SHA-256 matched; twelve single-to-combined RGB comparisons passed at 1.7x, 2x, 3x. Local bundle Lingora_VIS-04_EN-031-034_samples.zip (24 entries; ZIP integrity passed); preview Lingora_Volume-04_EN-031-034_Preview_A4.pdf. No new remote photo/PDF import: local GitHub DNS still unavailable and connector accepts text/base64, not local file references. No exhaustive dictionary review or physical print. [QA](../VIS-04-EN-034-QA.json). Use [photo queue](../VIS-04-PHOTO-QUEUE.md) for EN-035–040. Earlier entries are historical, not current status.

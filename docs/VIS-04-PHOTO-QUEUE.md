@@ -1,14 +1,14 @@
 # VIS-04 photo production queue — 2026-12-14
 
-EN-031–033 local checked; EN-034–040 reviewed drafts only. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
+EN-031–034 local checked; EN-035–040 reviewed drafts only. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
 
-## EN-034 — Server room
+## EN-034 — Server room (local sample checked)
 
 Single landscape photograph of a data-centre aisle with rack fronts, distinct network equipment, green LEDs, console, maintenance trolley, overhead lights, access hardware and floor tiles.
 
 Photo verification: Distinguish ceiling light from indicator light; verify switch versus patch panel, fan, socket and lock. If no green LED is visible, revise the related sentence.
 
-[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-034.json); photo and anchors pending.
+[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-034.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-034-QA.json).
 
 ## EN-035 — Job interview
 
