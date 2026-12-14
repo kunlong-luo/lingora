@@ -17,8 +17,8 @@ Status is per actual Git path, not conversation history. All source photos were 
 
 ## Current Volume 04 checkpoint (local only)
 
-VIS-04 remains READY (partial): nine digitally checked local pages/photos EN-031–039 and nine matching anchored drafts in Git; EN-040 is the last editorially reviewed prospective draft. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-040 (Factory workshop). No downstream task started.
-[Machine-readable checkpoint](VIS-04-CHECKPOINT.json) records 27 core assets, two exact scripts, the nine-page combined PDF, the full ZIP SHA-256, and eleven remote text/script paths. A local hash is not evidence of a remote binary. Historical import records below remain unchanged.
+VIS-04 remains READY (local digital production complete; acceptance/delivery pending): ten digitally checked local pages/photos EN-031–040, complete ten-page A4 PDF and ten matching anchored drafts in Git. No scene photo production remains. Canonical promotion, remote photo/PDF binaries, exhaustive independent dictionary/listening QA and physical-print validation remain pending. Do not start VIS-05 or EDU-04 until applicable gates pass.
+[Machine-readable checkpoint](VIS-04-CHECKPOINT.json) records 30 core assets, two exact scripts, the ten-page complete PDF, the full ZIP SHA-256, and twelve remote text/script paths. A local hash is not evidence of a remote binary. Historical import records below remain unchanged.
 
 ## Verified binary paths
 
@@ -116,3 +116,6 @@ Exact render-input draft blob `43fe8ad29d0b4ac8d645342b105fe39c7441b1f0`. [QA](V
 
 ## VIS-04 EN-039 local sample
 Exact render-input draft blob `75dd49c1876187a92c096aeedab1f9c3796e137a`. [QA](VIS-04-EN-039-QA.json) records local photo, PDF and preview hashes; [checkpoint](VIS-04-CHECKPOINT.json) is current. No new durable binary or canonical source count.
+
+## VIS-04 complete local volume
+Exact EN-040 render-input draft blob `5aa68ce8238f7715b3b42fde6362524c8e148918`. [Final volume QA](VIS-04-VOLUME-QA.json) and [checkpoint](VIS-04-CHECKPOINT.json) record the final local PDF and all source hashes. Ten anchored drafts in Git; no new durable binary or canonical source count.

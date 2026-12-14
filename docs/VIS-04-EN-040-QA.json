@@ -1,0 +1,66 @@
+{
+  "scene": "EN-040",
+  "status": "local digital sample passed; remote binary, independent full dictionary and physical print pending",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "photo_provenance": "independent AI-generated photorealistic workshop",
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "visual_review": "Actual 144 DPI Poppler page reviewed; all 20 object anchors visible; no visible clipping or overlap. All original words and teaching phrases retained.",
+  "language": "Editorial review of all ten source records. Cambridge UK pliers, ear defenders, vice (tool sense), workbench checked; syllable dots omitted per template. Remaining exhaustive independent word-by-word dictionary review not claimed.",
+  "dictionary_urls": [
+    "https://dictionary.cambridge.org/pronunciation/english/pliers",
+    "https://dictionary.cambridge.org/pronunciation/english/ear-defenders",
+    "https://dictionary.cambridge.org/us/dictionary/english/vice",
+    "https://dictionary.cambridge.org/uk/pronunciation/english/workbench"
+  ],
+  "renderer_git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+  "checker_git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+  "prior_assets": "27 prior core files compared byte for byte to previous ZIP; all matched",
+  "assets": {
+    "photos/EN-040.png": {
+      "bytes": 2614862,
+      "sha256": "7c108459a64ea4040310611d327241d6efa022cf4c760d5d1d751f37707d0422",
+      "git_blob": "554c76009033ba68f54bedf78a76331c63eb4673"
+    },
+    "scenes/EN-040.json": {
+      "bytes": 4104,
+      "sha256": "01681d8958a4f9e6731980ee5a340304805ac83d1c8455035dad71d3ab2a679f",
+      "git_blob": "5aa68ce8238f7715b3b42fde6362524c8e148918"
+    },
+    "render/EN-040.pdf": {
+      "bytes": 5040194,
+      "sha256": "5db600df21dd71107bed014d991f8e0c218bf91040cb4e450163044f79d53b2c",
+      "git_blob": "d67bdb78d83227e672cc08cf1a0b91d21888f0d6"
+    },
+    "render/EN-040.png": {
+      "bytes": 2051009,
+      "sha256": "d1de9f4624634a0202fdd31d65d77d528f7c2cb5728a0800ded7a309a75d44ff",
+      "git_blob": "c24673019a800b84a6219197a2c8b076f699ace7"
+    },
+    "render/EN-040-poppler.png": {
+      "bytes": 1483474,
+      "sha256": "4ede0f8431a28b9c4efdbb7fb39f80a3fb67c708a1b778bcd781ad9c5a638cd1",
+      "git_blob": "52331c33d675e2656684b7b1b5f4cb40bb9b1b06"
+    },
+    "Lingora_Volume-04_Work-and-Study_A4.pdf": {
+      "bytes": 45566135,
+      "sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
+      "git_blob": "bb3d0dab7325a3745b7ce310ca894595dfe6fa8b"
+    }
+  },
+  "physical_print": "not tested"
+}

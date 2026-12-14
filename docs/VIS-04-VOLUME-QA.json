@@ -1,0 +1,181 @@
+{
+  "scope": "VIS-04 ten-page local digital volume",
+  "sequence": "EN-031–040",
+  "geometry": "pass (exact repository checker, 0.15 pt)",
+  "raster_parity": "30/30 at 1.7x, 2x, 3x",
+  "counts": {
+    "photos": 10,
+    "pages": 10,
+    "vocabulary_entries": 200,
+    "phrases": 120,
+    "sentences": 60,
+    "adjective_pairs": 30,
+    "prepositions": 40,
+    "connected_speech_examples": 30,
+    "questions": 30,
+    "speaking_challenges": 10
+  },
+  "pages": [
+    {
+      "scene": "EN-031",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19280
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21580
+        ]
+      ]
+    },
+    {
+      "scene": "EN-032",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19280
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21924
+        ]
+      ]
+    },
+    {
+      "scene": "EN-033",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19280
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21772
+        ]
+      ]
+    },
+    {
+      "scene": "EN-034",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19200
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21936
+        ]
+      ]
+    },
+    {
+      "scene": "EN-035",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19280
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21932
+        ]
+      ]
+    },
+    {
+      "scene": "EN-036",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19280
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21712
+        ]
+      ]
+    },
+    {
+      "scene": "EN-037",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19280
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21984
+        ]
+      ]
+    },
+    {
+      "scene": "EN-038",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19280
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21392
+        ]
+      ]
+    },
+    {
+      "scene": "EN-039",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19280
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21484
+        ]
+      ]
+    },
+    {
+      "scene": "EN-040",
+      "geometry": "pass",
+      "text_extraction": "all teaching fields found",
+      "embedded_fonts": [
+        [
+          "AAAAAA+NotoSans-Bold",
+          19280
+        ],
+        [
+          "AAAAAA+NotoSans-Regular",
+          21828
+        ]
+      ]
+    }
+  ],
+  "visual": "EN-040 actual Poppler page reviewed; all ten actual merged pages reviewed in contact sheet; prior individual visual QA preserved",
+  "language": "All ten source records editorially reread; selected dictionary evidence in per-scene QA; exhaustive independent dictionary and listening review pending. Technical terms are scene-specific and may exceed A1–A2.",
+  "prior_core_integrity": "27/27 matched previous ZIP bytes",
+  "effective_photo_ppi": 205.33894736842106,
+  "print": "not tested; A4 landscape, actual size 100%, RGB, manual duplex test required",
+  "remote_delivery": "not performed",
+  "final_pdf": {
+    "bytes": 45566135,
+    "sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
+    "git_blob": "bb3d0dab7325a3745b7ce310ca894595dfe6fa8b"
+  }
+}

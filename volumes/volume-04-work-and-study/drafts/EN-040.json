@@ -2,89 +2,249 @@
   "n": 40,
   "title": "Factory workshop",
   "ipa": "/ˈfæktəri ˈwɜːkʃɒp/",
-  "volume": "WORK & STUDY",
-  "status": "editorially reviewed teaching draft; selected dictionary checks; independent photo and measured anchors pending",
-  "photo_brief": "Single landscape photograph of a safe light-industrial workshop with inactive machine, workbench, vice, distinct hand tools, PPE, trolley, warning sign and first aid kit.",
-  "vocabulary": [
+  "photo": "EN-040.png",
+  "labels": [
     [
-      "workbench",
-      "/ˈwɜːkbentʃ/"
-    ],
-    [
-      "machine",
-      "/məˈʃiːn/"
+      "shelf",
+      "/ʃelf/",
+      [
+        130,
+        206
+      ],
+      [
+        20,
+        15
+      ]
     ],
     [
       "toolbox",
-      "/ˈtuːlbɒks/"
-    ],
-    [
-      "spanner",
-      "/ˈspænə/"
-    ],
-    [
-      "screwdriver",
-      "/ˈskruːdraɪvə/"
-    ],
-    [
-      "pliers",
-      "/ˈplaɪəz/"
-    ],
-    [
-      "hammer",
-      "/ˈhæmə/"
-    ],
-    [
-      "tape measure",
-      "/ˈteɪp ˌmeʒə/"
-    ],
-    [
-      "vice",
-      "/vaɪs/"
-    ],
-    [
-      "drill",
-      "/drɪl/"
-    ],
-    [
-      "safety goggles",
-      "/ˈseɪfti ˌɡɒɡəlz/"
-    ],
-    [
-      "gloves",
-      "/ɡlʌvz/"
-    ],
-    [
-      "hard hat",
-      "/ˈhɑːd hæt/"
-    ],
-    [
-      "ear defenders",
-      "/ˈɪə dɪˌfendəz/"
-    ],
-    [
-      "safety boots",
-      "/ˈseɪfti buːts/"
-    ],
-    [
-      "shelf",
-      "/ʃelf/"
-    ],
-    [
-      "trolley",
-      "/ˈtrɒli/"
+      "/ˈtuːlbɒks/",
+      [
+        350,
+        158
+      ],
+      [
+        255,
+        20
+      ]
     ],
     [
       "warning sign",
-      "/ˈwɔːnɪŋ saɪn/"
+      "/ˈwɔːnɪŋ saɪn/",
+      [
+        625,
+        104
+      ],
+      [
+        680,
+        15
+      ]
     ],
     [
       "first aid kit",
-      "/ˌfɜːst ˈeɪd ˌkɪt/"
+      "/ˌfɜːst ˈeɪd ˌkɪt/",
+      [
+        633,
+        239
+      ],
+      [
+        700,
+        135
+      ]
+    ],
+    [
+      "machine",
+      "/məˈʃiːn/",
+      [
+        883,
+        340
+      ],
+      [
+        840,
+        250
+      ]
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/",
+      [
+        1418,
+        505
+      ],
+      [
+        1310,
+        245
+      ]
+    ],
+    [
+      "safety boots",
+      "/ˈseɪfti buːts/",
+      [
+        128,
+        500
+      ],
+      [
+        15,
+        380
+      ]
+    ],
+    [
+      "hard hat",
+      "/ˈhɑːd hæt/",
+      [
+        578,
+        544
+      ],
+      [
+        460,
+        395
+      ]
+    ],
+    [
+      "drill",
+      "/drɪl/",
+      [
+        978,
+        521
+      ],
+      [
+        1030,
+        375
+      ]
+    ],
+    [
+      "vice",
+      "/vaɪs/",
+      [
+        170,
+        700
+      ],
+      [
+        20,
+        570
+      ]
+    ],
+    [
+      "safety goggles",
+      "/ˈseɪfti ˌɡɒɡəlz/",
+      [
+        407,
+        666
+      ],
+      [
+        300,
+        565
+      ]
+    ],
+    [
+      "gloves",
+      "/ɡlʌvz/",
+      [
+        525,
+        809
+      ],
+      [
+        370,
+        870
+      ]
+    ],
+    [
+      "workbench",
+      "/ˈwɜːkbentʃ/",
+      [
+        831,
+        920
+      ],
+      [
+        650,
+        955
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "spanner",
+      "/ˈspænə/",
+      [
+        629,
+        744
+      ],
+      [
+        580,
+        660
+      ]
+    ],
+    [
+      "screwdriver",
+      "/ˈskruːdraɪvə/",
+      [
+        741,
+        730
+      ],
+      [
+        735,
+        650
+      ]
+    ],
+    [
+      "pliers",
+      "/ˈplaɪəz/",
+      [
+        831,
+        724
+      ],
+      [
+        825,
+        795
+      ]
+    ],
+    [
+      "hammer",
+      "/ˈhæmə/",
+      [
+        961,
+        707
+      ],
+      [
+        1000,
+        790
+      ]
+    ],
+    [
+      "tape measure",
+      "/ˈteɪp ˌmeʒə/",
+      [
+        1092,
+        650
+      ],
+      [
+        1170,
+        620
+      ]
+    ],
+    [
+      "ear defenders",
+      "/ˈɪə dɪˌfendəz/",
+      [
+        787,
+        566
+      ],
+      [
+        790,
+        485
+      ]
     ],
     [
       "emergency stop",
-      "/ɪˈmɜːdʒənsi stɒp/"
+      "/ɪˈmɜːdʒənsi stɒp/",
+      [
+        570,
+        318
+      ],
+      [
+        530,
+        280
+      ]
     ]
   ],
   "phrases": [
@@ -139,5 +299,6 @@
     "Where are the tools?",
     "Why do we wear goggles?"
   ],
-  "challenge": "Describe a safe workshop."
+  "challenge": "Describe a safe workshop.",
+  "volume": "WORK & STUDY"
 }

@@ -1,38 +1,31 @@
 {
-  "scope": "VIS-04 Work & Study, nine-page checkpoint; not final volume",
-  "base_commit": "fbecad38720db4379f2cdd7148e8309c4537ebae",
+  "scope": "VIS-04 Work & Study, complete ten-page local digital volume; release gates pending",
+  "base_commit": "1a9b0ae17615a6ccf8d991b2f01d2e78e725cf38",
   "local_bundle": {
-    "name": "Lingora_VIS-04_EN-031-039_samples.zip",
-    "bytes": 113322067,
-    "sha256": "85fa1f0f9decf5bf3d4e4bc916d095c59d718069309e66079121afd5e932f8bc",
-    "members": 54,
+    "name": "Lingora_VIS-04_EN-031-040_complete_source.zip",
+    "bytes": 131326567,
+    "sha256": "e37095bd4422fa6d18ffdb92c20f198980d8e2db614f27d74aa0d8fdc011e535",
+    "members": 62,
     "zip_crc": "pass"
   },
-  "local_preview": {
-    "pages": 9,
-    "sequence": "EN-031–039",
-    "geometry": "pass",
-    "tolerance_pt": 0.15,
-    "standalone_bytes_match_bundle": true
-  },
   "counts": {
-    "local_photos": 9,
-    "local_single_page_pdfs": 9,
-    "remote_anchored_drafts": 9,
-    "remote_prospective_drafts": 1,
+    "local_photos": 10,
+    "local_single_page_pdfs": 10,
+    "remote_anchored_drafts": 10,
+    "remote_prospective_drafts": 0,
     "remote_volume04_photos": 0,
     "remote_volume04_canonical_scenes": 0,
     "remote_volume04_complete_visual_pdf": 0
   },
   "checks": {
-    "all_nine_photo_dimensions_mode": "1536×1024 RGB (new photo verified, prior eight unchanged)",
-    "all_nine_source_counts": "13 labels, 7 numbers, 12 phrases, 6 sentences",
+    "all_ten_photo_dimensions_mode": "1536×1024 RGB",
+    "all_ten_source_counts": "13 labels, 7 numbers, 12 phrases, 6 sentences",
     "single_page_pdf_structure": "pass",
     "exact_remote_script_blobs": "2/2",
-    "exact_remote_draft_blobs": "9/9 (EN-039 blob verified; path to verify after commit)",
+    "exact_remote_draft_blobs": "10/10 (EN-040 blob verified; path to verify after commit)",
     "new_independent_dictionary_or_print_review": false,
-    "prior_core_assets": "24 prior source/photo/PDF byte-for-byte comparisons with previous ZIP passed",
-    "pixel_comparison": "27/27 at 1.7x, 2x, 3x"
+    "prior_core_assets": "27 prior source/photo/PDF byte-for-byte comparisons with previous ZIP passed",
+    "pixel_comparison": "30/30 at 1.7x, 2x, 3x"
   },
   "assets": [
     {
@@ -297,21 +290,57 @@
       "status": "local only"
     },
     {
-      "path": "Lingora_Volume-04_EN-031-039_Preview_A4.pdf",
-      "bytes": 40540133,
-      "sha256": "04aae4ff34fe31c223dfd5d63d0254aa569f733f580011a4c6d6c6a6f92c5937",
-      "git_blob": "300d6826c2b66aea8b5f3482b79a0348524a6bd6",
+      "path": "photos/EN-040.png",
+      "bytes": 2614862,
+      "sha256": "7c108459a64ea4040310611d327241d6efa022cf4c760d5d1d751f37707d0422",
+      "git_blob": "554c76009033ba68f54bedf78a76331c63eb4673",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "scenes/EN-040.json",
+      "bytes": 4104,
+      "sha256": "01681d8958a4f9e6731980ee5a340304805ac83d1c8455035dad71d3ab2a679f",
+      "git_blob": "5aa68ce8238f7715b3b42fde6362524c8e148918",
+      "remote_path": "volumes/volume-04-work-and-study/drafts/EN-040.json",
+      "remote_verified": true,
+      "status": "source in Git after commit"
+    },
+    {
+      "path": "render/EN-040.pdf",
+      "bytes": 5040194,
+      "sha256": "5db600df21dd71107bed014d991f8e0c218bf91040cb4e450163044f79d53b2c",
+      "git_blob": "d67bdb78d83227e672cc08cf1a0b91d21888f0d6",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "Lingora_Volume-04_Work-and-Study_A4.pdf",
+      "bytes": 45566135,
+      "sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
+      "git_blob": "bb3d0dab7325a3745b7ce310ca894595dfe6fa8b",
       "remote_path": null,
       "remote_verified": false,
       "status": "local only"
     }
   ],
-  "remaining": [
-    "EN-040"
-  ],
+  "remaining": [],
   "blockers": [
     "Local GitHub DNS lookup returns no address; connector cannot directly transfer local binary files. No new binary import.",
-    "EN-040 independent photo, final volume QA and canonical promotion pending."
+    "Canonical source promotion, exhaustive independent dictionary/listening QA and physical print validation pending."
   ],
-  "prior_visual_QA": "See per-scene QA records; EN-039 new actual visual and geometry checks passed."
+  "prior_visual_QA": "All ten actual pages rendered and digital geometry QA passed; see per-scene records and VIS-04-VOLUME-QA.json.",
+  "local_final": {
+    "name": "Lingora_Volume-04_Work-and-Study_A4.pdf",
+    "pages": 10,
+    "sequence": "EN-031–040",
+    "geometry": "pass",
+    "tolerance_pt": 0.15,
+    "standalone_bytes_match_bundle": true,
+    "bytes": 45566135,
+    "sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
+    "git_blob": "bb3d0dab7325a3745b7ce310ca894595dfe6fa8b"
+  }
 }

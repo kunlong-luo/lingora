@@ -126,3 +126,8 @@
 - Generated and digitally checked EN-039 independent adult classroom photo; all reviewed teaching fields retained and 20 objects anchored.
 - Nine-page preview and exact checker passed; 27 raster comparisons passed; 24 previous core assets unchanged.
 - Updated checkpoint, source draft, per-scene QA and documentation. Final scene and binary delivery pending.
+
+## VIS-04 — complete local Work & Study volume
+- Generated and digitally checked EN-040 independent factory workshop photograph; all twenty vocabulary anchors and original teaching fields retained.
+- Compiled complete ten-page A4 PDF; exact checker, text, fonts and 30 raster comparisons passed; 27 previous core assets unchanged.
+- Updated complete checkpoint, full-volume QA, source and handoff. Independent linguistic/physical QA, canonical promotion and binary delivery still open.

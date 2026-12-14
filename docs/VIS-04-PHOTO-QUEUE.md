@@ -1,6 +1,6 @@
 # VIS-04 photo production queue — 2026-12-14
 
-EN-031–039 local checked; EN-040 reviewed draft only. [Verified nine-page checkpoint](VIS-04-CHECKPOINT.json). Preserve existing originals; generate EN-040 as an independent raw photo.
+EN-031–040 local checked. [Verified ten-page checkpoint](VIS-04-CHECKPOINT.json). No further scene generation needed. Preserve all originals for final acceptance and binary import.
 
 ## EN-034 — Server room (local sample checked)
 
@@ -50,13 +50,13 @@ Photo verification: Use UK rubber for a pencil eraser, not a board eraser; verif
 
 [Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-039.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-039-QA.json).
 
-## EN-040 — Factory workshop
+## EN-040 — Factory workshop (local sample checked)
 
 Single landscape photograph of a safe light-industrial workshop with inactive machine, workbench, vice, distinct hand tools, PPE, trolley, warning sign and first aid kit.
 
 Photo verification: Verify spanner versus pliers, vice, protective equipment, first aid kit and emergency stop; no unsafe action.
 
-[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-040.json); photo and anchors pending.
+[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-040.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-040-QA.json).
 
 ## Promotion gate
 Actual photo, 20 distinct visible items, 13 labels and seven numbered anchors, measured coordinates, fixed template, actual render and visual inspection. Replace proposed words if missing from photo. Preserve accepted originals. Verify hashes and remote binary paths before promotion; no downstream task until handoff gates pass. [Review evidence](VIS-04-DRAFT-REVIEW.json).
