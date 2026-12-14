@@ -2,89 +2,249 @@
   "n": 38,
   "title": "Library",
   "ipa": "/ˈlaɪbrəri/",
-  "volume": "WORK & STUDY",
-  "status": "editorially reviewed teaching draft; selected dictionary checks; independent photo and measured anchors pending",
-  "photo_brief": "Single landscape photograph of a library with librarian, shelves, reading desk, lending counter, library card, barcode scanner, trolley, books, stationery, dictionary and periodicals.",
-  "vocabulary": [
-    [
-      "bookshelf",
-      "/ˈbʊkʃelf/"
-    ],
-    [
-      "book",
-      "/bʊk/"
-    ],
-    [
-      "library card",
-      "/ˈlaɪbrəri kɑːd/"
-    ],
-    [
-      "librarian",
-      "/laɪˈbreəriən/"
-    ],
-    [
-      "counter",
-      "/ˈkaʊntə/"
-    ],
-    [
-      "computer",
-      "/kəmˈpjuːtə/"
-    ],
-    [
-      "keyboard",
-      "/ˈkiːbɔːd/"
-    ],
-    [
-      "barcode scanner",
-      "/ˈbɑːkəʊd ˌskænə/"
-    ],
-    [
-      "trolley",
-      "/ˈtrɒli/"
-    ],
-    [
-      "reading table",
-      "/ˈriːdɪŋ ˌteɪbəl/"
-    ],
-    [
-      "chair",
-      "/tʃeə/"
-    ],
-    [
-      "desk lamp",
-      "/ˈdesk læmp/"
-    ],
-    [
-      "notebook",
-      "/ˈnəʊtbʊk/"
-    ],
-    [
-      "pencil",
-      "/ˈpensəl/"
-    ],
-    [
-      "bookmark",
-      "/ˈbʊkmɑːk/"
-    ],
-    [
-      "magazine",
-      "/ˌmæɡəˈziːn/"
-    ],
-    [
-      "newspaper",
-      "/ˈnjuːzpeɪpə/"
-    ],
-    [
-      "dictionary",
-      "/ˈdɪkʃənəri/"
-    ],
+  "photo": "EN-038.png",
+  "labels": [
     [
       "window",
-      "/ˈwɪndəʊ/"
+      "/ˈwɪndəʊ/",
+      [
+        385,
+        75
+      ],
+      [
+        20,
+        15
+      ]
     ],
     [
       "clock",
-      "/klɒk/"
+      "/klɒk/",
+      [
+        721,
+        95
+      ],
+      [
+        795,
+        25
+      ]
+    ],
+    [
+      "bookshelf",
+      "/ˈbʊkʃelf/",
+      [
+        1070,
+        260
+      ],
+      [
+        975,
+        95
+      ]
+    ],
+    [
+      "librarian",
+      "/laɪˈbreəriən/",
+      [
+        294,
+        350
+      ],
+      [
+        280,
+        120
+      ]
+    ],
+    [
+      "monitor",
+      "/ˈmɒnɪtə/",
+      [
+        185,
+        365
+      ],
+      [
+        12,
+        235
+      ]
+    ],
+    [
+      "counter",
+      "/ˈkaʊntə/",
+      [
+        340,
+        570
+      ],
+      [
+        150,
+        610
+      ]
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/",
+      [
+        1000,
+        653
+      ],
+      [
+        1000,
+        690
+      ]
+    ],
+    [
+      "desk lamp",
+      "/ˈdesk læmp/",
+      [
+        1206,
+        428
+      ],
+      [
+        1280,
+        275
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        750,
+        652
+      ],
+      [
+        700,
+        565
+      ]
+    ],
+    [
+      "reading table",
+      "/ˈriːdɪŋ ˌteɪbəl/",
+      [
+        1158,
+        973
+      ],
+      [
+        1170,
+        930
+      ]
+    ],
+    [
+      "newspaper",
+      "/ˈnjuːzpeɪpə/",
+      [
+        337,
+        770
+      ],
+      [
+        125,
+        685
+      ]
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/",
+      [
+        1135,
+        825
+      ],
+      [
+        1210,
+        760
+      ]
+    ],
+    [
+      "book",
+      "/bʊk/",
+      [
+        740,
+        799
+      ],
+      [
+        565,
+        690
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "barcode scanner",
+      "/ˈbɑːkəʊd ˌskænə/",
+      [
+        325,
+        425
+      ],
+      [
+        390,
+        455
+      ]
+    ],
+    [
+      "printer",
+      "/ˈprɪntə/",
+      [
+        55,
+        442
+      ],
+      [
+        55,
+        350
+      ]
+    ],
+    [
+      "backpack",
+      "/ˈbækpæk/",
+      [
+        705,
+        428
+      ],
+      [
+        745,
+        360
+      ]
+    ],
+    [
+      "pencil",
+      "/ˈpensəl/",
+      [
+        1065,
+        805
+      ],
+      [
+        1185,
+        790
+      ]
+    ],
+    [
+      "bookmark",
+      "/ˈbʊkmɑːk/",
+      [
+        820,
+        911
+      ],
+      [
+        890,
+        965
+      ]
+    ],
+    [
+      "magazine",
+      "/ˌmæɡəˈziːn/",
+      [
+        376,
+        890
+      ],
+      [
+        475,
+        970
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        1290,
+        652
+      ],
+      [
+        1450,
+        590
+      ]
     ]
   ],
   "phrases": [
@@ -139,5 +299,6 @@
     "Where is the reading table?",
     "What do you like to read?"
   ],
-  "challenge": "Describe your visit to a library."
+  "challenge": "Describe your visit to a library.",
+  "volume": "WORK & STUDY"
 }

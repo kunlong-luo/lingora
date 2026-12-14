@@ -43,6 +43,6 @@ EDU-03: EN-001–020 reviewed and compiled into two actual ten-page English-only
 
 ## Current visual work — Volume 04
 
-VIS-04 remains READY (partial): seven digitally checked local pages/photos EN-031–037 and seven matching anchored drafts in Git; EN-038–040 are three editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-038 (Library), or another pending scene within VIS-04 if generation fails. No downstream task started.
+VIS-04 remains READY (partial): eight digitally checked local pages/photos EN-031–038 and eight matching anchored drafts in Git; EN-039–040 are two editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-039 (Classroom). No downstream task started.
 
 [Current handoff](docs/handoffs/VIS-04.md) · [Checkpoint manifest](docs/VIS-04-CHECKPOINT.json) · [Photo queue](docs/VIS-04-PHOTO-QUEUE.md). Historical execution details are retained in the handoff and CHANGELOG.

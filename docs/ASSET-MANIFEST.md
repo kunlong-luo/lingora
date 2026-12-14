@@ -17,8 +17,8 @@ Status is per actual Git path, not conversation history. All source photos were 
 
 ## Current Volume 04 checkpoint (local only)
 
-VIS-04 remains READY (partial): seven digitally checked local pages/photos EN-031–037 and seven matching anchored drafts in Git; EN-038–040 are three editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-038 (Library), or another pending scene within VIS-04 if generation fails. No downstream task started.
-[Machine-readable checkpoint](VIS-04-CHECKPOINT.json) records 21 core assets, two exact scripts, the seven-page combined PDF, the full ZIP SHA-256, and the nine verified remote text/script paths. A local hash is not evidence of a remote binary. Historical import records below remain unchanged.
+VIS-04 remains READY (partial): eight digitally checked local pages/photos EN-031–038 and eight matching anchored drafts in Git; EN-039–040 are two editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-039 (Classroom). No downstream task started.
+[Machine-readable checkpoint](VIS-04-CHECKPOINT.json) records 24 core assets, two exact scripts, the eight-page combined PDF, the full ZIP SHA-256, and ten remote text/script paths. A local hash is not evidence of a remote binary. Historical import records below remain unchanged.
 
 ## Verified binary paths
 
@@ -110,3 +110,6 @@ Anchored draft in Git, exact local render-input blob `bc2ab414965d4637a8bc5dbb9f
 
 ## VIS-04 EN-037 local sample
 Anchored draft in Git, exact local render-input blob `e98dac8f86946b3906e5cf1d0c37e9c03be71046`. Local photo, JSON, PDF, raster and seven-page preview hashes in [QA](VIS-04-EN-037-QA.json). Eighteen prior core assets verified by SHA-256; no new durable binary or canonical source count.
+
+## VIS-04 EN-038 local sample
+Exact render-input draft blob `43fe8ad29d0b4ac8d645342b105fe39c7441b1f0`. [QA](VIS-04-EN-038-QA.json) records local photo, PDF and preview hashes; [checkpoint](VIS-04-CHECKPOINT.json) is current. No new durable binary or canonical source count.

@@ -1,36 +1,38 @@
 {
-  "scope": "VIS-04 Work & Study, seven-page checkpoint; not final volume",
-  "base_commit": "719cc0a2f955141503ff706858fec74b80ed59ac",
+  "scope": "VIS-04 Work & Study, eight-page checkpoint; not final volume",
+  "base_commit": "16f8ec069b18dc4df67afdd5f68ccf3b4ee12135",
   "local_bundle": {
-    "name": "Lingora_VIS-04_EN-031-037_samples.zip",
-    "bytes": 85732494,
-    "sha256": "a4b1ea91b873cbb68643b0342ebbfd496412518816b233189e09f1f089af018d",
-    "members": 42,
+    "name": "Lingora_VIS-04_EN-031-038_samples.zip",
+    "bytes": 100256671,
+    "sha256": "acab0abb2ef8243ec090ad25f709678f46c143f0615bfbca4d3a27760c780b24",
+    "members": 48,
     "zip_crc": "pass"
   },
   "local_preview": {
-    "pages": 7,
-    "sequence": "EN-031–037",
+    "pages": 8,
+    "sequence": "EN-031–038",
     "geometry": "pass",
     "tolerance_pt": 0.15,
     "standalone_bytes_match_bundle": true
   },
   "counts": {
-    "local_photos": 7,
-    "local_single_page_pdfs": 7,
-    "remote_anchored_drafts": 7,
-    "remote_prospective_drafts": 3,
+    "local_photos": 8,
+    "local_single_page_pdfs": 8,
+    "remote_anchored_drafts": 8,
+    "remote_prospective_drafts": 2,
     "remote_volume04_photos": 0,
     "remote_volume04_canonical_scenes": 0,
     "remote_volume04_complete_visual_pdf": 0
   },
   "checks": {
-    "all_seven_photo_dimensions_mode": "1536×1024 RGB",
-    "all_seven_source_counts": "13 labels, 7 numbers, 12 phrases, 6 sentences",
+    "all_eight_photo_dimensions_mode": "1536×1024 RGB (new photo verified, prior seven unchanged)",
+    "all_eight_source_counts": "13 labels, 7 numbers, 12 phrases, 6 sentences",
     "single_page_pdf_structure": "pass",
     "exact_remote_script_blobs": "2/2",
-    "exact_remote_draft_blobs": "7/7",
-    "new_independent_dictionary_or_print_review": false
+    "exact_remote_draft_blobs": "8/8 (EN-038 blob verified; path verified after commit)",
+    "new_independent_dictionary_or_print_review": false,
+    "prior_core_assets": "21 prior source/photo/PDF byte-for-byte comparisons with previous ZIP passed",
+    "pixel_comparison": "24/24 at 1.7x, 2x, 3x"
   },
   "assets": [
     {
@@ -241,23 +243,49 @@
       "status": "source in Git"
     },
     {
-      "path": "Lingora_Volume-04_EN-031-037_Preview_A4.pdf",
-      "bytes": 31088580,
-      "sha256": "2724a5e5ff4adb9468d5c6f2c741e04ffa6a21963db6fe241e88eb8118d5551c",
-      "git_blob": "af62c36a835fde65361f2d0c895d42c4cf5a1da3",
+      "path": "photos/EN-038.png",
+      "bytes": 2746339,
+      "sha256": "526dcad25570646bf49766e6730ef6ee6bcabdef40876af61939960bb646b4d7",
+      "git_blob": "84d772e043cddfafd9e847e25ca1dd16d47e3248",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "scenes/EN-038.json",
+      "bytes": 4000,
+      "sha256": "0cf08d23ec85fabc530bc2e025337bf0267357a9e53071b0bacaaf3d11d40cda",
+      "git_blob": "43fe8ad29d0b4ac8d645342b105fe39c7441b1f0",
+      "remote_path": "volumes/volume-04-work-and-study/drafts/EN-038.json",
+      "remote_verified": true,
+      "status": "source in Git after commit"
+    },
+    {
+      "path": "render/EN-038.pdf",
+      "bytes": 4974107,
+      "sha256": "53a8edc152d9b3399bd6a82a5bb928b5111b75f754cb7ffad0ba8e2f3d7ef0fd",
+      "git_blob": "fda851d1a526b51e4f17e2fc544e5a646cb988ed",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "Lingora_Volume-04_EN-031-038_Preview_A4.pdf",
+      "bytes": 36061732,
+      "sha256": "ced03883d4b1a4dfe9b94a921db45857dd64830ba848c7dcf542468a6aaa4d1f",
+      "git_blob": "00f5cd7e81d7f533eb67109ea531a3f3221eb0e1",
       "remote_path": null,
       "remote_verified": false,
       "status": "local only"
     }
   ],
   "remaining": [
-    "EN-038",
     "EN-039",
     "EN-040"
   ],
   "blockers": [
-    "Two EN-038 image attempts produced false progress dashboards; one EN-039 request also returned a false EN-038 dashboard. All rejected, no new image accepted.",
-    "No GitHub DNS resolution and no gh executable in local runtime; connector still accepts base64 content rather than local file path. No exact binary transfer in this run."
+    "Local GitHub DNS lookup still returns no address; connector cannot directly transfer local binary files. No new binary import.",
+    "EN-039 and EN-040 independent photos and final volume pending."
   ],
-  "prior_visual_QA": "see per-scene records and previous handoffs; no new visual-page count"
+  "prior_visual_QA": "See per-scene QA records; EN-038 new actual visual and geometry checks passed."
 }

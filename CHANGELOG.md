@@ -116,3 +116,8 @@
 - Rejected two EN-038 and one EN-039 off-spec image outputs; no new rendered page or remote binary accepted.
 - Verified 42 ZIP members, 21 core resource hashes, exact main-branch source/script blobs (9/9), and seven-page geometry. Added unified checkpoint manifest.
 - Consolidated stale current-status summaries in README, AGENTS, PROGRESS, COMPLETION-PLAN and the current handoff, preserving historical evidence and per-scene QA. Remaining EN-038–040; task stays open.
+
+## VIS-04 — Library sample
+- Generated and digitally checked EN-038 independent library scene; adapted four vocabulary items to visible objects, corrected label overlap.
+- Eight-page preview and exact checker passed; 24 raster comparisons passed; 21 previous core assets unchanged.
+- Updated current checkpoint, source draft, per-scene QA and documentation. Two scenes and binary delivery pending.
