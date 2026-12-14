@@ -46,3 +46,8 @@ EDU-03: EN-001–020 reviewed and compiled into two actual ten-page English-only
 VIS-04 remains READY (local digital production complete; acceptance/delivery pending): ten digitally checked local pages/photos EN-031–040, complete ten-page A4 PDF and ten matching anchored drafts in Git. No scene photo production remains. Canonical promotion, remote photo/PDF binaries, exhaustive independent dictionary/listening QA and physical-print validation remain pending. Do not start VIS-05 or EDU-04 until applicable gates pass.
 
 [Current handoff](docs/handoffs/VIS-04.md) · [Checkpoint manifest](docs/VIS-04-CHECKPOINT.json) · [Photo queue](docs/VIS-04-PHOTO-QUEUE.md). Historical execution details are retained in the handoff and CHANGELOG.
+
+## VIS-04 final acceptance preparation
+VIS-04 final acceptance continuation: verified the exact complete 62-member bundle, 33 checkpoint asset identities and ten-page geometry. Screened 200 vocabulary occurrences (131 unique pairs) against eSpeak UK; 122 normalized segment matches and nine differences adjudicated with selected dictionaries. All 30 connected-speech examples matched source sentences. Added repeatable offline staging tool; 21 proposed files pushed to an isolated local bare Git repository and read back with exact hashes. This is not GitHub binary delivery. All original assets unchanged. Full independent language, physical print and actual binary upload remain pending.
+
+See [delivery runbook](docs/VIS-04-DELIVERY.md), [language screening](docs/VIS-04-LANGUAGE-SCREENING.json) and [delivery QA](docs/VIS-04-DELIVERY-QA.json).

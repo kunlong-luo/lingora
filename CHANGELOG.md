@@ -131,3 +131,8 @@
 - Generated and digitally checked EN-040 independent factory workshop photograph; all twenty vocabulary anchors and original teaching fields retained.
 - Compiled complete ten-page A4 PDF; exact checker, text, fonts and 30 raster comparisons passed; 27 previous core assets unchanged.
 - Updated complete checkpoint, full-volume QA, source and handoff. Independent linguistic/physical QA, canonical promotion and binary delivery still open.
+
+## VIS-04 final acceptance preparation
+VIS-04 final acceptance continuation: verified the exact complete 62-member bundle, 33 checkpoint asset identities and ten-page geometry. Screened 200 vocabulary occurrences (131 unique pairs) against eSpeak UK; 122 normalized segment matches and nine differences adjudicated with selected dictionaries. All 30 connected-speech examples matched source sentences. Added repeatable offline staging tool; 21 proposed files pushed to an isolated local bare Git repository and read back with exact hashes. This is not GitHub binary delivery. All original assets unchanged. Full independent language, physical print and actual binary upload remain pending.
+
+See [delivery runbook](docs/VIS-04-DELIVERY.md), [language screening](docs/VIS-04-LANGUAGE-SCREENING.json) and [delivery QA](docs/VIS-04-DELIVERY-QA.json).

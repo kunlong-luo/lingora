@@ -119,3 +119,8 @@ Exact render-input draft blob `75dd49c1876187a92c096aeedab1f9c3796e137a`. [QA](V
 
 ## VIS-04 complete local volume
 Exact EN-040 render-input draft blob `5aa68ce8238f7715b3b42fde6362524c8e148918`. [Final volume QA](VIS-04-VOLUME-QA.json) and [checkpoint](VIS-04-CHECKPOINT.json) record the final local PDF and all source hashes. Ten anchored drafts in Git; no new durable binary or canonical source count.
+
+## VIS-04 final acceptance preparation
+VIS-04 final acceptance preparation: 62 bundle members and 33 asset IDs verified; ten-page PDF geometry unchanged. 200 vocabulary occurrences/131 distinct pairs screened with eSpeak UK, nine segment differences independently checked, and 30 connected-speech examples matched source sentences. Offline import tool prepared 21 exact files; local Git commit/push/readback to isolated bare repository passed all 21 hashes. No actual GitHub binary delivery or canonical promotion. Remaining independent dictionary/stress/listening, physical print, and remote delivery gates remain open.
+
+[Delivery runbook](VIS-04-DELIVERY.md) · [Language screening](VIS-04-LANGUAGE-SCREENING.json) · [Delivery QA](VIS-04-DELIVERY-QA.json). Next: remaining independent language and physical acceptance plus verified GitHub binary transfer. Do not regenerate images or repeat unchanged local staging.

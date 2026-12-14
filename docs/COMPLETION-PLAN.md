@@ -63,3 +63,8 @@ EDU-03 DONE at editorial/technical PDF scope: two 10-page PDFs actual render and
 
 VIS-04 remains READY (local digital production complete; acceptance/delivery pending): ten digitally checked local pages/photos EN-031–040, complete ten-page A4 PDF and ten matching anchored drafts in Git. No scene photo production remains. Canonical promotion, remote photo/PDF binaries, exhaustive independent dictionary/listening QA and physical-print validation remain pending. Do not start VIS-05 or EDU-04 until applicable gates pass.
 Ten-page local volume digital QA passed; durable binary delivery, independent linguistic and print acceptance are remaining gates. No new daily throughput evidence or revised completion forecast. See [checkpoint](VIS-04-CHECKPOINT.json) and [handoff](handoffs/VIS-04.md). All downstream acceptance gates unchanged.
+
+## VIS-04 final acceptance preparation
+VIS-04 final acceptance preparation: 62 bundle members and 33 asset IDs verified; ten-page PDF geometry unchanged. 200 vocabulary occurrences/131 distinct pairs screened with eSpeak UK, nine segment differences independently checked, and 30 connected-speech examples matched source sentences. Offline import tool prepared 21 exact files; local Git commit/push/readback to isolated bare repository passed all 21 hashes. No actual GitHub binary delivery or canonical promotion. Remaining independent dictionary/stress/listening, physical print, and remote delivery gates remain open.
+
+[Delivery runbook](VIS-04-DELIVERY.md) · [Language screening](VIS-04-LANGUAGE-SCREENING.json) · [Delivery QA](VIS-04-DELIVERY-QA.json). Next: remaining independent language and physical acceptance plus verified GitHub binary transfer. Do not regenerate images or repeat unchanged local staging.

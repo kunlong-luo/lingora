@@ -1,0 +1,739 @@
+{
+  "scope": "VIS-04 EN-031–040; machine segment screening and targeted dictionary review, not exhaustive dictionary acceptance",
+  "engine": "eSpeak -q -v en-gb --ipa",
+  "method": "Compare source IPA to engine output; remove stress, spaces, dots and slash delimiters; normalise g/ɡ, r/ɹ, e/ɛ and a/æ notation; restore aɪ and aʊ diphthongs. Full source IPA remains in ten draft JSONs; engine output recorded here for every distinct pair.",
+  "counts": {
+    "occurrences": 200,
+    "unique_pairs": 131,
+    "normalized_segment_matches": 122,
+    "flagged": 9,
+    "flagged_dictionary_reviewed": 9,
+    "connected_speech_source_sentence_matches": 30
+  },
+  "items": [
+    {
+      "word": "CV",
+      "engine": "sˌiːvˈiː",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "USB hub",
+      "engine": "jˌuːˌɛsbˈiː hˈʌb",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "armchair",
+      "engine": "ˈɑːmtʃeə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "backpack",
+      "engine": "bˈakpak",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "bag",
+      "engine": "bˈaɡ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "barcode scanner",
+      "engine": "bˈɑːkəʊd skˈanə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "bin",
+      "engine": "bˈɪn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "blinds",
+      "engine": "blˈaɪndz",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "book",
+      "engine": "bˈʊk",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "bookcase",
+      "engine": "bˈʊkkeɪs",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "bookmark",
+      "engine": "bˈʊkmɑːk",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "bookshelf",
+      "engine": "bˈʊkʃɛlf",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "bowl",
+      "engine": "bˈəʊl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "brochure",
+      "engine": "bɹˈəʊʃə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "cable",
+      "engine": "kˈeɪbəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "cable tray",
+      "engine": "kˈeɪbəl tɹˈeɪ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "camera",
+      "engine": "kˈamɹə",
+      "normalized_segment_match": false,
+      "dictionary_review": {
+        "source_ipa": "/ˈkæmərə/",
+        "finding": "Collins lists the retained three-syllable UK variant; Cambridge has the shorter /ˈkæmrə/.",
+        "urls": [
+          "https://www.collinsdictionary.com/dictionary/english/camera",
+          "https://dictionary.cambridge.org/pronunciation/english/camera"
+        ]
+      }
+    },
+    {
+      "word": "candidate",
+      "engine": "kˈandɪdˌeɪt",
+      "normalized_segment_match": false,
+      "dictionary_review": {
+        "source_ipa": "/ˈkændɪdət/",
+        "finding": "UK final schwa matches print.",
+        "urls": [
+          "https://dictionary.cambridge.org/pronunciation/english/candidate"
+        ]
+      }
+    },
+    {
+      "word": "ceiling",
+      "engine": "sˈiːlɪŋ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "ceiling light",
+      "engine": "sˈiːlɪŋ lˈaɪt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "chair",
+      "engine": "tʃˈeə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "charger",
+      "engine": "tʃˈɑːdʒə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "clock",
+      "engine": "klˈɒk",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "coffee table",
+      "engine": "kˈɒfi tˈeɪbəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "computer",
+      "engine": "kəmpjˈuːtə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "counter",
+      "engine": "kˈaʊntə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "cupboard",
+      "engine": "kˈʌbəd",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "desk",
+      "engine": "dˈɛsk",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "desk lamp",
+      "engine": "dˈɛsk lˈamp",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "document",
+      "engine": "dˈɒkjuːmənt",
+      "normalized_segment_match": false,
+      "dictionary_review": {
+        "source_ipa": "/ˈdɒkjəmənt/",
+        "finding": "UK noun form matches print.",
+        "urls": [
+          "https://dictionary.cambridge.org/pronunciation/english/document"
+        ]
+      }
+    },
+    {
+      "word": "door",
+      "engine": "dˈɔː",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "drill",
+      "engine": "dɹˈɪl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "ear defenders",
+      "engine": "ˈiə dɪfˈɛndəz",
+      "normalized_segment_match": false,
+      "dictionary_review": {
+        "source_ipa": "/ˈɪə dɪˌfendəz/",
+        "finding": "UK compound matches print without syllable dots.",
+        "urls": [
+          "https://dictionary.cambridge.org/pronunciation/english/ear-defenders"
+        ]
+      }
+    },
+    {
+      "word": "emergency stop",
+      "engine": "ɪmˈɜːdʒənsi stˈɒp",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "extension lead",
+      "engine": "ɛkstˈɛnʃən lˈiːd",
+      "normalized_segment_match": false,
+      "dictionary_review": {
+        "source_ipa": "/ɪkˈstenʃən ˌliːd/",
+        "finding": "UK compound matches print.",
+        "urls": [
+          "https://dictionary.cambridge.org/pronunciation/english/extension-lead"
+        ]
+      }
+    },
+    {
+      "word": "filing cabinet",
+      "engine": "fˈaɪlɪŋ kˈabɪnət",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "first aid kit",
+      "engine": "fˈɜːst ˈeɪd kˈɪt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "floor",
+      "engine": "flˈɔː",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "floor tile",
+      "engine": "flˈɔː tˈaɪl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "floor vent",
+      "engine": "flˈɔː vˈɛnt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "folder",
+      "engine": "fˈəʊldə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "fridge",
+      "engine": "fɹˈɪdʒ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "glass",
+      "engine": "ɡlˈas",
+      "normalized_segment_match": false,
+      "dictionary_review": {
+        "source_ipa": "/ɡlɑːs/",
+        "finding": "UK long vowel matches print.",
+        "urls": [
+          "https://dictionary.cambridge.org/pronunciation/english/glass"
+        ]
+      }
+    },
+    {
+      "word": "gloves",
+      "engine": "ɡlˈʌvz",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "hammer",
+      "engine": "hˈamə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "handle",
+      "engine": "hˈandəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "hard hat",
+      "engine": "hˈɑːd hˈat",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "headphones",
+      "engine": "hˈɛdfəʊnz",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "indicator light",
+      "engine": "ˈɪndɪkˌeɪtə lˈaɪt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "interviewer",
+      "engine": "ˈɪntəvjˌuːə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "jacket",
+      "engine": "dʒˈakɪt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "kettle",
+      "engine": "kˈɛtəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "keyboard",
+      "engine": "kˈiːbɔːd",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "label",
+      "engine": "lˈeɪbəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "laptop",
+      "engine": "lˈaptɒp",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "librarian",
+      "engine": "laɪbɹˈeəɹiən",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "lift",
+      "engine": "lˈɪft",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "lunchbox",
+      "engine": "lˈʌntʃbɒks",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "machine",
+      "engine": "məʃˈiːn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "magazine",
+      "engine": "mˌaɡɐzˈiːn",
+      "normalized_segment_match": false,
+      "dictionary_review": {
+        "source_ipa": "/ˌmæɡəˈziːn/",
+        "finding": "UK schwa and stress match print.",
+        "urls": [
+          "https://dictionary.cambridge.org/pronunciation/english/magazine"
+        ]
+      }
+    },
+    {
+      "word": "map",
+      "engine": "mˈap",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "marker",
+      "engine": "mˈɑːkə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "meeting table",
+      "engine": "mˈiːtɪŋ tˈeɪbəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "microphone",
+      "engine": "mˈaɪkɹəfˌəʊn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "microwave",
+      "engine": "mˈaɪkɹəʊwˌeɪv",
+      "normalized_segment_match": false,
+      "dictionary_review": {
+        "source_ipa": "/ˈmaɪkrəweɪv/",
+        "finding": "UK transcription matches print.",
+        "urls": [
+          "https://dictionary.cambridge.org/us/pronunciation/english/microwave"
+        ]
+      }
+    },
+    {
+      "word": "monitor",
+      "engine": "mˈɒnɪtə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "mouse",
+      "engine": "mˈaʊs",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "mouse mat",
+      "engine": "mˈaʊs mˈat",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "mug",
+      "engine": "mˈʌɡ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "name badge",
+      "engine": "nˈeɪm bˈadʒ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "network switch",
+      "engine": "nˈɛtwɜːk swˈɪtʃ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "newspaper",
+      "engine": "njˈuːzpeɪpə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "notebook",
+      "engine": "nˈəʊtbʊk",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "noticeboard",
+      "engine": "nˈəʊtɪsbˌɔːd",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "office chair",
+      "engine": "ˈɒfɪs tʃˈeə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "pen",
+      "engine": "pˈɛn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "pencil",
+      "engine": "pˈɛnsəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "pencil case",
+      "engine": "pˈɛnsəl kˈeɪs",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "phone",
+      "engine": "fˈəʊn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "plant",
+      "engine": "plˈant",
+      "normalized_segment_match": false,
+      "dictionary_review": {
+        "source_ipa": "/plɑːnt/",
+        "finding": "UK long vowel matches print.",
+        "urls": [
+          "https://dictionary.cambridge.org/us/pronunciation/english/plant"
+        ]
+      }
+    },
+    {
+      "word": "plate",
+      "engine": "plˈeɪt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "pliers",
+      "engine": "plˈaɪəz",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "poster",
+      "engine": "pˈəʊstə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "printer",
+      "engine": "pɹˈɪntə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "projector",
+      "engine": "pɹədʒˈɛktə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "rack",
+      "engine": "ɹˈak",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "reading table",
+      "engine": "ɹˈiːdɪŋ tˈeɪbəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "reception desk",
+      "engine": "ɹɪsˈɛpʃən dˈɛsk",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "receptionist",
+      "engine": "ɹɪsˈɛpʃənˌɪst",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "remote control",
+      "engine": "ɹɪmˈəʊt kəntɹˈəʊl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "ring binder",
+      "engine": "ɹˈɪŋ bˈaɪndə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "rubber",
+      "engine": "ɹˈʌbə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "ruler",
+      "engine": "ɹˈuːlə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "safety boots",
+      "engine": "sˈeɪfti bˈuːts",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "safety goggles",
+      "engine": "sˈeɪfti ɡˈɒɡəlz",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "school bag",
+      "engine": "skˈuːl bˈaɡ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "screen",
+      "engine": "skɹˈiːn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "screwdriver",
+      "engine": "skɹˈuːdɹaɪvə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "server",
+      "engine": "sˈɜːvə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "shelf",
+      "engine": "ʃˈɛlf",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "shirt",
+      "engine": "ʃˈɜːt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "sign-in sheet",
+      "engine": "sˈaɪnɪn ʃˈiːt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "sink",
+      "engine": "sˈɪŋk",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "socket",
+      "engine": "sˈɒkɪt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "sofa",
+      "engine": "sˈəʊfə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "spanner",
+      "engine": "spˈanə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "spoon",
+      "engine": "spˈuːn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "student",
+      "engine": "stjˈuːdənt",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "table",
+      "engine": "tˈeɪbəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "tap",
+      "engine": "tˈap",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "tape measure",
+      "engine": "tˈeɪp mˈɛʒə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "tea towel",
+      "engine": "tˈiː tˈaʊəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "teacher",
+      "engine": "tˈiːtʃə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "telephone",
+      "engine": "tˈɛlɪfˌəʊn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "textbook",
+      "engine": "tˈɛkstbʊk",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "toaster",
+      "engine": "tˈəʊstə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "toolbox",
+      "engine": "tˈuːlbɒks",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "trolley",
+      "engine": "tɹˈɒli",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "vice",
+      "engine": "vˈaɪs",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "visitor",
+      "engine": "vˈɪzɪtə",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "visitor badge",
+      "engine": "vˈɪzɪtə bˈadʒ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "warning sign",
+      "engine": "wˈɔːnɪŋ sˈaɪn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "washing-up liquid",
+      "engine": "wˈɒʃɪŋˌʌp lˈɪkwɪd",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "wastepaper bin",
+      "engine": "wˈeɪstpeɪpə bˈɪn",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "watch",
+      "engine": "wˈɒtʃ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "water bottle",
+      "engine": "wˈɔːtə bˈɒtəl",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "webcam",
+      "engine": "wˈɛbkam",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "whiteboard",
+      "engine": "wˈaɪtbɔːd",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "window",
+      "engine": "wˈɪndəʊ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "workbench",
+      "engine": "wˈɜːkbɛntʃ",
+      "normalized_segment_match": true
+    },
+    {
+      "word": "worktop",
+      "engine": "wˈɜːktɒp",
+      "normalized_segment_match": true
+    }
+  ],
+  "additional_dictionary_checks": [
+    "https://dictionary.cambridge.org/pronunciation/english/washing-up-liquid",
+    "https://dictionary.cambridge.org/pronunciation/english/first-aid-kit"
+  ],
+  "conclusion": "No mandatory segment-level correction identified in the nine differences. Existing sources and PDF retained. Full independent item-by-item dictionary, stress, compound and title IPA review and listening acceptance remain pending."
+}

@@ -1,0 +1,219 @@
+{
+  "scope": "Exact offline staging and simulated Git transfer; not GitHub binary delivery",
+  "base_main": "44141359004b930313ccb9b77b0855a0eb3bf0f7",
+  "bundle": {
+    "name": "Lingora_VIS-04_EN-031-040_complete_source.zip",
+    "bytes": 131326567,
+    "sha256": "e37095bd4422fa6d18ffdb92c20f198980d8e2db614f27d74aa0d8fdc011e535",
+    "members": 62,
+    "zip_crc": "pass"
+  },
+  "verified_bundle_members": 62,
+  "verified_checkpoint_assets": 33,
+  "remote_checkpoint_git_blob_matches": 33,
+  "final_pdf_geometry": "pass, ten pages EN-031–040, exact checker, 0.15 pt",
+  "script": {
+    "path": "scripts/prepare_vis04_import.py",
+    "git_blob": "a17331d8a1bf80d566d98665e8d261417084064f",
+    "existing_output": "rejected",
+    "tampered_asset_manifest": "rejected before staging"
+  },
+  "local_git_test": {
+    "commit": "isolated local checkout",
+    "push": "local bare repository only",
+    "readback_git_blob_sha256": "21/21 matches"
+  },
+  "proposed_paths": [
+    {
+      "source_member": "photos/EN-031.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-031.png",
+      "bytes": 2704245,
+      "sha256": "554e62ab518cb0dfe03319c1c66d206f216f63aef1d6e1efc18cde9ad2b63ef6",
+      "git_blob": "8e3ff2906f2244aadec5ba0c67e159b98316f32e",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "photos/EN-032.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-032.png",
+      "bytes": 2320559,
+      "sha256": "96a85ef29cecedb03434374301cecb3d1fbf752fa9b1ab5c2b3706df10e69610",
+      "git_blob": "1d732a792a71b5d7583b05f2e117a394f9fbeb7b",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "photos/EN-033.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-033.png",
+      "bytes": 2498702,
+      "sha256": "44f6f09454f851f4480a514c99de568409c065a05d362da44857ce6ee7bad805",
+      "git_blob": "1881a10eab00551456b83c3ad5da85f6d38d26b3",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "photos/EN-034.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-034.png",
+      "bytes": 2879236,
+      "sha256": "4b42edbca89f6b476f2ba033cec200b91a96482ddfb517ce44ff780580e42624",
+      "git_blob": "5c48f29507938da24ffdffe622d8d525674cb6c9",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "photos/EN-035.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-035.png",
+      "bytes": 2072330,
+      "sha256": "885f7dc86a1601f2688a72431e7c44efa6faab0d9a0862d076236d6c0ba32b6a",
+      "git_blob": "054035a7f97f559f6e431fd04745c0b80f8fe0f3",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "photos/EN-036.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-036.png",
+      "bytes": 2390912,
+      "sha256": "9a75d103a5a75e799d043b01f23bce20b84f2445d807c2ee74198f7dcb080eea",
+      "git_blob": "64ec4ce8987e802433ec1d6094510a0dbc0c9779",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "photos/EN-037.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-037.png",
+      "bytes": 2454037,
+      "sha256": "4664737cf1f648efb0e3f19b83dfd0e9fc0b886b4b206c261a8daf2edaf4f408",
+      "git_blob": "69a9e326f65c243eb61a59a6f9e4ff271eed7aeb",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-031.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-031.json",
+      "bytes": 2244,
+      "sha256": "ac3ef900a899be351a99f4cef1c87654ea2357ae74882b84053497435bf1ee70",
+      "git_blob": "641b9537169369a9a0fa42611ffd878283afe9c1",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-032.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-032.json",
+      "bytes": 3981,
+      "sha256": "05f6c9b44d0799685f4ed944768dfe70712922b3fb0813d6ca849528e15def49",
+      "git_blob": "5b96315a9e7724deda070edd4fe1c8baefe4d3e9",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-033.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-033.json",
+      "bytes": 3972,
+      "sha256": "f9d139d7738f342a1d6852d6add5e226c0413efbee0b0d18dce4e501fbf1fd42",
+      "git_blob": "3bf69101f7d652bf8da319e11cd4cb3d0a532706",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-034.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-034.json",
+      "bytes": 4024,
+      "sha256": "51ca8c24ae4fef990d78abbbf80170441351cc69a207c5434d217fd82ad33cf2",
+      "git_blob": "d255cdd83f610e5275d9cb7b5a787fcf191ae983",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-035.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-035.json",
+      "bytes": 4010,
+      "sha256": "d6f52eac387e799e02db782eb2d2ec48cd20dd3a341bc6366fc30c247f39af59",
+      "git_blob": "a32dabadeee75b6de48420843a48d115a6799d06",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-036.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-036.json",
+      "bytes": 3964,
+      "sha256": "9c39235406edc5d3cddcb986aab87ea98c134fb5dfdcf2f46884498aa6380df9",
+      "git_blob": "bc2ab414965d4637a8bc5dbb9f8a08d9ca05daaa",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-037.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-037.json",
+      "bytes": 3929,
+      "sha256": "cb6a98670733d315663089be81564fd7aa145fc5b7559b2b84d8a1c3e1db7e20",
+      "git_blob": "e98dac8f86946b3906e5cf1d0c37e9c03be71046",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "photos/EN-038.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-038.png",
+      "bytes": 2746339,
+      "sha256": "526dcad25570646bf49766e6730ef6ee6bcabdef40876af61939960bb646b4d7",
+      "git_blob": "84d772e043cddfafd9e847e25ca1dd16d47e3248",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-038.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-038.json",
+      "bytes": 4000,
+      "sha256": "0cf08d23ec85fabc530bc2e025337bf0267357a9e53071b0bacaaf3d11d40cda",
+      "git_blob": "43fe8ad29d0b4ac8d645342b105fe39c7441b1f0",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "photos/EN-039.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-039.png",
+      "bytes": 2493717,
+      "sha256": "03f5421ccc56eb5e4bec0f4e3a573a6c21cfcaafc184f877fa899a14d5a7312e",
+      "git_blob": "35fed39ee63321a033417c9a7062254295c6f0f2",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-039.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-039.json",
+      "bytes": 3945,
+      "sha256": "6579c192cf9cab60e2d796424560c5bc375a4d1a696719e7726b6e75cad58553",
+      "git_blob": "75dd49c1876187a92c096aeedab1f9c3796e137a",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "photos/EN-040.png",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/photos/EN-040.png",
+      "bytes": 2614862,
+      "sha256": "7c108459a64ea4040310611d327241d6efa022cf4c760d5d1d751f37707d0422",
+      "git_blob": "554c76009033ba68f54bedf78a76331c63eb4673",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "scenes/EN-040.json",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/scenes/EN-040.json",
+      "bytes": 4104,
+      "sha256": "01681d8958a4f9e6731980ee5a340304805ac83d1c8455035dad71d3ab2a679f",
+      "git_blob": "5aa68ce8238f7715b3b42fde6362524c8e148918",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    },
+    {
+      "source_member": "Lingora_Volume-04_Work-and-Study_A4.pdf",
+      "proposed_repo_path": "volumes/volume-04-work-and-study/visual/Lingora_Volume-04_Work-and-Study_A4.pdf",
+      "bytes": 45566135,
+      "sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
+      "git_blob": "bb3d0dab7325a3745b7ce310ca894595dfe6fa8b",
+      "local_git_readback": "pass",
+      "github_binary_verified": false
+    }
+  ],
+  "remote_status": "0 new photos, canonical scenes or full PDF on GitHub; DNS/local-file transfer unavailable",
+  "physical_print": "not tested"
+}

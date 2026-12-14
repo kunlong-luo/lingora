@@ -25,7 +25,13 @@
     "exact_remote_draft_blobs": "10/10 (EN-040 blob verified; path to verify after commit)",
     "new_independent_dictionary_or_print_review": false,
     "prior_core_assets": "27 prior source/photo/PDF byte-for-byte comparisons with previous ZIP passed",
-    "pixel_comparison": "30/30 at 1.7x, 2x, 3x"
+    "pixel_comparison": "30/30 at 1.7x, 2x, 3x",
+    "final_acceptance_preparation": {
+      "language": "VIS-04-LANGUAGE-SCREENING.json",
+      "delivery": "VIS-04-DELIVERY-QA.json",
+      "local_git_transfer": "21/21 local-only",
+      "remote_binary_uploaded": false
+    }
   },
   "assets": [
     {
