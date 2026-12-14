@@ -1,6 +1,6 @@
 # VIS-04 photo production queue — 2026-12-14
 
-EN-031–034 local checked; EN-035–040 reviewed drafts only. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
+EN-031–035 local checked; EN-036–040 reviewed drafts only. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
 
 ## EN-034 — Server room (local sample checked)
 
@@ -10,13 +10,13 @@ Photo verification: Distinguish ceiling light from indicator light; verify switc
 
 [Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-034.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-034-QA.json).
 
-## EN-035 — Job interview
+## EN-035 — Job interview (local sample checked)
 
 Single landscape photograph of a professional interview with two adults across a table, fictional CV, notebook, laptop, pen, folder, glass, bottle, clothing and room fittings.
 
 Photo verification: Identify interviewer and candidate from scene context; verify CV, badge and watch visually.
 
-[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-035.json); photo and anchors pending.
+[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-035.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-035-QA.json).
 
 ## EN-036 — Reception
 

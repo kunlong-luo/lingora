@@ -1,0 +1,73 @@
+{
+  "scene": "EN-035",
+  "status": "local digital sample; remote binary and full volume pending",
+  "photo_provenance": "independent AI-generated photorealistic scene; fictional interview; no educational overlays",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "sent": 6,
+    "adj": 3,
+    "prep": 4,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields present; no replacement character",
+  "embedded_fonts": [
+    [
+      "AAAAAA+NotoSans-Bold",
+      19280
+    ],
+    [
+      "AAAAAA+NotoSans-Regular",
+      21932
+    ]
+  ],
+  "renderer_git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+  "checker_git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+  "prior_assets": "all twelve EN-031–034 source/photo/PDF SHA-256 matched prior QA manifests",
+  "combined_preview": "5 pages; exact checker geometry and all 15 single-page-to-combined RGB raster comparisons at 1.7x, 2x, 3x passed",
+  "visual_review": "Poppler 144 DPI initial and revised render inspected; 20 anchors checked. First render rejected preposition width; changed opposite the candidate to across the table. Repositioned candidate, door and interviewer labels to avoid face obstruction and covered leader. All 20 proposed words retained (CV interpreted from simulated interview context; no personal details asserted).",
+  "language": "prior editorial review and selected dictionary checks retained; no new exhaustive independent dictionary audit. All 12 phrases and six sentences unchanged.",
+  "physical_print": "not tested",
+  "assets": {
+    "photos/EN-035.png": {
+      "bytes": 2072330,
+      "sha256": "885f7dc86a1601f2688a72431e7c44efa6faab0d9a0862d076236d6c0ba32b6a",
+      "git_blob": "054035a7f97f559f6e431fd04745c0b80f8fe0f3"
+    },
+    "scenes/EN-035.json": {
+      "bytes": 4010,
+      "sha256": "d6f52eac387e799e02db782eb2d2ec48cd20dd3a341bc6366fc30c247f39af59",
+      "git_blob": "a32dabadeee75b6de48420843a48d115a6799d06"
+    },
+    "render/EN-035.pdf": {
+      "bytes": 4353659,
+      "sha256": "21be7638b61317a845f254d8ed74046888ad06f40256f536f55f00fbec533f34",
+      "git_blob": "6a03a4b094e9acd9733abeb573a7ab7f23ad1687"
+    },
+    "render/EN-035.png": {
+      "bytes": 1866348,
+      "sha256": "e6c0083b124e198016cc57bae52f5471082cb1853c6252fab3139181b6cf6c4d",
+      "git_blob": "23f8ffa008c44b1a9bab7a5e1297f91d33cd1214"
+    },
+    "render/EN-035-poppler.png": {
+      "bytes": 1247834,
+      "sha256": "86c2a0e3b4b50909be17440684369ddc1edc01be043b4811db6c46beb751a2c8",
+      "git_blob": "9489c7612593bc42868337cfacd0bcd20e11e4d6"
+    },
+    "Lingora_Volume-04_EN-031-035_Preview_A4.pdf": {
+      "bytes": 21893547,
+      "sha256": "bbd778d43209bc3d7246146ce0bfd4332ffb5cccacebbcc37ee47add65b23faf",
+      "git_blob": "531923f98f0831788c4cbc28a75d2b7f1dd7021d"
+    }
+  }
+}

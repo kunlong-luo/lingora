@@ -96,3 +96,8 @@
 - Generated and digitally checked EN-034 independent photo, anchored source and actual A4 page; adapted vocabulary to visible items.
 - Exact renderer/checker and four-page preview preflight passed; twelve raster comparisons passed, previous originals unchanged.
 - Recorded hashes and handoff. Six independent photos and binary import remain open.
+
+## 2026-12-14 — VIS-04 Job interview sample
+- Generated and digitally checked EN-035 independent image, anchored source and actual A4 page; retained reviewed vocabulary, phrases and sentences, shortened one preposition for fit and moved labels off faces.
+- Exact renderer/checker and five-page preview passed preflight and 15 raster comparisons; prior originals unchanged.
+- Recorded hashes, updated handoff; five remaining images and binary import still open.

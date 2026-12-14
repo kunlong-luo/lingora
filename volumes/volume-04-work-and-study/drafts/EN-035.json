@@ -2,89 +2,249 @@
   "n": 35,
   "title": "Job interview",
   "ipa": "/ˈdʒɒb ˌɪntəvjuː/",
-  "volume": "WORK & STUDY",
-  "status": "editorially reviewed teaching draft; selected dictionary checks; independent photo and measured anchors pending",
-  "photo_brief": "Single landscape photograph of a professional interview with two adults across a table, fictional CV, notebook, laptop, pen, folder, glass, bottle, clothing and room fittings.",
-  "vocabulary": [
+  "photo": "EN-035.png",
+  "labels": [
     [
-      "interviewer",
-      "/ˈɪntəvjuːə/"
-    ],
-    [
-      "candidate",
-      "/ˈkændɪdət/"
-    ],
-    [
-      "table",
-      "/ˈteɪbəl/"
-    ],
-    [
-      "chair",
-      "/tʃeə/"
-    ],
-    [
-      "CV",
-      "/ˌsiː ˈviː/"
-    ],
-    [
-      "folder",
-      "/ˈfəʊldə/"
-    ],
-    [
-      "notebook",
-      "/ˈnəʊtbʊk/"
-    ],
-    [
-      "pen",
-      "/pen/"
-    ],
-    [
-      "laptop",
-      "/ˈlæptɒp/"
-    ],
-    [
-      "glass",
-      "/ɡlɑːs/"
-    ],
-    [
-      "water bottle",
-      "/ˈwɔːtə ˌbɒtəl/"
-    ],
-    [
-      "watch",
-      "/wɒtʃ/"
-    ],
-    [
-      "jacket",
-      "/ˈdʒækɪt/"
-    ],
-    [
-      "shirt",
-      "/ʃɜːt/"
-    ],
-    [
-      "bag",
-      "/bæɡ/"
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        421,
+        190
+      ],
+      [
+        20,
+        70
+      ]
     ],
     [
       "clock",
-      "/klɒk/"
-    ],
-    [
-      "window",
-      "/ˈwɪndəʊ/"
+      "/klɒk/",
+      [
+        744,
+        100
+      ],
+      [
+        815,
+        20
+      ]
     ],
     [
       "door",
-      "/dɔː/"
+      "/dɔː/",
+      [
+        1460,
+        180
+      ],
+      [
+        1390,
+        80
+      ]
     ],
     [
       "plant",
-      "/plɑːnt/"
+      "/plɑːnt/",
+      [
+        640,
+        350
+      ],
+      [
+        560,
+        200
+      ]
+    ],
+    [
+      "interviewer",
+      "/ˈɪntəvjuːə/",
+      [
+        340,
+        427
+      ],
+      [
+        345,
+        275
+      ]
+    ],
+    [
+      "candidate",
+      "/ˈkændɪdət/",
+      [
+        1350,
+        290
+      ],
+      [
+        1260,
+        165
+      ]
+    ],
+    [
+      "CV",
+      "/ˌsiː ˈviː/",
+      [
+        735,
+        514
+      ],
+      [
+        675,
+        415
+      ]
+    ],
+    [
+      "laptop",
+      "/ˈlæptɒp/",
+      [
+        510,
+        650
+      ],
+      [
+        385,
+        555
+      ]
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/",
+      [
+        175,
+        809
+      ],
+      [
+        22,
+        875
+      ]
+    ],
+    [
+      "folder",
+      "/ˈfəʊldə/",
+      [
+        880,
+        780
+      ],
+      [
+        740,
+        845
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        40,
+        460
+      ],
+      [
+        15,
+        500
+      ]
+    ],
+    [
+      "table",
+      "/ˈteɪbəl/",
+      [
+        520,
+        915
+      ],
+      [
+        400,
+        950
+      ]
+    ],
+    [
+      "bag",
+      "/bæɡ/",
+      [
+        1120,
+        945
+      ],
+      [
+        1230,
+        930
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "glass",
+      "/ɡlɑːs/",
+      [
+        644,
+        661
+      ],
+      [
+        610,
+        725
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        725,
+        632
+      ],
+      [
+        766,
+        650
+      ]
+    ],
+    [
+      "watch",
+      "/wɒtʃ/",
+      [
+        1109,
+        744
+      ],
+      [
+        1090,
+        800
+      ]
+    ],
+    [
+      "jacket",
+      "/ˈdʒækɪt/",
+      [
+        1397,
+        694
+      ],
+      [
+        1460,
+        660
+      ]
+    ],
+    [
+      "shirt",
+      "/ʃɜːt/",
+      [
+        1281,
+        489
+      ],
+      [
+        1335,
+        545
+      ]
     ],
     [
       "name badge",
-      "/ˈneɪm bædʒ/"
+      "/ˈneɪm bædʒ/",
+      [
+        285,
+        575
+      ],
+      [
+        300,
+        510
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        235,
+        786
+      ],
+      [
+        280,
+        745
+      ]
     ]
   ],
   "phrases": [
@@ -108,7 +268,7 @@
   ],
   "prep": [
     "at the table",
-    "opposite the candidate",
+    "across the table",
     "on the table",
     "by the door"
   ],
@@ -139,5 +299,6 @@
     "What is on the table?",
     "How would you introduce yourself?"
   ],
-  "challenge": "Introduce yourself at an interview."
+  "challenge": "Introduce yourself at an interview.",
+  "volume": "WORK & STUDY"
 }

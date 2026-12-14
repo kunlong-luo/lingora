@@ -96,3 +96,6 @@ Seven revised draft JSON records EN-034–040; previous blobs and count checks i
 
 ## VIS-04 EN-034 local sample
 Anchored draft in Git, exact local render input blob `d255cdd83f610e5275d9cb7b5a787fcf191ae983`. Local photo, PDF and four-page preview byte sizes and hashes in [QA](VIS-04-EN-034-QA.json). Prior nine original assets SHA-256 matched. No new durable binary or canonical source count.
+
+## VIS-04 EN-035 local sample
+Anchored draft in Git, exact local render-input blob `a32dabadeee75b6de48420843a48d115a6799d06`. Local image/PDF and five-page preview sizes and hashes in [QA](VIS-04-EN-035-QA.json). Prior twelve core assets matched SHA-256. No new durable binary or canonical source count.

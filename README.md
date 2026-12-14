@@ -46,3 +46,5 @@ VIS-04 partial: EN-031–033 local rendered samples and ten Volume 04 teaching d
 VIS-04 (2026-12-14): seven remaining scene drafts editorially reviewed; exact repository checker revalidated three existing samples. [Photo queue](docs/VIS-04-PHOTO-QUEUE.md) tracks pending independent photos. No new visual page or durable binary count.
 
 VIS-04 latest: EN-031–034 local checked samples, ten teaching drafts; six independent photos, complete PDF and durable binary import pending. Resume EN-035; see [handoff](docs/handoffs/VIS-04.md).
+
+VIS-04 latest: EN-031–035 local checked samples, ten teaching drafts; five independent photos, complete PDF and durable binary import pending. Resume EN-036; see [handoff](docs/handoffs/VIS-04.md).

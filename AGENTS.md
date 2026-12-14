@@ -46,3 +46,5 @@ VIS-04 is partially executed, not complete; read [VIS-04 handoff](docs/handoffs/
 VIS-04 (2026-12-14): seven remaining teaching drafts editorially reviewed, no new photo or PDF accepted. Resume EN-034 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Exact main checker recovered; do not repeat solved checker recovery. Remain within VIS-04.
 
 VIS-04 latest continuation: four local checked sample pages EN-031–034; resume EN-035 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Preserve originals and exact checker. Do not advance task ID or claim binary upload until verified.
+
+VIS-04 latest: five local digitally checked samples EN-031–035; resume EN-036 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Keep exact renderer/checker and originals. Do not advance task ID or claim remote binary delivery until verified.
