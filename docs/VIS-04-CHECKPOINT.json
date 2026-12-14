@@ -1,0 +1,263 @@
+{
+  "scope": "VIS-04 Work & Study, seven-page checkpoint; not final volume",
+  "base_commit": "719cc0a2f955141503ff706858fec74b80ed59ac",
+  "local_bundle": {
+    "name": "Lingora_VIS-04_EN-031-037_samples.zip",
+    "bytes": 85732494,
+    "sha256": "a4b1ea91b873cbb68643b0342ebbfd496412518816b233189e09f1f089af018d",
+    "members": 42,
+    "zip_crc": "pass"
+  },
+  "local_preview": {
+    "pages": 7,
+    "sequence": "EN-031–037",
+    "geometry": "pass",
+    "tolerance_pt": 0.15,
+    "standalone_bytes_match_bundle": true
+  },
+  "counts": {
+    "local_photos": 7,
+    "local_single_page_pdfs": 7,
+    "remote_anchored_drafts": 7,
+    "remote_prospective_drafts": 3,
+    "remote_volume04_photos": 0,
+    "remote_volume04_canonical_scenes": 0,
+    "remote_volume04_complete_visual_pdf": 0
+  },
+  "checks": {
+    "all_seven_photo_dimensions_mode": "1536×1024 RGB",
+    "all_seven_source_counts": "13 labels, 7 numbers, 12 phrases, 6 sentences",
+    "single_page_pdf_structure": "pass",
+    "exact_remote_script_blobs": "2/2",
+    "exact_remote_draft_blobs": "7/7",
+    "new_independent_dictionary_or_print_review": false
+  },
+  "assets": [
+    {
+      "path": "photos/EN-031.png",
+      "bytes": 2704245,
+      "sha256": "554e62ab518cb0dfe03319c1c66d206f216f63aef1d6e1efc18cde9ad2b63ef6",
+      "git_blob": "8e3ff2906f2244aadec5ba0c67e159b98316f32e",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "photos/EN-032.png",
+      "bytes": 2320559,
+      "sha256": "96a85ef29cecedb03434374301cecb3d1fbf752fa9b1ab5c2b3706df10e69610",
+      "git_blob": "1d732a792a71b5d7583b05f2e117a394f9fbeb7b",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "photos/EN-033.png",
+      "bytes": 2498702,
+      "sha256": "44f6f09454f851f4480a514c99de568409c065a05d362da44857ce6ee7bad805",
+      "git_blob": "1881a10eab00551456b83c3ad5da85f6d38d26b3",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "photos/EN-034.png",
+      "bytes": 2879236,
+      "sha256": "4b42edbca89f6b476f2ba033cec200b91a96482ddfb517ce44ff780580e42624",
+      "git_blob": "5c48f29507938da24ffdffe622d8d525674cb6c9",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "photos/EN-035.png",
+      "bytes": 2072330,
+      "sha256": "885f7dc86a1601f2688a72431e7c44efa6faab0d9a0862d076236d6c0ba32b6a",
+      "git_blob": "054035a7f97f559f6e431fd04745c0b80f8fe0f3",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "photos/EN-036.png",
+      "bytes": 2390912,
+      "sha256": "9a75d103a5a75e799d043b01f23bce20b84f2445d807c2ee74198f7dcb080eea",
+      "git_blob": "64ec4ce8987e802433ec1d6094510a0dbc0c9779",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "photos/EN-037.png",
+      "bytes": 2454037,
+      "sha256": "4664737cf1f648efb0e3f19b83dfd0e9fc0b886b4b206c261a8daf2edaf4f408",
+      "git_blob": "69a9e326f65c243eb61a59a6f9e4ff271eed7aeb",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "scenes/EN-031.json",
+      "bytes": 2244,
+      "sha256": "ac3ef900a899be351a99f4cef1c87654ea2357ae74882b84053497435bf1ee70",
+      "git_blob": "641b9537169369a9a0fa42611ffd878283afe9c1",
+      "remote_path": "volumes/volume-04-work-and-study/drafts/EN-031.json",
+      "remote_verified": true,
+      "status": "source in Git"
+    },
+    {
+      "path": "scenes/EN-032.json",
+      "bytes": 3981,
+      "sha256": "05f6c9b44d0799685f4ed944768dfe70712922b3fb0813d6ca849528e15def49",
+      "git_blob": "5b96315a9e7724deda070edd4fe1c8baefe4d3e9",
+      "remote_path": "volumes/volume-04-work-and-study/drafts/EN-032.json",
+      "remote_verified": true,
+      "status": "source in Git"
+    },
+    {
+      "path": "scenes/EN-033.json",
+      "bytes": 3972,
+      "sha256": "f9d139d7738f342a1d6852d6add5e226c0413efbee0b0d18dce4e501fbf1fd42",
+      "git_blob": "3bf69101f7d652bf8da319e11cd4cb3d0a532706",
+      "remote_path": "volumes/volume-04-work-and-study/drafts/EN-033.json",
+      "remote_verified": true,
+      "status": "source in Git"
+    },
+    {
+      "path": "scenes/EN-034.json",
+      "bytes": 4024,
+      "sha256": "51ca8c24ae4fef990d78abbbf80170441351cc69a207c5434d217fd82ad33cf2",
+      "git_blob": "d255cdd83f610e5275d9cb7b5a787fcf191ae983",
+      "remote_path": "volumes/volume-04-work-and-study/drafts/EN-034.json",
+      "remote_verified": true,
+      "status": "source in Git"
+    },
+    {
+      "path": "scenes/EN-035.json",
+      "bytes": 4010,
+      "sha256": "d6f52eac387e799e02db782eb2d2ec48cd20dd3a341bc6366fc30c247f39af59",
+      "git_blob": "a32dabadeee75b6de48420843a48d115a6799d06",
+      "remote_path": "volumes/volume-04-work-and-study/drafts/EN-035.json",
+      "remote_verified": true,
+      "status": "source in Git"
+    },
+    {
+      "path": "scenes/EN-036.json",
+      "bytes": 3964,
+      "sha256": "9c39235406edc5d3cddcb986aab87ea98c134fb5dfdcf2f46884498aa6380df9",
+      "git_blob": "bc2ab414965d4637a8bc5dbb9f8a08d9ca05daaa",
+      "remote_path": "volumes/volume-04-work-and-study/drafts/EN-036.json",
+      "remote_verified": true,
+      "status": "source in Git"
+    },
+    {
+      "path": "scenes/EN-037.json",
+      "bytes": 3929,
+      "sha256": "cb6a98670733d315663089be81564fd7aa145fc5b7559b2b84d8a1c3e1db7e20",
+      "git_blob": "e98dac8f86946b3906e5cf1d0c37e9c03be71046",
+      "remote_path": "volumes/volume-04-work-and-study/drafts/EN-037.json",
+      "remote_verified": true,
+      "status": "source in Git"
+    },
+    {
+      "path": "render/EN-031.pdf",
+      "bytes": 4562428,
+      "sha256": "afa29c0bd0703dff1970e38d7758c04bf7de41cd7cae6480c7f4701408846508",
+      "git_blob": "482a4bbb4003365d397cd0d314aeebd54f1b8523",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "render/EN-032.pdf",
+      "bytes": 3993022,
+      "sha256": "5252895d577b93372579a4a36989259cf4faa2d0519f5650862f2664933cc6f1",
+      "git_blob": "e30104b4030a16c92517f9bf98ed7062d3f9f97b",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "render/EN-033.pdf",
+      "bytes": 4529399,
+      "sha256": "e188b56fec780dc2e63dc78353d1598bc5b31c8578a0f373f493f0fe9b0b5b8f",
+      "git_blob": "4fa35abe40235f6f75c8447f124d41f4c4590240",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "render/EN-034.pdf",
+      "bytes": 4459599,
+      "sha256": "2071af7e6300f48c03882101b9dcb772fe49864831f4bf51bd49020b659766e6",
+      "git_blob": "f1da5c88e06049fd0a5432da4a9bfaf90d0b937d",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "render/EN-035.pdf",
+      "bytes": 4353659,
+      "sha256": "21be7638b61317a845f254d8ed74046888ad06f40256f536f55f00fbec533f34",
+      "git_blob": "6a03a4b094e9acd9733abeb573a7ab7f23ad1687",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "render/EN-036.pdf",
+      "bytes": 4601180,
+      "sha256": "61ce869162f5c5786e3419870583816ec0db428c91af20e829fa8c1fd2360e8d",
+      "git_blob": "0884c91b8fc988271cdffc2cc2d71e761989401c",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "render/EN-037.pdf",
+      "bytes": 4595795,
+      "sha256": "6124b3a7c1554370c01904ac4969cb7d4f77da9c9a829c63d87e450c25376ad8",
+      "git_blob": "80d4529d83e2380c541a65c475232b8ff9664034",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    },
+    {
+      "path": "scripts/check_layout.py",
+      "bytes": 3447,
+      "sha256": "c37aeb2fa03d241a8eafca8ea2c6df711a02344a9b4d5d021afd5728273648cf",
+      "git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+      "remote_path": "scripts/check_layout.py",
+      "remote_verified": true,
+      "status": "source in Git"
+    },
+    {
+      "path": "scripts/render_scene.py",
+      "bytes": 6050,
+      "sha256": "fb42f7364b34cd4e3f591a9e2da68ad8b8c2dbd32179e40e9643d76651db7bca",
+      "git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+      "remote_path": "scripts/render_scene.py",
+      "remote_verified": true,
+      "status": "source in Git"
+    },
+    {
+      "path": "Lingora_Volume-04_EN-031-037_Preview_A4.pdf",
+      "bytes": 31088580,
+      "sha256": "2724a5e5ff4adb9468d5c6f2c741e04ffa6a21963db6fe241e88eb8118d5551c",
+      "git_blob": "af62c36a835fde65361f2d0c895d42c4cf5a1da3",
+      "remote_path": null,
+      "remote_verified": false,
+      "status": "local only"
+    }
+  ],
+  "remaining": [
+    "EN-038",
+    "EN-039",
+    "EN-040"
+  ],
+  "blockers": [
+    "Two EN-038 image attempts produced false progress dashboards; one EN-039 request also returned a false EN-038 dashboard. All rejected, no new image accepted.",
+    "No GitHub DNS resolution and no gh executable in local runtime; connector still accepts base64 content rather than local file path. No exact binary transfer in this run."
+  ],
+  "prior_visual_QA": "see per-scene records and previous handoffs; no new visual-page count"
+}

@@ -15,6 +15,11 @@ Status is per actual Git path, not conversation history. All source photos were 
 | Historical scripts / complete legacy ZIP | — | Recovered locally; remote import pending |
 | Rebuilt EN-028–030 visual PDFs | 3/3 previews | Verified temporary Actions artifact; 0/3 durable Git/Release imports |
 
+## Current Volume 04 checkpoint (local only)
+
+VIS-04 remains READY (partial): seven digitally checked local pages/photos EN-031–037 and seven matching anchored drafts in Git; EN-038–040 are three editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-038 (Library), or another pending scene within VIS-04 if generation fails. No downstream task started.
+[Machine-readable checkpoint](VIS-04-CHECKPOINT.json) records 21 core assets, two exact scripts, the seven-page combined PDF, the full ZIP SHA-256, and the nine verified remote text/script paths. A local hash is not evidence of a remote binary. Historical import records below remain unchanged.
+
 ## Verified binary paths
 
 All paths below are relative to `volumes/volume-03-shopping-and-dining/`. Bytes and SHA-256 refer to the original file; Git blob SHA was independently matched during upload.

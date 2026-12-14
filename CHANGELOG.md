@@ -111,3 +111,8 @@
 - Generated and digitally checked EN-037 independent photo, anchored source and actual A4 page; adapted one vocabulary entry to visible items.
 - Exact renderer/checker and seven-page preview passed preflight and 21 raster comparisons; previous originals unchanged.
 - Recorded asset hashes and task handoff. Three images and binary delivery remain open.
+
+## VIS-04 — seven-page checkpoint documentation reconciliation
+- Rejected two EN-038 and one EN-039 off-spec image outputs; no new rendered page or remote binary accepted.
+- Verified 42 ZIP members, 21 core resource hashes, exact main-branch source/script blobs (9/9), and seven-page geometry. Added unified checkpoint manifest.
+- Consolidated stale current-status summaries in README, AGENTS, PROGRESS, COMPLETION-PLAN and the current handoff, preserving historical evidence and per-scene QA. Remaining EN-038–040; task stays open.

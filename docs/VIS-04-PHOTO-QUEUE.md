@@ -1,6 +1,6 @@
 # VIS-04 photo production queue — 2026-12-14
 
-EN-031–037 local checked; EN-038–040 reviewed drafts only. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
+EN-031–037 local checked; EN-038–040 reviewed drafts only. [Verified seven-page checkpoint](VIS-04-CHECKPOINT.json). Two EN-038 requests and one EN-039 request returned off-spec progress dashboards; these are rejected and not evidence of completion. Resume with a standalone raw-photo request, preferably a fresh chat; do not repeatedly generate a report. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
 
 ## EN-034 — Server room (local sample checked)
 
@@ -34,7 +34,7 @@ Photo verification: Check the teabag, lunchbox, washing-up liquid and mug are di
 
 [Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-037.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-037-QA.json).
 
-## EN-038 — Library
+## EN-038 — Library (next, photo generation blocked)
 
 Single landscape photograph of a library with librarian, shelves, reading desk, lending counter, library card, barcode scanner, trolley, books, stationery, dictionary and periodicals.
 
@@ -42,7 +42,7 @@ Photo verification: Verify card, scanner, bookmark and publications; do not infe
 
 [Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-038.json); photo and anchors pending.
 
-## EN-039 — Classroom
+## EN-039 — Classroom (photo pending)
 
 Single landscape photograph of an adult English classroom with teacher, students, whiteboard, marker, projector, desks, textbooks, pencil rubber, ruler and pencil case.
 

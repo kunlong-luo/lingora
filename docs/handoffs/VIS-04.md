@@ -4,9 +4,11 @@ Base main `48088488610e0aefdad63bc51d6d1bc6222553f2`. Scope EN-031–040 only. V
 
 ## Current state — resume EN-038
 
-EN-031–033: three independent local photorealistic scenes, anchored JSON, actual one-page PDFs and three-page preview checked. Ten teaching drafts in Git, three measured anchor sets. Seven independent photos and full ten-page PDF pending. Remote binary and canonical counts unchanged. Resume EN-034, not VIS-05 or EDU-04.
+VIS-04 remains READY (partial): seven digitally checked local pages/photos EN-031–037 and seven matching anchored drafts in Git; EN-038–040 are three editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-038 (Library), or another pending scene within VIS-04 if generation fails. No downstream task started.
 
-Current local bundle `Lingora_VIS-04_EN-031-033_samples.zip` (18 files, ZIP integrity test passed). Current preview `Lingora_Volume-04_EN-031-033_Preview_A4.pdf` (3 pages). EN-033 exact local source and asset hashes: [QA](../VIS-04-EN-033-QA.json). Prior samples below are historical execution records, not current counts.
+Checkpoint recovery verified the existing 42-member ZIP by CRC, calculated SHA-256 and Git blob IDs for 21 core files, two scripts and the combined PDF, compared all seven draft blobs and both script blobs to main (9/9 exact matches), confirmed RGB 1536×1024 source images and single-page PDF structure, and ran the exact repository checker on the seven-page preview (0.15 pt pass). The standalone preview bytes match the ZIP member. The local bundle is `Lingora_VIS-04_EN-031-037_samples.zip` (85732494 bytes); preview `Lingora_Volume-04_EN-031-037_Preview_A4.pdf` (31088580 bytes). No new pages accepted: two EN-038 image attempts and one EN-039 attempt returned misleading EN-038 progress dashboards. All rejected. Local GitHub DNS resolution unavailable; gh executable absent; no connector local-file binary transfer. No new remote binary, dictionary, listening or print acceptance.
+
+[Current checkpoint manifest](../VIS-04-CHECKPOINT.json) · [Photo queue](../VIS-04-PHOTO-QUEUE.md). All execution records below are historical and must not be read as current counts.
 
 ## Actual local output
 
@@ -30,8 +32,8 @@ Batch image generation produced unrelated portrait teaching posters instead of i
 
 ## Resume VIS-04 only
 
-1. Recover exact EN-031–033 original bytes from latest sample bundle if needed; verify against prior SHA-256 and Git blob IDs before direct binary import. If unavailable, record blocker; never silently substitute a different image.
-2. Generate EN-034–040 one at a time from scene-specific briefs; require independent 1536×1024 RGB photo, no overlays. Inspect actual photo before creating anchors. Do not batch through an image generator that emits posters.
+1. Recover EN-031–037 exact original bytes from the current seven-page bundle if needed; use the current checkpoint manifest to verify hashes. Do not silently substitute different images.
+2. Generate EN-038–040 one at a time as independent 1536×1024 RGB photos, no overlays. Inspect the actual photo before creating anchors. If repeated generation produces dashboards, reject and resume in a fresh chat.
 3. Promote each matched source/photo pair, render using main scripts, run check_layout.py, inspect all 20 anchors, text, IPA and actual page. Build/inspect ten-page A4 landscape PDF with sequence EN-031–040.
 4. Verify remote objects and update manifest, progress, changelog and handoff. Keep VIS-04 open until ten photos, ten canonical JSONs and actual ten-page PDF pass digital QA. Physical print and comprehensive independent dictionary QA remain explicit gates. EDU-04 only after canonical text handoff; do not move to VIS-05 yet.
 

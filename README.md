@@ -41,14 +41,8 @@ EDU-02: eight additional EN-013–020 speaking/IPA drafts; all 20 scenes in Volu
 
 EDU-03: EN-001–020 reviewed and compiled into two actual ten-page English-only A4 landscape PDFs. Digital QA and checksums passed; original visual-page verification, comprehensive independent dictionary/listening and physical-print checks remain. See [EDU-03 handoff](docs/handoffs/EDU-03.md) and [QA data](docs/EDU-03-QA.json). Next VIS-04.
 
-VIS-04 partial: EN-031–033 local rendered samples and ten Volume 04 teaching drafts; seven remaining photos, source promotion, full visual PDF and durable binary delivery are pending. See [VIS-04 handoff](docs/handoffs/VIS-04.md).
+## Current visual work — Volume 04
 
-VIS-04 (2026-12-14): seven remaining scene drafts editorially reviewed; exact repository checker revalidated three existing samples. [Photo queue](docs/VIS-04-PHOTO-QUEUE.md) tracks pending independent photos. No new visual page or durable binary count.
+VIS-04 remains READY (partial): seven digitally checked local pages/photos EN-031–037 and seven matching anchored drafts in Git; EN-038–040 are three editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-038 (Library), or another pending scene within VIS-04 if generation fails. No downstream task started.
 
-VIS-04 latest: EN-031–034 local checked samples, ten teaching drafts; six independent photos, complete PDF and durable binary import pending. Resume EN-035; see [handoff](docs/handoffs/VIS-04.md).
-
-VIS-04 latest: EN-031–035 local checked samples, ten teaching drafts; five independent photos, complete PDF and durable binary import pending. Resume EN-036; see [handoff](docs/handoffs/VIS-04.md).
-
-VIS-04 latest: EN-031–036 local checked samples, ten teaching drafts; four independent photos, complete PDF and durable binary import pending. Resume EN-037; see [handoff](docs/handoffs/VIS-04.md).
-
-VIS-04 latest: EN-031–037 local checked samples, ten teaching drafts; three independent photos, complete PDF and durable binary import pending. Resume EN-038; see [handoff](docs/handoffs/VIS-04.md).
+[Current handoff](docs/handoffs/VIS-04.md) · [Checkpoint manifest](docs/VIS-04-CHECKPOINT.json) · [Photo queue](docs/VIS-04-PHOTO-QUEUE.md). Historical execution details are retained in the handoff and CHANGELOG.

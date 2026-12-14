@@ -49,7 +49,7 @@ Track each deliverable independently (draft, generated, technically verified, ac
 
 ## Next concrete work
 - Coordinator: use this plan as the task register; merge verified scoped PRs and update status only with evidence.
-- VIS: resume EN-034–040; preserve fixed A4 template and EN-031–033 local checked originals.
+- VIS: resume EN-038–040; preserve fixed A4 template and EN-031–037 local checked originals.
 - EDU: EDU-03 complete at editorial and digital PDF QA scope; EDU-04 awaits canonical VIS-04 text. See [EDU-03 handoff](handoffs/EDU-03.md).
 - AUD: listen to the five EN-021 candidate tracks; separately prepare EN-001–020 source-matched audio scripts without batch generation.
 - RES: recover original raw bytes; if denied, record blocker once and progress independent QA. No repeated identical searches or infrastructure work without new evidence.
@@ -61,14 +61,5 @@ EDU-02 DONE at defined draft scope: eight additional drafts, 20/20 EN-001–020 
 
 EDU-03 DONE at editorial/technical PDF scope: two 10-page PDFs actual render and visual review passed, source and checksum evidence in [handoff](handoffs/EDU-03.md). Generated companion PDF coverage 30/60; final independent language and physical printing QA still pending. Next sequential ID: VIS-04. No audio/visual production status change.
 
-VIS-04 remains READY (partial): EN-031–033: three independent local photorealistic scenes, anchored JSON, actual one-page PDFs and three-page preview checked. Ten teaching drafts in Git, three measured anchor sets. Seven independent photos and full ten-page PDF pending. Remote binary and canonical counts unchanged. Resume EN-034, not VIS-05 or EDU-04. No change to downstream task gates or conditional forecast; see [handoff](handoffs/VIS-04.md).
-
-VIS-04 remains READY (partial). 2026-12-14: EN-034–040 editorially reviewed (140 proposed vocabulary entries, 84 phrases, 42 sentences and 21 connected-speech examples; original sentences and phrases preserved and speech examples source-matched). Selected Cambridge UK entries checked; not exhaustive. Three off-spec labelled worksheet images rejected. EN-031–033 exact main checker recovered and Git blob verified; 0.15 pt geometry and all nine 1.7x/2x/3x single-vs-combined raster comparisons passed. Previous checker differed only in CLI argument declaration line grouping. Local checked visual pages remain 3/10; seven independent photos, complete ten-page PDF and binary import pending. No change to downstream gates or forecast. Resume EN-034, or another remaining scene within VIS-04 if generation fails.
-
-VIS-04 remains READY (partial). EN-031–034: four independent local photos, anchored JSON, actual one-page PDFs and four-page preview digitally checked. Ten draft records in Git, four measured anchor sets. Six photos and full ten-page PDF pending. Remote canonical and binary counts unchanged. Resume EN-035; do not start VIS-05 or EDU-04. Conditional schedule unchanged; no downstream gate passed.
-
-VIS-04 remains READY (partial). EN-031–035: five independent local photorealistic scene images, anchored JSON, actual single-page PDFs and a five-page preview digitally checked. Ten draft records in Git, five measured anchor sets (100 items). Five photos and full ten-page PDF pending. Remote canonical and binary counts unchanged. Resume EN-036; do not start VIS-05 or EDU-04. Five-page digital milestone reached; observed work is split across repeated sessions and generation retries, not measured active production days. No evidence-based daily throughput estimate or revised completion date yet. Downstream gates unchanged.
-
-VIS-04 remains READY (partial). EN-031–036: six independent local photos, anchored JSON, actual single-page PDFs and six-page preview digitally checked. Ten draft records in Git, six measured anchor sets (120 items). Four photos and full ten-page PDF pending. Remote canonical and binary counts unchanged. Resume EN-037; do not start VIS-05 or EDU-04. Downstream gates and conditional forecast unchanged.
-
-VIS-04 remains READY (partial). EN-031–037: seven independent local photos, anchored JSON, actual single-page PDFs and seven-page preview digitally checked. Ten draft records in Git, seven measured anchor sets (140 items). Three photos and full ten-page PDF pending. Remote canonical and binary counts unchanged. Resume EN-038; do not start VIS-05 or EDU-04. Downstream gates and conditional forecast unchanged.
+VIS-04 remains READY (partial): seven digitally checked local pages/photos EN-031–037 and seven matching anchored drafts in Git; EN-038–040 are three editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-038 (Library), or another pending scene within VIS-04 if generation fails. No downstream task started.
+Seven-page checkpoint verified; the remaining three independent photos are the immediate production bottleneck. No new daily throughput evidence or revised completion forecast. See [checkpoint](VIS-04-CHECKPOINT.json) and [handoff](handoffs/VIS-04.md). All downstream acceptance gates unchanged.

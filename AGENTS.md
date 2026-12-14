@@ -41,14 +41,6 @@ Use [completion plan](docs/COMPLETION-PLAN.md) as the detailed task register. Wo
 ## Single-task session mode (owner instruction)
 Complete one task register ID per chat; verify deliverables, update status and handoff, commit, then stop. In a sequential coordinator session commit directly to main with expected-head check. For genuinely concurrent workers retain scoped branches/PRs. Give the next task ID and a copyable prompt for the owner to open a new chat; do not claim to open chats automatically. EDU-01 and EDU-02 complete at draft scope; EDU-03 complete at editorial and digital PDF QA scope. Next VIS-04. See docs/handoffs/EDU-03.md.
 
-VIS-04 is partially executed, not complete; read [VIS-04 handoff](docs/handoffs/VIS-04.md) and resume VIS-04 before starting VIS-05 or EDU-04. Ten teaching drafts are outside canonical build paths; EN-031–033 have actual local samples; resume EN-034. Do not treat generated summary graphics as evidence.
-
-VIS-04 (2026-12-14): seven remaining teaching drafts editorially reviewed, no new photo or PDF accepted. Resume EN-034 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Exact main checker recovered; do not repeat solved checker recovery. Remain within VIS-04.
-
-VIS-04 latest continuation: four local checked sample pages EN-031–034; resume EN-035 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Preserve originals and exact checker. Do not advance task ID or claim binary upload until verified.
-
-VIS-04 latest: five local digitally checked samples EN-031–035; resume EN-036 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Keep exact renderer/checker and originals. Do not advance task ID or claim remote binary delivery until verified.
-
-VIS-04 latest: six local digitally checked samples EN-031–036; resume EN-037 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Preserve originals and exact renderer/checker. Do not advance task ID or claim binary delivery until verified.
-
-VIS-04 latest: seven local digitally checked samples EN-031–037; resume EN-038 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Preserve originals and exact renderer/checker. Do not advance task ID or claim binary delivery until verified.
+## Current VIS-04 execution state
+VIS-04 remains READY (partial): seven digitally checked local pages/photos EN-031–037 and seven matching anchored drafts in Git; EN-038–040 are three editorially reviewed prospective drafts. The complete ten-page PDF, canonical promotion, and remote photo/PDF binaries remain pending. Resume EN-038 (Library), or another pending scene within VIS-04 if generation fails. No downstream task started.
+Use [current handoff](docs/handoffs/VIS-04.md), [photo queue](docs/VIS-04-PHOTO-QUEUE.md), and [verified checkpoint](docs/VIS-04-CHECKPOINT.json). Preserve existing originals. Do not repeat solved checker recovery, fabricate progress from generated dashboard images, or claim a binary import until exact remote paths are verified. Earlier VIS-04 milestones remain in the handoff history and per-scene QA records.
