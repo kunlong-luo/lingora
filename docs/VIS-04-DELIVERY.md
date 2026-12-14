@@ -27,3 +27,8 @@ PdfCraft, A4 landscape, actual size 100%, RGB, Normal, Plain, one-sided manual d
 - Exact GitHub binary delivery and canonical source pairing.
 - Physical print evidence and final rights/visibility review.
 - Update checkpoint and close VIS-04 only after applicable gates pass. Do not begin downstream task IDs before the handoff.
+
+## VIS-04 independent dictionary review
+Independent dictionary review batch 1 (2026-12-14): explicit UK IPA evidence for 42 distinct pairs (38 matches, four secondary-stress notation differences); nine prior targeted segment adjudications tracked separately, 80 pairs pending under the new ledger. All ten title IPAs examined (four direct, six component-only references), 30 connected-speech annotations textually reviewed and source-matched. No actual listening test. The ten local source blob IDs equal the remote draft IDs and original final PDF SHA-256 is unchanged. Preserve exact originals; assess the four optional stress notation improvements together after remaining dictionary review. No new remote binary or physical acceptance; VIS-04 remains open.
+
+[Dictionary evidence ledger](VIS-04-DICTIONARY-REVIEW.json). Next: review only pending direct-reference rows, verify remaining whole-compound stress, then decide a single versioned notation revision if warranted. No further image generation or unchanged local staging tests needed.

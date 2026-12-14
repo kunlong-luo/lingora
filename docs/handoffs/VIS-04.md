@@ -8,7 +8,7 @@ VIS-04 remains READY (local digital production complete; acceptance/delivery pen
 
 EN-040 Factory workshop: independent generated RGB 1536×1024 photo; all original teaching fields retained. Actual Poppler 144 DPI page inspected; all twenty anchors checked, no visible overlap or clipping. Complete ten-page PDF compiled using unchanged renderer. Exact checker at 0.15 pt passed all pages; all teaching text extracted and fonts embedded, 30 raster comparisons at 1.7x, 2x, 3x passed, 27 prior core assets unchanged. Ten actual merged page thumbnails visually reviewed; all ten source texts reread editorially, selected Cambridge UK entries checked. Local final Lingora_Volume-04_Work-and-Study_A4.pdf (45566135 bytes), local source bundle Lingora_VIS-04_EN-031-040_complete_source.zip (62 entries, 131326567 bytes, CRC passed). Effective photo PPI about 205. No remote binary transfer, exhaustive independent dictionary/listening approval or physical print acceptance.
 
-[Current checkpoint manifest](../VIS-04-CHECKPOINT.json) · [Photo queue](../VIS-04-PHOTO-QUEUE.md) · [Delivery runbook](../VIS-04-DELIVERY.md). All execution records below are historical and must not be read as current counts.
+[Current checkpoint manifest](../VIS-04-CHECKPOINT.json) · [Photo queue](../VIS-04-PHOTO-QUEUE.md) · [Delivery runbook](../VIS-04-DELIVERY.md) · [Dictionary review](../VIS-04-DICTIONARY-REVIEW.json). All execution records below are historical and must not be read as current counts.
 
 ## Actual local output
 
@@ -79,3 +79,8 @@ EN-040 Factory workshop: independent generated RGB 1536×1024 photo; all origina
 VIS-04 final acceptance preparation: 62 bundle members and 33 asset IDs verified; ten-page PDF geometry unchanged. 200 vocabulary occurrences/131 distinct pairs screened with eSpeak UK, nine segment differences independently checked, and 30 connected-speech examples matched source sentences. Offline import tool prepared 21 exact files; local Git commit/push/readback to isolated bare repository passed all 21 hashes. No actual GitHub binary delivery or canonical promotion. Remaining independent dictionary/stress/listening, physical print, and remote delivery gates remain open.
 
 [Delivery runbook](../VIS-04-DELIVERY.md) · [Language screening](../VIS-04-LANGUAGE-SCREENING.json) · [Delivery QA](../VIS-04-DELIVERY-QA.json). Next: remaining independent language and physical acceptance plus verified GitHub binary transfer. Do not regenerate images or repeat unchanged local staging.
+
+## VIS-04 independent dictionary review
+Independent dictionary review batch 1 (2026-12-14): explicit UK IPA evidence for 42 distinct pairs (38 matches, four secondary-stress notation differences); nine prior targeted segment adjudications tracked separately, 80 pairs pending under the new ledger. All ten title IPAs examined (four direct, six component-only references), 30 connected-speech annotations textually reviewed and source-matched. No actual listening test. The ten local source blob IDs equal the remote draft IDs and original final PDF SHA-256 is unchanged. Preserve exact originals; assess the four optional stress notation improvements together after remaining dictionary review. No new remote binary or physical acceptance; VIS-04 remains open.
+
+[Dictionary evidence ledger](../VIS-04-DICTIONARY-REVIEW.json). Next: review only pending direct-reference rows, verify remaining whole-compound stress, then decide a single versioned notation revision if warranted. No further image generation or unchanged local staging tests needed.

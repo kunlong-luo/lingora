@@ -1,0 +1,1723 @@
+{
+  "scope": "VIS-04 independent dictionary evidence batch 1; not final language acceptance",
+  "date": "2026-12-14",
+  "base_commit": "29144d7a31848cb2d90ef878d8478bf47035846c",
+  "source_blobs": [
+    {
+      "scene": 31,
+      "sha": "641b9537169369a9a0fa42611ffd878283afe9c1"
+    },
+    {
+      "scene": 32,
+      "sha": "5b96315a9e7724deda070edd4fe1c8baefe4d3e9"
+    },
+    {
+      "scene": 33,
+      "sha": "3bf69101f7d652bf8da319e11cd4cb3d0a532706"
+    },
+    {
+      "scene": 34,
+      "sha": "d255cdd83f610e5275d9cb7b5a787fcf191ae983"
+    },
+    {
+      "scene": 35,
+      "sha": "a32dabadeee75b6de48420843a48d115a6799d06"
+    },
+    {
+      "scene": 36,
+      "sha": "bc2ab414965d4637a8bc5dbb9f8a08d9ca05daaa"
+    },
+    {
+      "scene": 37,
+      "sha": "e98dac8f86946b3906e5cf1d0c37e9c03be71046"
+    },
+    {
+      "scene": 38,
+      "sha": "43fe8ad29d0b4ac8d645342b105fe39c7441b1f0"
+    },
+    {
+      "scene": 39,
+      "sha": "75dd49c1876187a92c096aeedab1f9c3796e137a"
+    },
+    {
+      "scene": 40,
+      "sha": "5aa68ce8238f7715b3b42fde6362524c8e148918"
+    }
+  ],
+  "local_pdf_sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
+  "method": "Only count explicit UK IPA retrieved in this batch. Remove dictionary syllable dots and spaces; suppress conditional final r in non-rhotic citation form. Preserve primary and secondary stress for comparison. A secondary-stress omission is a notation consistency issue, not a segment error. Prior nine flagged words are tracked separately; prior general dictionary references not recounted.",
+  "coverage": {
+    "occurrences": 200,
+    "distinct_pairs": 131,
+    "reference_match": 38,
+    "pending_direct_reference": 80,
+    "prior_targeted_review": 9,
+    "secondary_stress_difference": 4,
+    "current_direct_evidence": 42,
+    "previous_targeted_evidence": 9,
+    "tracked_direct_or_prior": 51
+  },
+  "items": [
+    {
+      "word": "armchair",
+      "source_ipa": "/ˈɑːmtʃeə/",
+      "scenes": [
+        36
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈɑːmtʃeə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/armchair"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "backpack",
+      "source_ipa": "/ˈbækpæk/",
+      "scenes": [
+        38
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈbækpæk/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/backpack"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "bag",
+      "source_ipa": "/bæɡ/",
+      "scenes": [
+        35,
+        36
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "barcode scanner",
+      "source_ipa": "/ˈbɑːkəʊd ˌskænə/",
+      "scenes": [
+        38
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "bin",
+      "source_ipa": "/bɪn/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "blinds",
+      "source_ipa": "/blaɪndz/",
+      "scenes": [
+        31
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "book",
+      "source_ipa": "/bʊk/",
+      "scenes": [
+        38
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "bookcase",
+      "source_ipa": "/ˈbʊkkeɪs/",
+      "scenes": [
+        31
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈbʊkkeɪs/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bookcase"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "bookmark",
+      "source_ipa": "/ˈbʊkmɑːk/",
+      "scenes": [
+        38
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈbʊkmɑːk/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bookmark"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "bookshelf",
+      "source_ipa": "/ˈbʊkʃelf/",
+      "scenes": [
+        38
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈbʊkʃelf/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bookshelf"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "bowl",
+      "source_ipa": "/bəʊl/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "brochure",
+      "source_ipa": "/ˈbrəʊʃə/",
+      "scenes": [
+        36
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈbrəʊʃə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/brochure"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "cable",
+      "source_ipa": "/ˈkeɪbəl/",
+      "scenes": [
+        32,
+        33,
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "cable tray",
+      "source_ipa": "/ˈkeɪbəl treɪ/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "camera",
+      "source_ipa": "/ˈkæmərə/",
+      "scenes": [
+        34
+      ],
+      "status": "prior_targeted_review",
+      "evidence": {
+        "record": "VIS-04-LANGUAGE-SCREENING.json",
+        "scope": "previous segment adjudication; not rechecked in current batch"
+      }
+    },
+    {
+      "word": "candidate",
+      "source_ipa": "/ˈkændɪdət/",
+      "scenes": [
+        35
+      ],
+      "status": "prior_targeted_review",
+      "evidence": {
+        "record": "VIS-04-LANGUAGE-SCREENING.json",
+        "scope": "previous segment adjudication; not rechecked in current batch"
+      }
+    },
+    {
+      "word": "ceiling",
+      "source_ipa": "/ˈsiːlɪŋ/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "ceiling light",
+      "source_ipa": "/ˈsiːlɪŋ laɪt/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "chair",
+      "source_ipa": "/tʃeə/",
+      "scenes": [
+        32,
+        33,
+        35,
+        37,
+        38,
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "charger",
+      "source_ipa": "/ˈtʃɑːdʒə/",
+      "scenes": [
+        33
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "clock",
+      "source_ipa": "/klɒk/",
+      "scenes": [
+        31,
+        32,
+        35,
+        36,
+        38,
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "coffee table",
+      "source_ipa": "/ˈkɒfi ˌteɪbəl/",
+      "scenes": [
+        36
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈkɒfi ˌteɪbəl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/coffee-table"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "computer",
+      "source_ipa": "/kəmˈpjuːtə/",
+      "scenes": [
+        33
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "counter",
+      "source_ipa": "/ˈkaʊntə/",
+      "scenes": [
+        38
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "cupboard",
+      "source_ipa": "/ˈkʌbəd/",
+      "scenes": [
+        37
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈkʌbəd/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cupboard"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "CV",
+      "source_ipa": "/ˌsiː ˈviː/",
+      "scenes": [
+        35
+      ],
+      "evidence": {
+        "reference_ipa": "/ˌsiːˈviː/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cv"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "desk",
+      "source_ipa": "/desk/",
+      "scenes": [
+        31,
+        33,
+        39
+      ],
+      "evidence": {
+        "reference_ipa": "/desk/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/desk"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "desk lamp",
+      "source_ipa": "/ˈdesk læmp/",
+      "scenes": [
+        31,
+        33,
+        38
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "document",
+      "source_ipa": "/ˈdɒkjəmənt/",
+      "scenes": [
+        32
+      ],
+      "status": "prior_targeted_review",
+      "evidence": {
+        "record": "VIS-04-LANGUAGE-SCREENING.json",
+        "scope": "previous segment adjudication; not rechecked in current batch"
+      }
+    },
+    {
+      "word": "door",
+      "source_ipa": "/dɔː/",
+      "scenes": [
+        32,
+        34,
+        35,
+        36,
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "drill",
+      "source_ipa": "/drɪl/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "ear defenders",
+      "source_ipa": "/ˈɪə dɪˌfendəz/",
+      "scenes": [
+        40
+      ],
+      "status": "prior_targeted_review",
+      "evidence": {
+        "record": "VIS-04-LANGUAGE-SCREENING.json",
+        "scope": "previous segment adjudication; not rechecked in current batch"
+      }
+    },
+    {
+      "word": "emergency stop",
+      "source_ipa": "/ɪˈmɜːdʒənsi stɒp/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "extension lead",
+      "source_ipa": "/ɪkˈstenʃən ˌliːd/",
+      "scenes": [
+        34
+      ],
+      "status": "prior_targeted_review",
+      "evidence": {
+        "record": "VIS-04-LANGUAGE-SCREENING.json",
+        "scope": "previous segment adjudication; not rechecked in current batch"
+      }
+    },
+    {
+      "word": "filing cabinet",
+      "source_ipa": "/ˈfaɪlɪŋ ˌkæbɪnət/",
+      "scenes": [
+        31
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈfaɪlɪŋ ˌkæbɪnət/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/filing-cabinet"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "first aid kit",
+      "source_ipa": "/ˌfɜːst ˈeɪd ˌkɪt/",
+      "scenes": [
+        40
+      ],
+      "evidence": {
+        "reference_ipa": "/ˌfɜːst ˈeɪd ˌkɪt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/first-aid-kit"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "floor",
+      "source_ipa": "/flɔː/",
+      "scenes": [
+        36
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "floor tile",
+      "source_ipa": "/ˈflɔː taɪl/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "floor vent",
+      "source_ipa": "/ˈflɔː vent/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "folder",
+      "source_ipa": "/ˈfəʊldə/",
+      "scenes": [
+        35
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "fridge",
+      "source_ipa": "/frɪdʒ/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "glass",
+      "source_ipa": "/ɡlɑːs/",
+      "scenes": [
+        32,
+        35
+      ],
+      "status": "prior_targeted_review",
+      "evidence": {
+        "record": "VIS-04-LANGUAGE-SCREENING.json",
+        "scope": "previous segment adjudication; not rechecked in current batch"
+      }
+    },
+    {
+      "word": "gloves",
+      "source_ipa": "/ɡlʌvz/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "hammer",
+      "source_ipa": "/ˈhæmə/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "handle",
+      "source_ipa": "/ˈhændəl/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "hard hat",
+      "source_ipa": "/ˈhɑːd hæt/",
+      "scenes": [
+        40
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈhɑːd ˌhæt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/hard-hat"
+      },
+      "status": "secondary_stress_difference"
+    },
+    {
+      "word": "headphones",
+      "source_ipa": "/ˈhedfəʊnz/",
+      "scenes": [
+        33
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈhedfəʊnz/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/headphones"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "indicator light",
+      "source_ipa": "/ˈɪndɪkeɪtə laɪt/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "interviewer",
+      "source_ipa": "/ˈɪntəvjuːə/",
+      "scenes": [
+        35
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈɪntəvjuːə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/interviewer"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "jacket",
+      "source_ipa": "/ˈdʒækɪt/",
+      "scenes": [
+        35
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "kettle",
+      "source_ipa": "/ˈketəl/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "keyboard",
+      "source_ipa": "/ˈkiːbɔːd/",
+      "scenes": [
+        31,
+        33,
+        34,
+        36
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈkiːbɔːd/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/keyboard"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "label",
+      "source_ipa": "/ˈleɪbəl/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "laptop",
+      "source_ipa": "/ˈlæptɒp/",
+      "scenes": [
+        32,
+        33,
+        35
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈlæptɒp/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/laptop"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "librarian",
+      "source_ipa": "/laɪˈbreəriən/",
+      "scenes": [
+        38
+      ],
+      "evidence": {
+        "reference_ipa": "/laɪˈbreəriən/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/librarian"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "lift",
+      "source_ipa": "/lɪft/",
+      "scenes": [
+        36
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "lunchbox",
+      "source_ipa": "/ˈlʌntʃbɒks/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "machine",
+      "source_ipa": "/məˈʃiːn/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "magazine",
+      "source_ipa": "/ˌmæɡəˈziːn/",
+      "scenes": [
+        38
+      ],
+      "status": "prior_targeted_review",
+      "evidence": {
+        "record": "VIS-04-LANGUAGE-SCREENING.json",
+        "scope": "previous segment adjudication; not rechecked in current batch"
+      }
+    },
+    {
+      "word": "map",
+      "source_ipa": "/mæp/",
+      "scenes": [
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "marker",
+      "source_ipa": "/ˈmɑːkə/",
+      "scenes": [
+        32,
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "meeting table",
+      "source_ipa": "/ˈmiːtɪŋ ˌteɪbəl/",
+      "scenes": [
+        32
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "microphone",
+      "source_ipa": "/ˈmaɪkrəfəʊn/",
+      "scenes": [
+        33
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈmaɪkrəfəʊn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/microphone"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "microwave",
+      "source_ipa": "/ˈmaɪkrəweɪv/",
+      "scenes": [
+        37
+      ],
+      "status": "prior_targeted_review",
+      "evidence": {
+        "record": "VIS-04-LANGUAGE-SCREENING.json",
+        "scope": "previous segment adjudication; not rechecked in current batch"
+      }
+    },
+    {
+      "word": "monitor",
+      "source_ipa": "/ˈmɒnɪtə/",
+      "scenes": [
+        31,
+        33,
+        36,
+        38
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈmɒnɪtə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/monitor"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "mouse",
+      "source_ipa": "/maʊs/",
+      "scenes": [
+        31,
+        33,
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "mouse mat",
+      "source_ipa": "/ˈmaʊs ˌmæt/",
+      "scenes": [
+        33
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "mug",
+      "source_ipa": "/mʌɡ/",
+      "scenes": [
+        31,
+        33,
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "name badge",
+      "source_ipa": "/ˈneɪm bædʒ/",
+      "scenes": [
+        35
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "network switch",
+      "source_ipa": "/ˈnetwɜːk swɪtʃ/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "newspaper",
+      "source_ipa": "/ˈnjuːzpeɪpə/",
+      "scenes": [
+        38
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈnjuːzˌpeɪpə/",
+        "url": "https://dictionary.cambridge.org/zht/%E7%99%BC%E9%9F%B3/%E8%8B%B1%E8%AA%9E/newspaper"
+      },
+      "status": "secondary_stress_difference"
+    },
+    {
+      "word": "notebook",
+      "source_ipa": "/ˈnəʊtbʊk/",
+      "scenes": [
+        31,
+        32,
+        33,
+        35,
+        38,
+        39
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈnəʊtbʊk/",
+        "url": "https://dictionary.cambridge.org/zhs/%E5%8F%91%E9%9F%B3/%E8%8B%B1%E8%AF%AD/notebook"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "noticeboard",
+      "source_ipa": "/ˈnəʊtɪsbɔːd/",
+      "scenes": [
+        31
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈnəʊtɪsbɔːd/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/noticeboard"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "office chair",
+      "source_ipa": "/ˈɒfɪs tʃeə/",
+      "scenes": [
+        31
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "pen",
+      "source_ipa": "/pen/",
+      "scenes": [
+        31,
+        32,
+        33,
+        35,
+        36,
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "pencil",
+      "source_ipa": "/ˈpensəl/",
+      "scenes": [
+        38,
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "pencil case",
+      "source_ipa": "/ˈpensəl keɪs/",
+      "scenes": [
+        39
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈpensəl ˌkeɪs/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/pencil-case"
+      },
+      "status": "secondary_stress_difference"
+    },
+    {
+      "word": "phone",
+      "source_ipa": "/fəʊn/",
+      "scenes": [
+        33
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "plant",
+      "source_ipa": "/plɑːnt/",
+      "scenes": [
+        31,
+        32,
+        35,
+        36,
+        37,
+        38
+      ],
+      "status": "prior_targeted_review",
+      "evidence": {
+        "record": "VIS-04-LANGUAGE-SCREENING.json",
+        "scope": "previous segment adjudication; not rechecked in current batch"
+      }
+    },
+    {
+      "word": "plate",
+      "source_ipa": "/pleɪt/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "pliers",
+      "source_ipa": "/ˈplaɪəz/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "poster",
+      "source_ipa": "/ˈpəʊstə/",
+      "scenes": [
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "printer",
+      "source_ipa": "/ˈprɪntə/",
+      "scenes": [
+        31,
+        38
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "projector",
+      "source_ipa": "/prəˈdʒektə/",
+      "scenes": [
+        32,
+        39
+      ],
+      "evidence": {
+        "reference_ipa": "/prəˈdʒektə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/projector"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "rack",
+      "source_ipa": "/ræk/",
+      "scenes": [
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "reading table",
+      "source_ipa": "/ˈriːdɪŋ ˌteɪbəl/",
+      "scenes": [
+        38
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "reception desk",
+      "source_ipa": "/rɪˈsepʃən desk/",
+      "scenes": [
+        36
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "receptionist",
+      "source_ipa": "/rɪˈsepʃənɪst/",
+      "scenes": [
+        36
+      ],
+      "evidence": {
+        "reference_ipa": "/rɪˈsepʃənɪst/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/receptionist"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "remote control",
+      "source_ipa": "/rɪˌməʊt kənˈtrəʊl/",
+      "scenes": [
+        32
+      ],
+      "evidence": {
+        "reference_ipa": "/rɪˌməʊt kənˈtrəʊl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/remote-control"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "ring binder",
+      "source_ipa": "/ˈrɪŋ ˌbaɪndə/",
+      "scenes": [
+        31,
+        32
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈrɪŋ ˌbaɪndə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/ring-binder"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "rubber",
+      "source_ipa": "/ˈrʌbə/",
+      "scenes": [
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "ruler",
+      "source_ipa": "/ˈruːlə/",
+      "scenes": [
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "safety boots",
+      "source_ipa": "/ˈseɪfti buːts/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "safety goggles",
+      "source_ipa": "/ˈseɪfti ˌɡɒɡəlz/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "school bag",
+      "source_ipa": "/ˈskuːl bæɡ/",
+      "scenes": [
+        39
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈskuːlbæɡ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/schoolbag"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "screen",
+      "source_ipa": "/skriːn/",
+      "scenes": [
+        32,
+        34
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "screwdriver",
+      "source_ipa": "/ˈskruːdraɪvə/",
+      "scenes": [
+        40
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈskruːˌdraɪvə/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/screwdriver"
+      },
+      "status": "secondary_stress_difference"
+    },
+    {
+      "word": "server",
+      "source_ipa": "/ˈsɜːvə/",
+      "scenes": [
+        34
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈsɜːvə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/server"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "shelf",
+      "source_ipa": "/ʃelf/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "shirt",
+      "source_ipa": "/ʃɜːt/",
+      "scenes": [
+        35
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "sign-in sheet",
+      "source_ipa": "/ˈsaɪn ɪn ʃiːt/",
+      "scenes": [
+        36
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "sink",
+      "source_ipa": "/sɪŋk/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "socket",
+      "source_ipa": "/ˈsɒkɪt/",
+      "scenes": [
+        32,
+        33
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "sofa",
+      "source_ipa": "/ˈsəʊfə/",
+      "scenes": [
+        36
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "spanner",
+      "source_ipa": "/ˈspænə/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "spoon",
+      "source_ipa": "/spuːn/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "student",
+      "source_ipa": "/ˈstjuːdənt/",
+      "scenes": [
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "table",
+      "source_ipa": "/ˈteɪbəl/",
+      "scenes": [
+        35,
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "tap",
+      "source_ipa": "/tæp/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "tape measure",
+      "source_ipa": "/ˈteɪp ˌmeʒə/",
+      "scenes": [
+        40
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈteɪp ˌmeʒə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/tape-measure"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "tea towel",
+      "source_ipa": "/ˈtiː ˌtaʊəl/",
+      "scenes": [
+        37
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈtiː ˌtaʊəl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/tea-towel"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "teacher",
+      "source_ipa": "/ˈtiːtʃə/",
+      "scenes": [
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "telephone",
+      "source_ipa": "/ˈtelɪfəʊn/",
+      "scenes": [
+        31,
+        36
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈtelɪfəʊn/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/telephone"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "textbook",
+      "source_ipa": "/ˈtekstbʊk/",
+      "scenes": [
+        39
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈtekstbʊk/",
+        "url": "https://dictionary.cambridge.org/zht/%E7%99%BC%E9%9F%B3/%E8%8B%B1%E8%AA%9E/textbook"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "toaster",
+      "source_ipa": "/ˈtəʊstə/",
+      "scenes": [
+        37
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "toolbox",
+      "source_ipa": "/ˈtuːlbɒks/",
+      "scenes": [
+        34,
+        40
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈtuːlbɒks/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/toolbox"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "trolley",
+      "source_ipa": "/ˈtrɒli/",
+      "scenes": [
+        34,
+        38,
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "USB hub",
+      "source_ipa": "/ˌjuː es ˈbiː hʌb/",
+      "scenes": [
+        33
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "vice",
+      "source_ipa": "/vaɪs/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "visitor",
+      "source_ipa": "/ˈvɪzɪtə/",
+      "scenes": [
+        36
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "visitor badge",
+      "source_ipa": "/ˈvɪzɪtə bædʒ/",
+      "scenes": [
+        36
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "warning sign",
+      "source_ipa": "/ˈwɔːnɪŋ saɪn/",
+      "scenes": [
+        40
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "washing-up liquid",
+      "source_ipa": "/ˌwɒʃɪŋ ˈʌp ˌlɪkwɪd/",
+      "scenes": [
+        37
+      ],
+      "evidence": {
+        "reference_ipa": "/ˌwɒʃɪŋˈʌp ˌlɪkwɪd/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/washing-up-liquid"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "wastepaper bin",
+      "source_ipa": "/ˈweɪstpeɪpə bɪn/",
+      "scenes": [
+        31
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "watch",
+      "source_ipa": "/wɒtʃ/",
+      "scenes": [
+        35
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "water bottle",
+      "source_ipa": "/ˈwɔːtə ˌbɒtəl/",
+      "scenes": [
+        32,
+        35,
+        37
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈwɔːtə ˌbɒtəl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/water-bottle"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "webcam",
+      "source_ipa": "/ˈwebkæm/",
+      "scenes": [
+        33
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈwebkæm/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/webcam"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "whiteboard",
+      "source_ipa": "/ˈwaɪtbɔːd/",
+      "scenes": [
+        32,
+        39
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈwaɪtbɔːd/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/whiteboard"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "window",
+      "source_ipa": "/ˈwɪndəʊ/",
+      "scenes": [
+        31,
+        32,
+        35,
+        36,
+        38,
+        39
+      ],
+      "status": "pending_direct_reference"
+    },
+    {
+      "word": "workbench",
+      "source_ipa": "/ˈwɜːkbentʃ/",
+      "scenes": [
+        40
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈwɜːkbentʃ/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/workbench"
+      },
+      "status": "reference_match"
+    },
+    {
+      "word": "worktop",
+      "source_ipa": "/ˈwɜːktɒp/",
+      "scenes": [
+        37
+      ],
+      "evidence": {
+        "reference_ipa": "/ˈwɜːktɒp/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/worktop"
+      },
+      "status": "reference_match"
+    }
+  ],
+  "titles": [
+    {
+      "scene": 31,
+      "title": "Office",
+      "source_ipa": "/ˈɒfɪs/",
+      "scope": "direct",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/office"
+      ],
+      "finding": "Exact citation form."
+    },
+    {
+      "scene": 32,
+      "title": "Meeting room",
+      "source_ipa": "/ˈmiːtɪŋ ruːm/",
+      "scope": "components",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/meeting",
+        "https://dictionary.cambridge.org/pronunciation/english/room"
+      ],
+      "finding": "Component segments verified; whole-compound secondary stress not independently established."
+    },
+    {
+      "scene": 33,
+      "title": "Developer workspace",
+      "source_ipa": "/dɪˈveləpə ˈwɜːkspeɪs/",
+      "scope": "components",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/developer",
+        "https://dictionary.cambridge.org/pronunciation/english/workspace"
+      ],
+      "finding": "Component segments and lexical stress supported; phrase-level emphasis varies."
+    },
+    {
+      "scene": 34,
+      "title": "Server room",
+      "source_ipa": "/ˈsɜːvə ruːm/",
+      "scope": "components",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/server",
+        "https://dictionary.cambridge.org/pronunciation/english/room"
+      ],
+      "finding": "Component forms supported; compound stress remains to be verified."
+    },
+    {
+      "scene": 35,
+      "title": "Job interview",
+      "source_ipa": "/ˈdʒɒb ˌɪntəvjuː/",
+      "scope": "components",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/job",
+        "https://dictionary.cambridge.org/pronunciation/english/interview"
+      ],
+      "finding": "Component forms supported; whole-compound stress remains to be verified."
+    },
+    {
+      "scene": 36,
+      "title": "Reception",
+      "source_ipa": "/rɪˈsepʃən/",
+      "scope": "direct",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/reception"
+      ],
+      "finding": "Exact citation form."
+    },
+    {
+      "scene": 37,
+      "title": "Break room",
+      "source_ipa": "/ˈbreɪk ruːm/",
+      "scope": "components",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/break",
+        "https://dictionary.cambridge.org/pronunciation/english/room"
+      ],
+      "finding": "Component segments supported; whole phrase and regional preference not established by these entries."
+    },
+    {
+      "scene": 38,
+      "title": "Library",
+      "source_ipa": "/ˈlaɪbrəri/",
+      "scope": "direct",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/library"
+      ],
+      "finding": "Exact citation form."
+    },
+    {
+      "scene": 39,
+      "title": "Classroom",
+      "source_ipa": "/ˈklɑːsruːm/",
+      "scope": "direct",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/classroom"
+      ],
+      "finding": "Exact citation form."
+    },
+    {
+      "scene": 40,
+      "title": "Factory workshop",
+      "source_ipa": "/ˈfæktəri ˈwɜːkʃɒp/",
+      "scope": "components",
+      "sources": [
+        "https://dictionary.cambridge.org/pronunciation/english/factory",
+        "https://dictionary.cambridge.org/pronunciation/english/workshop"
+      ],
+      "finding": "Both component forms supported; phrase-level stress varies."
+    }
+  ],
+  "connected_speech": {
+    "scope": "all 30 examples editorially reviewed; no listening test",
+    "references": [
+      "https://www.teachingenglish.org.uk/professional-development/teachers/knowing-subject/connected-speech-part-1",
+      "https://www.teachingenglish.org.uk/professional-development/teachers/teaching-knowledge-database/c/connected-speech?page=1",
+      "https://dictionary.cambridge.org/help/phonetics.html",
+      "https://dictionary.cambridge.org/pronunciation/english/at",
+      "https://dictionary.cambridge.org/pronunciation/english/for",
+      "https://dictionary.cambridge.org/pronunciation/english/can",
+      "https://dictionary.cambridge.org/pronunciation/english/does",
+      "https://dictionary.cambridge.org/pronunciation/english/your"
+    ],
+    "items": [
+      {
+        "scene": 31,
+        "example": "I usually SIT‿at this DESK.",
+        "original_note": "Linking: sit‿at; weak at /ət/",
+        "editorial_review": "Consonant-to-vowel linking /t/; at may weaken to /ət/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 31,
+        "example": "Could you PRINT this for ME?",
+        "original_note": "Weak for /fə/ before me",
+        "editorial_review": "Unstressed for before consonant /m/ may be /fə/; ME contrastive focus possible.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 31,
+        "example": "LET'S TAKE‿a short BREAK.",
+        "original_note": "Contraction: let us; weak a /ə/",
+        "editorial_review": "Let's is let us; take-to-a linking and weak /ə/ valid.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 32,
+        "example": "Is this seat FREE?",
+        "original_note": "Suggested stress: free",
+        "editorial_review": "FREE is a plausible focus, not the sole possible sentence stress.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 32,
+        "example": "Shall we START the MEETING?",
+        "original_note": "Weak the /ðə/",
+        "editorial_review": "the before /m/ may be weak /ðə/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 32,
+        "example": "I've GOT‿a QUESTION.",
+        "original_note": "Linking: got‿a; weak a /ə/",
+        "editorial_review": "got-to-a consonant-vowel linking; unstressed article /ə/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 33,
+        "example": "I'm WORKING‿on a new FEATURE.",
+        "original_note": "Linking: working‿on",
+        "editorial_review": "Final /ŋ/ followed by vowel; retain /ŋ/, do not insert /ɡ/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 33,
+        "example": "There's a BUG‿in the APP.",
+        "original_note": "Linking: bug‿in",
+        "editorial_review": "bug-to-in linking /ɡ/; APP plausible focus.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 33,
+        "example": "I'll RUN the TESTS again.",
+        "original_note": "Contraction: I will",
+        "editorial_review": "I'll is I will; stress can vary by context.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 34,
+        "example": "The SERVER is RUNNING.",
+        "original_note": "Weak the /ðə/",
+        "editorial_review": "the before /s/ may be /ðə/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 34,
+        "example": "Is the NETWORK WORKING?",
+        "original_note": "Weak the /ðə/",
+        "editorial_review": "the before /n/ may be /ðə/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 34,
+        "example": "We NEED to CHECK the temperature.",
+        "original_note": "Weak to /tə/",
+        "editorial_review": "to before /tʃ/ may weaken to /tə/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 35,
+        "example": "Thank you for‿INVITING me.",
+        "original_note": "Linking r; weak for /fər/",
+        "editorial_review": "Non-rhotic UK linking /r/ before inviting: /fər/ if unstressed.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 35,
+        "example": "Could you TELL me about the ROLE?",
+        "original_note": "Weak the /ðə/",
+        "editorial_review": "the before /r/ may weaken to /ðə/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 35,
+        "example": "It was NICE to MEET you.",
+        "original_note": "Weak to /tə/",
+        "editorial_review": "to before /m/ may weaken to /tə/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 36,
+        "example": "I've GOT‿an apPOINTment at TEN.",
+        "original_note": "Linking: got‿an",
+        "editorial_review": "got-to-an linking /t/; apPOINTment shows lexical stress.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 36,
+        "example": "Could you SIGN‿in, PLEASE?",
+        "original_note": "Linking: sign‿in",
+        "editorial_review": "sign-to-in linking /n/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 36,
+        "example": "The LIFT is on your LEFT.",
+        "original_note": "Weak the /ðə/",
+        "editorial_review": "the before /l/ may be weak /ðə/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 37,
+        "example": "Fancy a CUP‿of TEA?",
+        "original_note": "Linking: cup‿of; weak of /əv/",
+        "editorial_review": "cup-to-of linking /p/; unstressed of /əv/ is plausible.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 37,
+        "example": "Is there‿any MILK LEFT?",
+        "original_note": "Linking r before any",
+        "editorial_review": "Non-rhotic linking /r/ before any.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 37,
+        "example": "Let's get BACK to WORK.",
+        "original_note": "Weak to /tə/",
+        "editorial_review": "to before /w/ may weaken to /tə/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 38,
+        "example": "Can‿I BORROW this BOOK?",
+        "original_note": "Weak can /kən/; linking",
+        "editorial_review": "can may weaken to /kən/; link /n/ to I.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 38,
+        "example": "When‿is‿it DUE BACK?",
+        "original_note": "Linking between words",
+        "editorial_review": "when-to-is and is-to-it link final consonants to following vowels.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 38,
+        "example": "I'd LIKE to reNEW this BOOK.",
+        "original_note": "Weak to /tə/",
+        "editorial_review": "to before /r/ may weaken; reNEW shows lexical stress.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 39,
+        "example": "Could you SAY that‿again?",
+        "original_note": "Linking: that‿again",
+        "editorial_review": "that-to-again linking /t/; no compulsory sound deletion.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 39,
+        "example": "What does this WORD MEAN?",
+        "original_note": "Weak does /dəz/ possible",
+        "editorial_review": "does can be weak /dəz/ in this question.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 39,
+        "example": "How do you SPELL‿it?",
+        "original_note": "Linking: spell‿it",
+        "editorial_review": "spell-to-it linking /l/.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 40,
+        "example": "Please WEAR your safety GOGGLES.",
+        "original_note": "Weak your /jə/",
+        "editorial_review": "your before /s/ may be /jə/ without linking r.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 40,
+        "example": "Where‿are the GLOVES?",
+        "original_note": "Linking r before are",
+        "editorial_review": "Non-rhotic linking /r/ before are.",
+        "status": "textually_supported_not_listened"
+      },
+      {
+        "scene": 40,
+        "example": "We NEED to CHECK the machine.",
+        "original_note": "Weak to /tə/",
+        "editorial_review": "to before /tʃ/ may weaken to /tə/.",
+        "status": "textually_supported_not_listened"
+      }
+    ]
+  },
+  "decision": "Retain exact existing printed and source bytes. Track four optional secondary-stress improvements for a separately versioned revision after full dictionary review; do not silently alter accepted files. Full-word evidence, compound stress, and listening remain open.",
+  "unavailable_direct_entries": [
+    "meeting room",
+    "job interview",
+    "warning sign"
+  ],
+  "limitations": "Some dictionary pages were inaccessible directly or returned no explicit UK IPA in search results; these were not counted as checked. Title components do not establish whole phrase stress. No remote binaries or physical print verified."
+}
