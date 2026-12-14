@@ -2,7 +2,7 @@
 
 Base main `48088488610e0aefdad63bc51d6d1bc6222553f2`. Scope EN-031–040 only. VIS-04 remains READY to resume; not DONE. No VIS-05, EDU-04 or audio task was started.
 
-## Current state — resume EN-034
+## Current state — resume EN-034 (2026-12-14)
 
 EN-031–033: three independent local photorealistic scenes, anchored JSON, actual one-page PDFs and three-page preview checked. Ten teaching drafts in Git, three measured anchor sets. Seven independent photos and full ten-page PDF pending. Remote binary and canonical counts unchanged. Resume EN-034, not VIS-05 or EDU-04.
 
@@ -40,3 +40,7 @@ EN-031 original photo, PDF and JSON were recovered unchanged; all three SHA-256 
 
 ## VIS-04 continuation — EN-033 local sample
 EN-033 Developer workspace generated as independent 1536×1024 RGB photo. All 20 anchors visually checked, final page rendered in Poppler and PyMuPDF, selected Cambridge entries checked and mouse mat secondary stress added. All 3 page geometry and 2x raster parity checks passed; all prior local photo/JSON/PDF hashes matched. Exact renderer source matched main, local reproduced checker blob differs from main. Two EN-034 attempts returned an incorrect lesson poster and a misleading completion graphic; both rejected. Local network still cannot resolve github.com; no new binary transfer method available. No claimed upload, physical print, or full-volume acceptance. Resume EN-034.
+
+## 2026-12-14 — Draft review and exact checker revalidation
+2026-12-14: EN-034–040 editorially reviewed (140 proposed vocabulary entries, 84 phrases, 42 sentences and 21 connected-speech examples; original sentences and phrases preserved and speech examples source-matched). Selected Cambridge UK entries checked; not exhaustive. Three off-spec labelled worksheet images rejected. EN-031–033 exact main checker recovered and Git blob verified; 0.15 pt geometry and all nine 1.7x/2x/3x single-vs-combined raster comparisons passed. Previous checker differed only in CLI argument declaration line grouping. Local checked visual pages remain 3/10; seven independent photos, complete ten-page PDF and binary import pending.
+Use [photo queue](../VIS-04-PHOTO-QUEUE.md) and [review evidence](../VIS-04-DRAFT-REVIEW.json). Keep existing three-page bundle. Do not repeat checker recovery. Generate one independent raw photo per remaining scene; reject educational overlays and keep draft outside canonical path until paired with verified photo. No VIS-05, EDU-04 or audio work started. No remote binary claimed.

@@ -37,13 +37,13 @@ Reported visual production: 30/60; generated companion PDF coverage: 30/60 (Volu
 | EN-031 | Office | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-032 | Meeting room | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-033 | Developer workspace | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
-| EN-034 | Server room | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
-| EN-035 | Job interview | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
-| EN-036 | Reception | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
-| EN-037 | Break room | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
-| EN-038 | Library | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
-| EN-039 | Classroom | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
-| EN-040 | Factory workshop | Planned | Planned | Pending | Teaching draft only; photo/anchors pending |
+| EN-034 | Server room | Planned | Planned | Pending | Editorially reviewed draft; photo/anchors pending |
+| EN-035 | Job interview | Planned | Planned | Pending | Editorially reviewed draft; photo/anchors pending |
+| EN-036 | Reception | Planned | Planned | Pending | Editorially reviewed draft; photo/anchors pending |
+| EN-037 | Break room | Planned | Planned | Pending | Editorially reviewed draft; photo/anchors pending |
+| EN-038 | Library | Planned | Planned | Pending | Editorially reviewed draft; photo/anchors pending |
+| EN-039 | Classroom | Planned | Planned | Pending | Editorially reviewed draft; photo/anchors pending |
+| EN-040 | Factory workshop | Planned | Planned | Pending | Editorially reviewed draft; photo/anchors pending |
 | EN-041 | Park | Planned | Planned | Pending | Not started |
 | EN-042 | Gym | Planned | Planned | Pending | Not started |
 | EN-043 | Swimming pool | Planned | Planned | Pending | Not started |
@@ -116,3 +116,5 @@ Eight EN-013–020 English-only companion drafts complete; 20/20 draft scenes EN
 ## VIS-04 — partial, resume same ID
 EN-031–033: three independent local photorealistic scenes, anchored JSON, actual one-page PDFs and three-page preview checked. Ten teaching drafts in Git, three measured anchor sets. Seven independent photos and full ten-page PDF pending. Remote binary and canonical counts unchanged. Resume EN-034, not VIS-05 or EDU-04.
 EN-031 and EN-032 local originals reverified by SHA-256. EN-033 source matches actual render input; geometry at 0.15 pt, text extraction, embedded fonts, visual review and merged 2x pixel parity passed. See [handoff](docs/handoffs/VIS-04.md), [EN-032 QA](docs/VIS-04-EN-032-QA.json) and [EN-033 QA](docs/VIS-04-EN-033-QA.json). Reported historical visuals 30/60, remote canonical visual sources 3/60, companion PDFs 30/60 and accepted audio 0/300 unchanged. Independent comprehensive dictionary/physical QA pending.
+
+2026-12-14: EN-034–040 editorially reviewed (140 proposed vocabulary entries, 84 phrases, 42 sentences and 21 connected-speech examples; original sentences and phrases preserved and speech examples source-matched). Selected Cambridge UK entries checked; not exhaustive. Three off-spec labelled worksheet images rejected. EN-031–033 exact main checker recovered and Git blob verified; 0.15 pt geometry and all nine 1.7x/2x/3x single-vs-combined raster comparisons passed. Previous checker differed only in CLI argument declaration line grouping. Local checked visual pages remain 3/10; seven independent photos, complete ten-page PDF and binary import pending. See [review evidence](docs/VIS-04-DRAFT-REVIEW.json) and [photo queue](docs/VIS-04-PHOTO-QUEUE.md).

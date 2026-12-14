@@ -86,3 +86,8 @@
 - Generated and digitally reviewed EN-033 independent scene photo, anchored source, and actual A4 page; preserved EN-031–032 unchanged.
 - Checked selected Cambridge UK IPA and added mouse mat secondary stress. Three-page preview passed 0.15 pt geometry and exact 2x raster comparisons.
 - Recorded local binary hashes and synchronized stale progress/handoff summaries. VIS-04 remains partial; seven photos and durable binary delivery pending.
+
+## 2026-12-14 — VIS-04 draft and checker review
+- Reviewed seven remaining teaching drafts; corrected selected word/IPA and linking/stress details; all 42 sentences and 84 phrases preserved.
+- Recovered exact main checker and passed geometry and nine raster comparisons for EN-031–033.
+- Added photo queue and review evidence. Three off-spec worksheets rejected. No new binary, page, or final volume; VIS-04 remains open.

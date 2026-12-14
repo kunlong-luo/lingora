@@ -47,3 +47,6 @@ Actual A4 page generated using unchanged renderer, exact renderer source blob ch
 
 ## VIS-04 EN-033 sample
 Actual local EN-033 page uses exact main renderer blob `f4008e395848b96f9f31af1b347000f1b42fd64b`. Initial PyMuPDF 2x and final Poppler 144 DPI render inspected; all teaching text extracted, two Noto Sans fonts embedded, local reproduced coordinate checks passed at 0.15 pt. Three-page preview exact 2x RGB parity with each single page. The local checker blob differs from main; recorded as reproduced coordinate check, not exact checker source parity. No full-volume, exhaustive dictionary or physical acceptance. See [QA](VIS-04-EN-033-QA.json).
+
+## 2026-12-14 — Exact checker revalidation EN-031–033
+Recovered `scripts/check_layout.py` via GitHub base64; local Git blob `c71bf59c06b77580440e9b085855263752737d44` matches main. Previous `23f5171fde095aa58e5c89b3d9f895377e8121b3` differed only in CLI argument declaration line grouping. Exact checker ran on the three-page preview and each single page at 0.15 pt; all passed. Single-vs-combined page comparison at 1.7x, 2x, 3x passed all nine RGB raster checks. No template changes or new page/physical acceptance. See [review evidence](VIS-04-DRAFT-REVIEW.json).

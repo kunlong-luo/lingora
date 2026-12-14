@@ -90,3 +90,6 @@ Ten Volume 04 draft records under `volumes/volume-04-work-and-study/drafts/`: EN
 VIS-04 continuation: EN-032 anchored source draft stored in Git, exact local render-input blob `5b96315a9e7724deda070edd4fe1c8baefe4d3e9`. Original generated photo, single-page PDF and two-page preview exact hashes recorded in [QA](VIS-04-EN-032-QA.json); local only. EN-031 original hashes reverified. No new durable binary or canonical source count.
 
 VIS-04 continuation: EN-033 anchored draft stored in Git; exact local render-input blob `3bf69101f7d652bf8da319e11cd4cb3d0a532706`. See [EN-033 QA](VIS-04-EN-033-QA.json) for exact local photo, PDF, JSON, preview byte sizes and hashes. EN-031–032 original hashes reverified; new three-page preview passed pixel parity. No new durable binary or canonical source count.
+
+## VIS-04 draft review — 2026-12-14
+Seven revised draft JSON records EN-034–040; previous blobs and count checks in [review](VIS-04-DRAFT-REVIEW.json). These are prospective vocabulary and reviewed teaching text, not canonical visual sources. No new durable binary or local sample count. Exact checker blob verified, previous three sample pages unchanged.

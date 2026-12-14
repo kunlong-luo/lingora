@@ -3,8 +3,8 @@
   "title": "Job interview",
   "ipa": "/ˈdʒɒb ˌɪntəvjuː/",
   "volume": "WORK & STUDY",
-  "status": "proposed teaching text only; photo and coordinates pending",
-  "photo_brief": "Professional in-person interview, two adults across a table with application documents and visible office objects. Natural posture, no readable personal information.",
+  "status": "editorially reviewed teaching draft; selected dictionary checks; independent photo and measured anchors pending",
+  "photo_brief": "Single landscape photograph of a professional interview with two adults across a table, fictional CV, notebook, laptop, pen, folder, glass, bottle, clothing and room fittings.",
   "vocabulary": [
     [
       "interviewer",
@@ -122,8 +122,8 @@
   ],
   "cs": [
     [
-      "Thank you for INVITING me.",
-      "Weak for /fər/ before vowel"
+      "Thank you for‿INVITING me.",
+      "Linking r; weak for /fər/"
     ],
     [
       "Could you TELL me about the ROLE?",
@@ -139,5 +139,5 @@
     "What is on the table?",
     "How would you introduce yourself?"
   ],
-  "challenge": "Introduce yourself for a job."
+  "challenge": "Introduce yourself at an interview."
 }

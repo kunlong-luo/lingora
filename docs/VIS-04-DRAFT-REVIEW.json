@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-14",
+  "scope": "VIS-04 only",
+  "base_main": "8d531aebc3d55e7598005ad180b1047e7d8f958b",
+  "reviewed_scenes": 7,
+  "totals": {
+    "vocabulary": 140,
+    "phrases": 84,
+    "sentences": 42,
+    "adjective_pairs": 21,
+    "preposition_phrases": 28,
+    "connected_speech_examples": 21,
+    "questions": 21
+  },
+  "source_sentences_unchanged": 42,
+  "source_phrases_unchanged": 84,
+  "connected_speech_source_match": 21,
+  "selected_dictionary_urls": [
+    "https://dictionary.cambridge.org/pronunciation/english/network",
+    "https://dictionary.cambridge.org/pronunciation/english/switch",
+    "https://dictionary.cambridge.org/pronunciation/english/patch",
+    "https://dictionary.cambridge.org/pronunciation/english/interviewer",
+    "https://dictionary.cambridge.org/pronunciation/english/candidate",
+    "https://dictionary.cambridge.org/pronunciation/english/receptionist",
+    "https://dictionary.cambridge.org/pronunciation/english/reception",
+    "https://dictionary.cambridge.org/pronunciation/english/brochure",
+    "https://dictionary.cambridge.org/pronunciation/english/teabag",
+    "https://dictionary.cambridge.org/pronunciation/english/tea-towel",
+    "https://dictionary.cambridge.org/pronunciation/english/library",
+    "https://dictionary.cambridge.org/pronunciation/english/librarian",
+    "https://dictionary.cambridge.org/pronunciation/english/rubber",
+    "https://dictionary.cambridge.org/pronunciation/english/does",
+    "https://dictionary.cambridge.org/pronunciation/english/ear-defenders",
+    "https://dictionary.cambridge.org/pronunciation/english/tape-measure",
+    "https://dictionary.cambridge.org/pronunciation/english/first-aid-kit",
+    "https://dictionary.cambridge.org/pronunciation/english/your"
+  ],
+  "dictionary_limits": "Selected UK entries/components; not exhaustive. No direct compound verification claimed for patch panel, network switch or washing-up liquid. No listening review.",
+  "actual_checker": {
+    "remote_git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+    "recovered_local_git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+    "previous_local_blob": "23f5171fde095aa58e5c89b3d9f895377e8121b3",
+    "difference": "CLI argument declaration line grouping only",
+    "geometry_tolerance_pt": 0.15,
+    "combined_page_count": 3,
+    "geometry": "pass",
+    "raster_parity": {
+      "scales": [
+        1.7,
+        2,
+        3
+      ],
+      "scenes": [
+        "EN-031",
+        "EN-032",
+        "EN-033"
+      ],
+      "result": "all nine comparisons pass"
+    },
+    "template_changed": false
+  },
+  "records": [
+    {
+      "scene": "EN-034",
+      "title": "Server room",
+      "previous_blob": "57e83139d2067b9a61e24e2514af0e7adcb2458e",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3
+      },
+      "changes": [
+        "vocabulary"
+      ],
+      "photo_review": "Distinguish ceiling light from indicator light; verify switch versus patch panel, fan, socket and lock. If no green LED is visible, revise the related sentence.",
+      "brief": "Single landscape photograph of a data-centre aisle with rack fronts, distinct network equipment, green LEDs, console, maintenance trolley, overhead lights, access hardware and floor tiles.",
+      "source_sentences_unchanged": true,
+      "source_phrases_unchanged": true,
+      "connected_speech_source_match": "pass",
+      "photo_status": "missing",
+      "render_status": "not rendered"
+    },
+    {
+      "scene": "EN-035",
+      "title": "Job interview",
+      "previous_blob": "d9e441c35a33c4c2342a1bf75ac06e46d840930e",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3
+      },
+      "changes": [
+        "cs",
+        "challenge"
+      ],
+      "photo_review": "Identify interviewer and candidate from scene context; verify CV, badge and watch visually.",
+      "brief": "Single landscape photograph of a professional interview with two adults across a table, fictional CV, notebook, laptop, pen, folder, glass, bottle, clothing and room fittings.",
+      "source_sentences_unchanged": true,
+      "source_phrases_unchanged": true,
+      "connected_speech_source_match": "pass",
+      "photo_status": "missing",
+      "render_status": "not rendered"
+    },
+    {
+      "scene": "EN-036",
+      "title": "Reception",
+      "previous_blob": "c3e4c4945fc28205fb862aaeba46f630bf12ade5",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3
+      },
+      "changes": [
+        "cs"
+      ],
+      "photo_review": "Verify lift, badge, sign-in sheet and the distinction between brochure and magazine.",
+      "brief": "Single landscape photograph of a business reception with receptionist, visitor, check-in counter, visitor badge, sign-in sheet, seating, lift, brochures and magazines. No personal information.",
+      "source_sentences_unchanged": true,
+      "source_phrases_unchanged": true,
+      "connected_speech_source_match": "pass",
+      "photo_status": "missing",
+      "render_status": "not rendered"
+    },
+    {
+      "scene": "EN-037",
+      "title": "Break room",
+      "previous_blob": "686a8ed45d4dd8a36c478f630dbae912f3ebfe4d",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3
+      },
+      "changes": [],
+      "photo_review": "Check the teabag, lunchbox, washing-up liquid and mug are distinct and visible.",
+      "brief": "Single landscape photograph of a staff kitchenette with kettle, microwave, fridge, sink, tap, worktop, utensils, teabag, lunchbox, washing-up liquid, tea towel and seating.",
+      "source_sentences_unchanged": true,
+      "source_phrases_unchanged": true,
+      "connected_speech_source_match": "pass",
+      "photo_status": "missing",
+      "render_status": "not rendered"
+    },
+    {
+      "scene": "EN-038",
+      "title": "Library",
+      "previous_blob": "fcdec5a3e26b09d5eeb7f3e34c849b7b3796bec1",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3
+      },
+      "changes": [],
+      "photo_review": "Verify card, scanner, bookmark and publications; do not infer dictionary from a generic book.",
+      "brief": "Single landscape photograph of a library with librarian, shelves, reading desk, lending counter, library card, barcode scanner, trolley, books, stationery, dictionary and periodicals.",
+      "source_sentences_unchanged": true,
+      "source_phrases_unchanged": true,
+      "connected_speech_source_match": "pass",
+      "photo_status": "missing",
+      "render_status": "not rendered"
+    },
+    {
+      "scene": "EN-039",
+      "title": "Classroom",
+      "previous_blob": "c5d1fcf9997cfae558bd12cd141e5526a3dd7eb7",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3
+      },
+      "changes": [
+        "vocabulary"
+      ],
+      "photo_review": "Use UK rubber for a pencil eraser, not a board eraser; verify school bag and stationery.",
+      "brief": "Single landscape photograph of an adult English classroom with teacher, students, whiteboard, marker, projector, desks, textbooks, pencil rubber, ruler and pencil case.",
+      "source_sentences_unchanged": true,
+      "source_phrases_unchanged": true,
+      "connected_speech_source_match": "pass",
+      "photo_status": "missing",
+      "render_status": "not rendered"
+    },
+    {
+      "scene": "EN-040",
+      "title": "Factory workshop",
+      "previous_blob": "37dbb45ac903f948d9e38be809ed006b76b7b24b",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3
+      },
+      "changes": [
+        "vocabulary"
+      ],
+      "photo_review": "Verify spanner versus pliers, vice, protective equipment, first aid kit and emergency stop; no unsafe action.",
+      "brief": "Single landscape photograph of a safe light-industrial workshop with inactive machine, workbench, vice, distinct hand tools, PPE, trolley, warning sign and first aid kit.",
+      "source_sentences_unchanged": true,
+      "source_phrases_unchanged": true,
+      "connected_speech_source_match": "pass",
+      "photo_status": "missing",
+      "render_status": "not rendered"
+    }
+  ],
+  "blocked": "Three generation attempts returned labelled worksheets, including EN-035 request returning EN-034. All rejected. DNS lookup of github.com still failed. No binary upload.",
+  "counts_unchanged": {
+    "local_checked_visual_pages": 3,
+    "volume04_drafts": 10,
+    "volume04_canonical_sources": 0,
+    "volume04_remote_photos": 0,
+    "volume04_remote_visual_pdf": 0
+  }
+}
