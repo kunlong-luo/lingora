@@ -50,3 +50,5 @@ VIS-04 latest continuation: four local checked sample pages EN-031–034; resume
 VIS-04 latest: five local digitally checked samples EN-031–035; resume EN-036 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Keep exact renderer/checker and originals. Do not advance task ID or claim remote binary delivery until verified.
 
 VIS-04 latest: six local digitally checked samples EN-031–036; resume EN-037 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Preserve originals and exact renderer/checker. Do not advance task ID or claim binary delivery until verified.
+
+VIS-04 latest: seven local digitally checked samples EN-031–037; resume EN-038 using [photo queue](docs/VIS-04-PHOTO-QUEUE.md). Preserve originals and exact renderer/checker. Do not advance task ID or claim binary delivery until verified.

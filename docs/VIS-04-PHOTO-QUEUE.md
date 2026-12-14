@@ -1,6 +1,6 @@
 # VIS-04 photo production queue — 2026-12-14
 
-EN-031–036 local checked; EN-037–040 reviewed drafts only. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
+EN-031–037 local checked; EN-038–040 reviewed drafts only. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
 
 ## EN-034 — Server room (local sample checked)
 
@@ -26,13 +26,13 @@ Photo verification: Verify lift, badge, sign-in sheet and the distinction betwee
 
 [Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-036.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-036-QA.json).
 
-## EN-037 — Break room
+## EN-037 — Break room (local sample checked)
 
 Single landscape photograph of a staff kitchenette with kettle, microwave, fridge, sink, tap, worktop, utensils, teabag, lunchbox, washing-up liquid, tea towel and seating.
 
 Photo verification: Check the teabag, lunchbox, washing-up liquid and mug are distinct and visible.
 
-[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-037.json); photo and anchors pending.
+[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-037.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-037-QA.json).
 
 ## EN-038 — Library
 

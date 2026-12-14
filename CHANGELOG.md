@@ -106,3 +106,8 @@
 - Generated and digitally checked EN-036 independent photo, anchored source and actual A4 page; adapted two vocabulary entries to visible items.
 - Exact renderer/checker and six-page preview passed preflight and 18 raster comparisons; previous originals unchanged.
 - Recorded asset hashes and task handoff. Four images and binary delivery remain open.
+
+## 2026-12-14 — VIS-04 Break room sample
+- Generated and digitally checked EN-037 independent photo, anchored source and actual A4 page; adapted one vocabulary entry to visible items.
+- Exact renderer/checker and seven-page preview passed preflight and 21 raster comparisons; previous originals unchanged.
+- Recorded asset hashes and task handoff. Three images and binary delivery remain open.

@@ -50,3 +50,5 @@ VIS-04 latest: EN-031–034 local checked samples, ten teaching drafts; six inde
 VIS-04 latest: EN-031–035 local checked samples, ten teaching drafts; five independent photos, complete PDF and durable binary import pending. Resume EN-036; see [handoff](docs/handoffs/VIS-04.md).
 
 VIS-04 latest: EN-031–036 local checked samples, ten teaching drafts; four independent photos, complete PDF and durable binary import pending. Resume EN-037; see [handoff](docs/handoffs/VIS-04.md).
+
+VIS-04 latest: EN-031–037 local checked samples, ten teaching drafts; three independent photos, complete PDF and durable binary import pending. Resume EN-038; see [handoff](docs/handoffs/VIS-04.md).

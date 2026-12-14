@@ -102,3 +102,6 @@ Anchored draft in Git, exact local render-input blob `a32dabadeee75b6de48420843a
 
 ## VIS-04 EN-036 local sample
 Anchored draft in Git, exact local render-input blob `bc2ab414965d4637a8bc5dbb9f8a08d9ca05daaa`. Local original photo, JSON, PDF, raster and six-page preview hashes in [QA](VIS-04-EN-036-QA.json). Fifteen prior core assets verified by SHA-256; no new durable binary or canonical source count.
+
+## VIS-04 EN-037 local sample
+Anchored draft in Git, exact local render-input blob `e98dac8f86946b3906e5cf1d0c37e9c03be71046`. Local photo, JSON, PDF, raster and seven-page preview hashes in [QA](VIS-04-EN-037-QA.json). Eighteen prior core assets verified by SHA-256; no new durable binary or canonical source count.

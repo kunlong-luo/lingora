@@ -2,89 +2,249 @@
   "n": 37,
   "title": "Break room",
   "ipa": "/ˈbreɪk ruːm/",
-  "volume": "WORK & STUDY",
-  "status": "editorially reviewed teaching draft; selected dictionary checks; independent photo and measured anchors pending",
-  "photo_brief": "Single landscape photograph of a staff kitchenette with kettle, microwave, fridge, sink, tap, worktop, utensils, teabag, lunchbox, washing-up liquid, tea towel and seating.",
-  "vocabulary": [
-    [
-      "kettle",
-      "/ˈketəl/"
-    ],
-    [
-      "microwave",
-      "/ˈmaɪkrəweɪv/"
-    ],
+  "photo": "EN-037.png",
+  "labels": [
     [
       "fridge",
-      "/frɪdʒ/"
-    ],
-    [
-      "sink",
-      "/sɪŋk/"
-    ],
-    [
-      "tap",
-      "/tæp/"
+      "/frɪdʒ/",
+      [
+        405,
+        350
+      ],
+      [
+        300,
+        140
+      ]
     ],
     [
       "cupboard",
-      "/ˈkʌbəd/"
+      "/ˈkʌbəd/",
+      [
+        990,
+        150
+      ],
+      [
+        920,
+        50
+      ]
     ],
     [
-      "worktop",
-      "/ˈwɜːktɒp/"
+      "microwave",
+      "/ˈmaɪkrəweɪv/",
+      [
+        758,
+        395
+      ],
+      [
+        610,
+        260
+      ]
     ],
     [
-      "mug",
-      "/mʌɡ/"
+      "kettle",
+      "/ˈketəl/",
+      [
+        912,
+        402
+      ],
+      [
+        875,
+        260
+      ]
     ],
     [
-      "teabag",
-      "/ˈtiːbæɡ/"
-    ],
-    [
-      "spoon",
-      "/spuːn/"
-    ],
-    [
-      "plate",
-      "/pleɪt/"
-    ],
-    [
-      "bowl",
-      "/bəʊl/"
-    ],
-    [
-      "lunchbox",
-      "/ˈlʌntʃbɒks/"
-    ],
-    [
-      "water bottle",
-      "/ˈwɔːtə ˌbɒtəl/"
-    ],
-    [
-      "table",
-      "/ˈteɪbəl/"
-    ],
-    [
-      "chair",
-      "/tʃeə/"
-    ],
-    [
-      "bin",
-      "/bɪn/"
-    ],
-    [
-      "toaster",
-      "/ˈtəʊstə/"
+      "sink",
+      "/sɪŋk/",
+      [
+        1155,
+        462
+      ],
+      [
+        1090,
+        350
+      ]
     ],
     [
       "washing-up liquid",
-      "/ˌwɒʃɪŋ ˈʌp ˌlɪkwɪd/"
+      "/ˌwɒʃɪŋ ˈʌp ˌlɪkwɪd/",
+      [
+        1333,
+        421
+      ],
+      [
+        1220,
+        255
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        186,
+        559
+      ],
+      [
+        25,
+        440
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        650,
+        606
+      ],
+      [
+        460,
+        525
+      ]
+    ],
+    [
+      "lunchbox",
+      "/ˈlʌntʃbɒks/",
+      [
+        712,
+        720
+      ],
+      [
+        610,
+        630
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        931,
+        634
+      ],
+      [
+        800,
+        490
+      ]
+    ],
+    [
+      "mug",
+      "/mʌɡ/",
+      [
+        460,
+        810
+      ],
+      [
+        320,
+        690
+      ]
+    ],
+    [
+      "bin",
+      "/bɪn/",
+      [
+        1380,
+        720
+      ],
+      [
+        1350,
+        510
+      ]
+    ],
+    [
+      "table",
+      "/ˈteɪbəl/",
+      [
+        310,
+        900
+      ],
+      [
+        155,
+        930
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "tap",
+      "/tæp/",
+      [
+        1250,
+        333
+      ],
+      [
+        1300,
+        350
+      ]
+    ],
+    [
+      "worktop",
+      "/ˈwɜːktɒp/",
+      [
+        638,
+        466
+      ],
+      [
+        600,
+        440
+      ]
+    ],
+    [
+      "toaster",
+      "/ˈtəʊstə/",
+      [
+        1028,
+        415
+      ],
+      [
+        1025,
+        310
+      ]
     ],
     [
       "tea towel",
-      "/ˈtiː ˌtaʊəl/"
+      "/ˈtiː ˌtaʊəl/",
+      [
+        1120,
+        567
+      ],
+      [
+        1190,
+        560
+      ]
+    ],
+    [
+      "spoon",
+      "/spuːn/",
+      [
+        615,
+        906
+      ],
+      [
+        550,
+        960
+      ]
+    ],
+    [
+      "plate",
+      "/pleɪt/",
+      [
+        820,
+        845
+      ],
+      [
+        810,
+        925
+      ]
+    ],
+    [
+      "bowl",
+      "/bəʊl/",
+      [
+        1040,
+        809
+      ],
+      [
+        1120,
+        880
+      ]
     ]
   ],
   "phrases": [
@@ -139,5 +299,6 @@
     "Where is the kettle?",
     "What do you do on a break?"
   ],
-  "challenge": "Describe your lunch break."
+  "challenge": "Describe your lunch break.",
+  "volume": "WORK & STUDY"
 }

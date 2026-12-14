@@ -1,0 +1,73 @@
+{
+  "scene": "EN-037",
+  "status": "local digital sample; remote binary and full volume pending",
+  "photo_provenance": "Independent AI-generated photorealistic break room; no educational overlays",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields present; no replacement character",
+  "embedded_fonts": [
+    [
+      "AAAAAA+NotoSans-Bold",
+      19280
+    ],
+    [
+      "AAAAAA+NotoSans-Regular",
+      21984
+    ]
+  ],
+  "renderer_git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+  "checker_git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+  "prior_assets": "All 18 prior core source/photo/PDF SHA-256 values matched",
+  "combined_preview": "7 pages; exact checker geometry passed; 21 single-to-combined RGB comparisons at 1.7x, 2x, 3x passed",
+  "visual_review": "Final Poppler 144 DPI inspected; 20 visible anchors checked; no visible clipping or overlap. Teabag replaced by plant because teabag itself is concealed inside mug; all 12 phrases and six sentences retained.",
+  "language": "Editorial review; prior selected dictionary checks retained; exhaustive independent dictionary and listening review pending",
+  "physical_print": "not tested",
+  "assets": {
+    "photos/EN-037.png": {
+      "bytes": 2454037,
+      "sha256": "4664737cf1f648efb0e3f19b83dfd0e9fc0b886b4b206c261a8daf2edaf4f408",
+      "git_blob": "69a9e326f65c243eb61a59a6f9e4ff271eed7aeb"
+    },
+    "scenes/EN-037.json": {
+      "bytes": 3929,
+      "sha256": "cb6a98670733d315663089be81564fd7aa145fc5b7559b2b84d8a1c3e1db7e20",
+      "git_blob": "e98dac8f86946b3906e5cf1d0c37e9c03be71046"
+    },
+    "render/EN-037.pdf": {
+      "bytes": 4595795,
+      "sha256": "6124b3a7c1554370c01904ac4969cb7d4f77da9c9a829c63d87e450c25376ad8",
+      "git_blob": "80d4529d83e2380c541a65c475232b8ff9664034"
+    },
+    "render/EN-037.png": {
+      "bytes": 1872011,
+      "sha256": "e1f6ae48b8f0df569657324f4b5750a8c6a2596751cac7611f361ad41ed47ef7",
+      "git_blob": "821dc8361bbac52aaac1cb667f09bd34023f6799"
+    },
+    "render/EN-037-poppler.png": {
+      "bytes": 1359223,
+      "sha256": "94a31a694a304affcbfd00943f1b832943f8c550da0aace297c7bc5b42b409dc",
+      "git_blob": "ee1a7278e47c608e1b6f311e3f073a95744efb0b"
+    },
+    "Lingora_Volume-04_EN-031-037_Preview_A4.pdf": {
+      "bytes": 31088580,
+      "sha256": "2724a5e5ff4adb9468d5c6f2c741e04ffa6a21963db6fe241e88eb8118d5551c",
+      "git_blob": "af62c36a835fde65361f2d0c895d42c4cf5a1da3"
+    }
+  }
+}
