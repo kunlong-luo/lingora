@@ -2,89 +2,249 @@
   "n": 36,
   "title": "Reception",
   "ipa": "/rɪˈsepʃən/",
-  "volume": "WORK & STUDY",
-  "status": "editorially reviewed teaching draft; selected dictionary checks; independent photo and measured anchors pending",
-  "photo_brief": "Single landscape photograph of a business reception with receptionist, visitor, check-in counter, visitor badge, sign-in sheet, seating, lift, brochures and magazines. No personal information.",
-  "vocabulary": [
+  "photo": "EN-036.png",
+  "labels": [
     [
-      "receptionist",
-      "/rɪˈsepʃənɪst/"
-    ],
-    [
-      "visitor",
-      "/ˈvɪzɪtə/"
-    ],
-    [
-      "reception desk",
-      "/rɪˈsepʃən desk/"
-    ],
-    [
-      "computer",
-      "/kəmˈpjuːtə/"
-    ],
-    [
-      "telephone",
-      "/ˈtelɪfəʊn/"
-    ],
-    [
-      "keyboard",
-      "/ˈkiːbɔːd/"
-    ],
-    [
-      "visitor badge",
-      "/ˈvɪzɪtə bædʒ/"
-    ],
-    [
-      "sign-in sheet",
-      "/ˈsaɪn ɪn ʃiːt/"
-    ],
-    [
-      "pen",
-      "/pen/"
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        150,
+        240
+      ],
+      [
+        25,
+        115
+      ]
     ],
     [
       "sofa",
-      "/ˈsəʊfə/"
+      "/ˈsəʊfə/",
+      [
+        210,
+        515
+      ],
+      [
+        15,
+        335
+      ]
     ],
     [
       "armchair",
-      "/ˈɑːmtʃeə/"
+      "/ˈɑːmtʃeə/",
+      [
+        95,
+        665
+      ],
+      [
+        25,
+        745
+      ]
     ],
     [
       "coffee table",
-      "/ˈkɒfi ˌteɪbəl/"
+      "/ˈkɒfi ˌteɪbəl/",
+      [
+        282,
+        575
+      ],
+      [
+        185,
+        620
+      ]
     ],
     [
-      "plant",
-      "/plɑːnt/"
+      "visitor",
+      "/ˈvɪzɪtə/",
+      [
+        440,
+        310
+      ],
+      [
+        310,
+        220
+      ]
     ],
     [
-      "clock",
-      "/klɒk/"
+      "receptionist",
+      "/rɪˈsepʃənɪst/",
+      [
+        1400,
+        325
+      ],
+      [
+        1200,
+        185
+      ]
     ],
     [
       "lift",
-      "/lɪft/"
+      "/lɪft/",
+      [
+        850,
+        255
+      ],
+      [
+        760,
+        65
+      ]
     ],
     [
       "door",
-      "/dɔː/"
+      "/dɔː/",
+      [
+        1135,
+        220
+      ],
+      [
+        1035,
+        90
+      ]
     ],
     [
-      "floor",
-      "/flɔː/"
+      "clock",
+      "/klɒk/",
+      [
+        1302,
+        100
+      ],
+      [
+        1415,
+        20
+      ]
     ],
     [
-      "brochure",
-      "/ˈbrəʊʃə/"
+      "monitor",
+      "/ˈmɒnɪtə/",
+      [
+        1095,
+        480
+      ],
+      [
+        960,
+        510
+      ]
     ],
     [
-      "magazine",
-      "/ˌmæɡəˈziːn/"
+      "plant",
+      "/plɑːnt/",
+      [
+        1000,
+        350
+      ],
+      [
+        945,
+        220
+      ]
+    ],
+    [
+      "reception desk",
+      "/rɪˈsepʃən desk/",
+      [
+        1320,
+        900
+      ],
+      [
+        1150,
+        945
+      ]
     ],
     [
       "bag",
-      "/bæɡ/"
+      "/bæɡ/",
+      [
+        510,
+        865
+      ],
+      [
+        240,
+        925
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "telephone",
+      "/ˈtelɪfəʊn/",
+      [
+        1210,
+        565
+      ],
+      [
+        1170,
+        500
+      ]
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/",
+      [
+        1158,
+        675
+      ],
+      [
+        1210,
+        650
+      ]
+    ],
+    [
+      "visitor badge",
+      "/ˈvɪzɪtə bædʒ/",
+      [
+        1040,
+        825
+      ],
+      [
+        1125,
+        865
+      ]
+    ],
+    [
+      "sign-in sheet",
+      "/ˈsaɪn ɪn ʃiːt/",
+      [
+        930,
+        727
+      ],
+      [
+        930,
+        790
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        814,
+        627
+      ],
+      [
+        780,
+        600
+      ]
+    ],
+    [
+      "floor",
+      "/flɔː/",
+      [
+        160,
+        930
+      ],
+      [
+        95,
+        880
+      ]
+    ],
+    [
+      "brochure",
+      "/ˈbrəʊʃə/",
+      [
+        895,
+        457
+      ],
+      [
+        850,
+        390
+      ]
     ]
   ],
   "phrases": [
@@ -139,5 +299,6 @@
     "Where is the lift?",
     "What do you say on arrival?"
   ],
-  "challenge": "Check in as a visitor."
+  "challenge": "Check in as a visitor.",
+  "volume": "WORK & STUDY"
 }

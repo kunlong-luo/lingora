@@ -1,6 +1,6 @@
 # VIS-04 photo production queue — 2026-12-14
 
-EN-031–035 local checked; EN-036–040 reviewed drafts only. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
+EN-031–036 local checked; EN-037–040 reviewed drafts only. Request one independent photorealistic 1536 × 1024 RGB image per scene, not a page, collage or infographic. No educational title, callouts, IPA, translations, logos, decorative frames or fabricated progress. Reject overlays before rendering. After two wrong outputs for one scene, stop identical retries. Remaining scenes may be produced out of order within VIS-04, but final PDF sequence is EN-031–040.
 
 ## EN-034 — Server room (local sample checked)
 
@@ -18,13 +18,13 @@ Photo verification: Identify interviewer and candidate from scene context; verif
 
 [Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-035.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-035-QA.json).
 
-## EN-036 — Reception
+## EN-036 — Reception (local sample checked)
 
 Single landscape photograph of a business reception with receptionist, visitor, check-in counter, visitor badge, sign-in sheet, seating, lift, brochures and magazines. No personal information.
 
 Photo verification: Verify lift, badge, sign-in sheet and the distinction between brochure and magazine.
 
-[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-036.json); photo and anchors pending.
+[Reviewed draft](../volumes/volume-04-work-and-study/drafts/EN-036.json); local photo and anchors checked; remote binary pending. See [QA](VIS-04-EN-036-QA.json).
 
 ## EN-037 — Break room
 

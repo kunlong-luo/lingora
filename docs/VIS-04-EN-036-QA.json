@@ -1,0 +1,73 @@
+{
+  "scene": "EN-036",
+  "status": "local digital sample; remote binary and full volume pending",
+  "photo_provenance": "Independent AI-generated photorealistic reception scene; no educational overlays",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "sent": 6,
+    "adj": 3,
+    "prep": 4,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields present; no replacement character",
+  "embedded_fonts": [
+    [
+      "AAAAAA+NotoSans-Bold",
+      19280
+    ],
+    [
+      "AAAAAA+NotoSans-Regular",
+      21712
+    ]
+  ],
+  "renderer_git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+  "checker_git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+  "prior_assets": "15 core source/photo/PDF SHA-256 values matched prior manifests",
+  "combined_preview": "6 pages; exact checker passed geometry and 18 single-to-combined RGB raster comparisons at 1.7x, 2x, 3x",
+  "visual_review": "Final Poppler 144 DPI inspected, all 20 object anchors checked, no visible clipping or overlap. Replaced proposed computer with monitor and magazine with window to match clearly visible objects. All original 12 phrases and six sentences preserved.",
+  "language": "editorial check; prior selected dictionary review retained; no exhaustive independent dictionary or listening QA",
+  "physical_print": "not tested",
+  "assets": {
+    "photos/EN-036.png": {
+      "bytes": 2390912,
+      "sha256": "9a75d103a5a75e799d043b01f23bce20b84f2445d807c2ee74198f7dcb080eea",
+      "git_blob": "64ec4ce8987e802433ec1d6094510a0dbc0c9779"
+    },
+    "scenes/EN-036.json": {
+      "bytes": 3964,
+      "sha256": "9c39235406edc5d3cddcb986aab87ea98c134fb5dfdcf2f46884498aa6380df9",
+      "git_blob": "bc2ab414965d4637a8bc5dbb9f8a08d9ca05daaa"
+    },
+    "render/EN-036.pdf": {
+      "bytes": 4601180,
+      "sha256": "61ce869162f5c5786e3419870583816ec0db428c91af20e829fa8c1fd2360e8d",
+      "git_blob": "0884c91b8fc988271cdffc2cc2d71e761989401c"
+    },
+    "render/EN-036.png": {
+      "bytes": 1912288,
+      "sha256": "1445d3ac6a8bf9e0648e867fd5393eb274b5df2ffd48c3e6b1dece514f38b2c6",
+      "git_blob": "2ea91f602755d6d42bb6626e590530ead819e7fb"
+    },
+    "render/EN-036-poppler.png": {
+      "bytes": 1371334,
+      "sha256": "dd261e5f0d16ee9d34ac5339dd4bcb2ccc8406a9525219c9899410a97ce991a9",
+      "git_blob": "f8801311d2dd45a3a4f4d0acb8774a4a6bf08c53"
+    },
+    "Lingora_Volume-04_EN-031-036_Preview_A4.pdf": {
+      "bytes": 26439133,
+      "sha256": "c92694258dd7fb06bb98c70f50566e71b5d39a69d2f734d1619b63968b96fefa",
+      "git_blob": "f4462b7aae216765b93383b39dbf237e8218f107"
+    }
+  }
+}

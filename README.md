@@ -48,3 +48,5 @@ VIS-04 (2026-12-14): seven remaining scene drafts editorially reviewed; exact re
 VIS-04 latest: EN-031–034 local checked samples, ten teaching drafts; six independent photos, complete PDF and durable binary import pending. Resume EN-035; see [handoff](docs/handoffs/VIS-04.md).
 
 VIS-04 latest: EN-031–035 local checked samples, ten teaching drafts; five independent photos, complete PDF and durable binary import pending. Resume EN-036; see [handoff](docs/handoffs/VIS-04.md).
+
+VIS-04 latest: EN-031–036 local checked samples, ten teaching drafts; four independent photos, complete PDF and durable binary import pending. Resume EN-037; see [handoff](docs/handoffs/VIS-04.md).

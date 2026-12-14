@@ -101,3 +101,8 @@
 - Generated and digitally checked EN-035 independent image, anchored source and actual A4 page; retained reviewed vocabulary, phrases and sentences, shortened one preposition for fit and moved labels off faces.
 - Exact renderer/checker and five-page preview passed preflight and 15 raster comparisons; prior originals unchanged.
 - Recorded hashes, updated handoff; five remaining images and binary import still open.
+
+## 2026-12-14 — VIS-04 Reception sample
+- Generated and digitally checked EN-036 independent photo, anchored source and actual A4 page; adapted two vocabulary entries to visible items.
+- Exact renderer/checker and six-page preview passed preflight and 18 raster comparisons; previous originals unchanged.
+- Recorded asset hashes and task handoff. Four images and binary delivery remain open.
