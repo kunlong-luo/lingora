@@ -1,0 +1,304 @@
+{
+  "n": 34,
+  "title": "Server room",
+  "ipa": "/ˈsɜːvə ruːm/",
+  "photo": "EN-034.png",
+  "labels": [
+    [
+      "network switch",
+      "/ˈnetwɜːk swɪtʃ/",
+      [
+        261,
+        112
+      ],
+      [
+        160,
+        8
+      ]
+    ],
+    [
+      "cable",
+      "/ˈkeɪbəl/",
+      [
+        333,
+        221
+      ],
+      [
+        350,
+        165
+      ]
+    ],
+    [
+      "server",
+      "/ˈsɜːvə/",
+      [
+        302,
+        519
+      ],
+      [
+        210,
+        395
+      ]
+    ],
+    [
+      "rack",
+      "/ræk/",
+      [
+        570,
+        420
+      ],
+      [
+        540,
+        290
+      ]
+    ],
+    [
+      "cable tray",
+      "/ˈkeɪbəl treɪ/",
+      [
+        674,
+        105
+      ],
+      [
+        690,
+        15
+      ]
+    ],
+    [
+      "ceiling light",
+      "/ˈsiːlɪŋ laɪt/",
+      [
+        1060,
+        28
+      ],
+      [
+        970,
+        85
+      ]
+    ],
+    [
+      "door",
+      "/dɔː/",
+      [
+        1173,
+        365
+      ],
+      [
+        1040,
+        300
+      ]
+    ],
+    [
+      "screen",
+      "/skriːn/",
+      [
+        1325,
+        460
+      ],
+      [
+        1320,
+        315
+      ]
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/",
+      [
+        1280,
+        574
+      ],
+      [
+        1130,
+        600
+      ]
+    ],
+    [
+      "toolbox",
+      "/ˈtuːlbɒks/",
+      [
+        1270,
+        700
+      ],
+      [
+        970,
+        685
+      ]
+    ],
+    [
+      "extension lead",
+      "/ɪkˈstenʃən ˌliːd/",
+      [
+        1315,
+        833
+      ],
+      [
+        1040,
+        820
+      ]
+    ],
+    [
+      "floor vent",
+      "/ˈflɔː vent/",
+      [
+        800,
+        943
+      ],
+      [
+        590,
+        795
+      ]
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/",
+      [
+        1455,
+        880
+      ],
+      [
+        1370,
+        950
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "indicator light",
+      "/ˈɪndɪˌkeɪtə laɪt/",
+      [
+        333,
+        451
+      ],
+      [
+        400,
+        421
+      ]
+    ],
+    [
+      "handle",
+      "/ˈhændəl/",
+      [
+        530,
+        523
+      ],
+      [
+        585,
+        550
+      ]
+    ],
+    [
+      "floor tile",
+      "/ˈflɔː taɪl/",
+      [
+        1040,
+        950
+      ],
+      [
+        980,
+        940
+      ]
+    ],
+    [
+      "ceiling",
+      "/ˈsiːlɪŋ/",
+      [
+        880,
+        35
+      ],
+      [
+        915,
+        45
+      ]
+    ],
+    [
+      "label",
+      "/ˈleɪbəl/",
+      [
+        600,
+        121
+      ],
+      [
+        615,
+        70
+      ]
+    ],
+    [
+      "mouse",
+      "/maʊs/",
+      [
+        1397,
+        584
+      ],
+      [
+        1450,
+        600
+      ]
+    ],
+    [
+      "camera",
+      "/ˈkæmərə/",
+      [
+        1299,
+        198
+      ],
+      [
+        1350,
+        160
+      ]
+    ]
+  ],
+  "phrases": [
+    "check the server",
+    "monitor the network",
+    "check the temperature",
+    "read the label",
+    "inspect a cable",
+    "report a fault",
+    "check the connection",
+    "open a ticket",
+    "check the status",
+    "close the rack door",
+    "back up the data",
+    "follow safety rules"
+  ],
+  "adj": [
+    "hot / cold",
+    "active / inactive",
+    "safe / unsafe"
+  ],
+  "prep": [
+    "in the rack",
+    "on the trolley",
+    "above the racks",
+    "beside the racks"
+  ],
+  "sent": [
+    "The server is running.",
+    "Is the network working?",
+    "This light is green.",
+    "We need to check the temperature.",
+    "There's a fault with the server.",
+    "Please report the issue."
+  ],
+  "cs": [
+    [
+      "The SERVER is RUNNING.",
+      "Weak the /ðə/"
+    ],
+    [
+      "Is the NETWORK WORKING?",
+      "Weak the /ðə/"
+    ],
+    [
+      "We NEED to CHECK the temperature.",
+      "Weak to /tə/"
+    ]
+  ],
+  "q": [
+    "How many racks can you see?",
+    "Where are the cables?",
+    "What does a server do?"
+  ],
+  "challenge": "Describe a server room.",
+  "volume": "WORK & STUDY"
+}

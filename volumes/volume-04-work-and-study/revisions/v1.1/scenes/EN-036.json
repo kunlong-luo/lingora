@@ -1,0 +1,304 @@
+{
+  "n": 36,
+  "title": "Reception",
+  "ipa": "/rɪˈsepʃən/",
+  "photo": "EN-036.png",
+  "labels": [
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        150,
+        240
+      ],
+      [
+        25,
+        115
+      ]
+    ],
+    [
+      "sofa",
+      "/ˈsəʊfə/",
+      [
+        210,
+        515
+      ],
+      [
+        15,
+        335
+      ]
+    ],
+    [
+      "armchair",
+      "/ˈɑːmtʃeə/",
+      [
+        95,
+        665
+      ],
+      [
+        25,
+        745
+      ]
+    ],
+    [
+      "coffee table",
+      "/ˈkɒfi ˌteɪbəl/",
+      [
+        282,
+        575
+      ],
+      [
+        185,
+        620
+      ]
+    ],
+    [
+      "visitor",
+      "/ˈvɪzɪtə/",
+      [
+        440,
+        310
+      ],
+      [
+        310,
+        220
+      ]
+    ],
+    [
+      "receptionist",
+      "/rɪˈsepʃənɪst/",
+      [
+        1400,
+        325
+      ],
+      [
+        1200,
+        185
+      ]
+    ],
+    [
+      "lift",
+      "/lɪft/",
+      [
+        850,
+        255
+      ],
+      [
+        760,
+        65
+      ]
+    ],
+    [
+      "door",
+      "/dɔː/",
+      [
+        1135,
+        220
+      ],
+      [
+        1035,
+        90
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1302,
+        100
+      ],
+      [
+        1415,
+        20
+      ]
+    ],
+    [
+      "monitor",
+      "/ˈmɒnɪtə/",
+      [
+        1095,
+        480
+      ],
+      [
+        960,
+        510
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        1000,
+        350
+      ],
+      [
+        945,
+        220
+      ]
+    ],
+    [
+      "reception desk",
+      "/rɪˈsepʃən desk/",
+      [
+        1320,
+        900
+      ],
+      [
+        1150,
+        945
+      ]
+    ],
+    [
+      "bag",
+      "/bæɡ/",
+      [
+        510,
+        865
+      ],
+      [
+        240,
+        925
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "telephone",
+      "/ˈtelɪfəʊn/",
+      [
+        1210,
+        565
+      ],
+      [
+        1170,
+        500
+      ]
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/",
+      [
+        1158,
+        675
+      ],
+      [
+        1210,
+        650
+      ]
+    ],
+    [
+      "visitor badge",
+      "/ˈvɪzɪtə bædʒ/",
+      [
+        1040,
+        825
+      ],
+      [
+        1125,
+        865
+      ]
+    ],
+    [
+      "sign-in sheet",
+      "/ˈsaɪn ɪn ʃiːt/",
+      [
+        930,
+        727
+      ],
+      [
+        930,
+        790
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        814,
+        627
+      ],
+      [
+        780,
+        600
+      ]
+    ],
+    [
+      "floor",
+      "/flɔː/",
+      [
+        160,
+        930
+      ],
+      [
+        95,
+        880
+      ]
+    ],
+    [
+      "brochure",
+      "/ˈbrəʊʃə/",
+      [
+        895,
+        457
+      ],
+      [
+        850,
+        390
+      ]
+    ]
+  ],
+  "phrases": [
+    "say hello",
+    "ask for help",
+    "sign in",
+    "show your ID",
+    "collect a badge",
+    "wait in reception",
+    "take a seat",
+    "make an appointment",
+    "ask for directions",
+    "call a colleague",
+    "use the lift",
+    "sign out"
+  ],
+  "adj": [
+    "busy / quiet",
+    "open / closed",
+    "friendly / unfriendly"
+  ],
+  "prep": [
+    "at reception",
+    "behind the desk",
+    "on the sofa",
+    "by the lift"
+  ],
+  "sent": [
+    "Good morning. How can I help?",
+    "I've got an appointment at ten.",
+    "Could you sign in, please?",
+    "Who are you here to see?",
+    "Please take a seat over there.",
+    "The lift is on your left."
+  ],
+  "cs": [
+    [
+      "I've GOT‿an apPOINTment at TEN.",
+      "Linking: got‿an"
+    ],
+    [
+      "Could you SIGN‿in, PLEASE?",
+      "Linking: sign‿in"
+    ],
+    [
+      "The LIFT is on your LEFT.",
+      "Weak the /ðə/"
+    ]
+  ],
+  "q": [
+    "Who is behind the desk?",
+    "Where is the lift?",
+    "What do you say on arrival?"
+  ],
+  "challenge": "Check in as a visitor.",
+  "volume": "WORK & STUDY"
+}

@@ -1,0 +1,304 @@
+{
+  "n": 40,
+  "title": "Factory workshop",
+  "ipa": "/ˈfæktəri ˈwɜːkʃɒp/",
+  "photo": "EN-040.png",
+  "labels": [
+    [
+      "shelf",
+      "/ʃelf/",
+      [
+        130,
+        206
+      ],
+      [
+        20,
+        15
+      ]
+    ],
+    [
+      "toolbox",
+      "/ˈtuːlbɒks/",
+      [
+        350,
+        158
+      ],
+      [
+        255,
+        20
+      ]
+    ],
+    [
+      "warning sign",
+      "/ˈwɔːnɪŋ saɪn/",
+      [
+        625,
+        104
+      ],
+      [
+        680,
+        15
+      ]
+    ],
+    [
+      "first aid kit",
+      "/ˌfɜːst ˈeɪd ˌkɪt/",
+      [
+        633,
+        239
+      ],
+      [
+        700,
+        135
+      ]
+    ],
+    [
+      "machine",
+      "/məˈʃiːn/",
+      [
+        883,
+        340
+      ],
+      [
+        840,
+        250
+      ]
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/",
+      [
+        1418,
+        505
+      ],
+      [
+        1310,
+        245
+      ]
+    ],
+    [
+      "safety boots",
+      "/ˈseɪfti buːts/",
+      [
+        128,
+        500
+      ],
+      [
+        15,
+        380
+      ]
+    ],
+    [
+      "hard hat",
+      "/ˈhɑːd ˌhæt/",
+      [
+        578,
+        544
+      ],
+      [
+        460,
+        395
+      ]
+    ],
+    [
+      "drill",
+      "/drɪl/",
+      [
+        978,
+        521
+      ],
+      [
+        1030,
+        375
+      ]
+    ],
+    [
+      "vice",
+      "/vaɪs/",
+      [
+        170,
+        700
+      ],
+      [
+        20,
+        570
+      ]
+    ],
+    [
+      "safety goggles",
+      "/ˈseɪfti ˌɡɒɡəlz/",
+      [
+        407,
+        666
+      ],
+      [
+        300,
+        565
+      ]
+    ],
+    [
+      "gloves",
+      "/ɡlʌvz/",
+      [
+        525,
+        809
+      ],
+      [
+        370,
+        870
+      ]
+    ],
+    [
+      "workbench",
+      "/ˈwɜːkbentʃ/",
+      [
+        831,
+        920
+      ],
+      [
+        650,
+        955
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "spanner",
+      "/ˈspænə/",
+      [
+        629,
+        744
+      ],
+      [
+        580,
+        660
+      ]
+    ],
+    [
+      "screwdriver",
+      "/ˈskruːˌdraɪvə/",
+      [
+        741,
+        730
+      ],
+      [
+        735,
+        650
+      ]
+    ],
+    [
+      "pliers",
+      "/ˈplaɪəz/",
+      [
+        831,
+        724
+      ],
+      [
+        825,
+        795
+      ]
+    ],
+    [
+      "hammer",
+      "/ˈhæmə/",
+      [
+        961,
+        707
+      ],
+      [
+        1000,
+        790
+      ]
+    ],
+    [
+      "tape measure",
+      "/ˈteɪp ˌmeʒə/",
+      [
+        1092,
+        650
+      ],
+      [
+        1170,
+        620
+      ]
+    ],
+    [
+      "ear defenders",
+      "/ˈɪə dɪˌfendəz/",
+      [
+        787,
+        566
+      ],
+      [
+        790,
+        485
+      ]
+    ],
+    [
+      "emergency stop",
+      "/ɪˈmɜːdʒənsi stɒp/",
+      [
+        570,
+        318
+      ],
+      [
+        530,
+        280
+      ]
+    ]
+  ],
+  "phrases": [
+    "wear safety goggles",
+    "put on your gloves",
+    "follow the instructions",
+    "check your tools",
+    "measure a part",
+    "report a fault",
+    "keep the area clear",
+    "ask the supervisor",
+    "check the safety sign",
+    "tidy the workbench",
+    "put the tools away",
+    "wash your hands"
+  ],
+  "adj": [
+    "safe / unsafe",
+    "heavy / light",
+    "clean / dirty"
+  ],
+  "prep": [
+    "on the workbench",
+    "in the toolbox",
+    "by the machine",
+    "on the shelf"
+  ],
+  "sent": [
+    "Please wear your safety goggles.",
+    "Where are the gloves?",
+    "This tool is too heavy.",
+    "We need to check the machine.",
+    "Could you pass me the spanner?",
+    "Let's tidy the workbench."
+  ],
+  "cs": [
+    [
+      "Please WEAR your safety GOGGLES.",
+      "Weak your /jə/"
+    ],
+    [
+      "Where‿are the GLOVES?",
+      "Linking r before are"
+    ],
+    [
+      "We NEED to CHECK the machine.",
+      "Weak to /tə/"
+    ]
+  ],
+  "q": [
+    "What safety equipment can you see?",
+    "Where are the tools?",
+    "Why do we wear goggles?"
+  ],
+  "challenge": "Describe a safe workshop.",
+  "volume": "WORK & STUDY"
+}

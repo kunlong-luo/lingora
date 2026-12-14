@@ -1,0 +1,364 @@
+{
+  "version": "v1.1",
+  "status": "local digitally checked revision candidate; not published",
+  "baseline_commit": "6cee11daeb42ee92f559224540cf8222203722b4",
+  "original": {
+    "pdf": {
+      "name": "Lingora_Volume-04_Work-and-Study_A4.pdf",
+      "pages": 10,
+      "sequence": "EN-031–040",
+      "geometry": "pass",
+      "tolerance_pt": 0.15,
+      "standalone_bytes_match_bundle": true,
+      "bytes": 45566135,
+      "sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
+      "git_blob": "bb3d0dab7325a3745b7ce310ca894595dfe6fa8b"
+    },
+    "bundle": {
+      "name": "Lingora_VIS-04_EN-031-040_complete_source.zip",
+      "bytes": 131326567,
+      "sha256": "e37095bd4422fa6d18ffdb92c20f198980d8e2db614f27d74aa0d8fdc011e535",
+      "members": 62,
+      "zip_crc": "pass"
+    },
+    "preserve": true
+  },
+  "candidate": {
+    "pdf": {
+      "name": "Lingora_Volume-04_Work-and-Study_A4_v1.1.pdf",
+      "bytes": 45565771,
+      "sha256": "cb409611c8b8d104c880cb248f57ab397c67f008e0e10bc491986d9868988e2d",
+      "git_blob": "6407e87c9f14903041e53ac7dc5bb132f5340795"
+    },
+    "bundle": {
+      "name": "Lingora_VIS-04_EN-031-040_v1.1_source.zip",
+      "bytes": 98754357,
+      "members": 34,
+      "sha256": "f94a09bbf5f692907f4bce010494e0a4acd2e6eba97493e966a82dafdbb5e9b4",
+      "zip_crc": "pass",
+      "all_members_byte_verified": true
+    },
+    "local_qa_json": {
+      "name": "REVISION-QA.json",
+      "bytes": 17766,
+      "sha256": "d0f205bfd29774f6e7296ad50e6fef2e77c69386ea742e85c89e286f6b7a5384",
+      "git_blob": "23171a9802388c3c3064d9a4b970e384cc12b769"
+    }
+  },
+  "changes": [
+    {
+      "scene": 31,
+      "word": "wastepaper bin",
+      "before": "/ˈweɪstpeɪpə bɪn/",
+      "after": "/ˌweɪstˈpeɪpə bɪn/",
+      "url": "https://www.collinsdictionary.com/dictionary/english-spanish/wastepaper-basket"
+    },
+    {
+      "scene": 34,
+      "word": "indicator light",
+      "before": "/ˈɪndɪkeɪtə laɪt/",
+      "after": "/ˈɪndɪˌkeɪtə laɪt/",
+      "url": "https://www.collinsdictionary.com/us/dictionary/english/indicator-light"
+    },
+    {
+      "scene": 38,
+      "word": "newspaper",
+      "before": "/ˈnjuːzpeɪpə/",
+      "after": "/ˈnjuːzˌpeɪpə/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/newspaper"
+    },
+    {
+      "scene": 39,
+      "word": "pencil case",
+      "before": "/ˈpensəl keɪs/",
+      "after": "/ˈpensəl ˌkeɪs/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/pencil-case"
+    },
+    {
+      "scene": 40,
+      "word": "hard hat",
+      "before": "/ˈhɑːd hæt/",
+      "after": "/ˈhɑːd ˌhæt/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/hard-hat"
+    },
+    {
+      "scene": 40,
+      "word": "screwdriver",
+      "before": "/ˈskruːdraɪvə/",
+      "after": "/ˈskruːˌdraɪvə/",
+      "url": "https://dictionary.cambridge.org/uk/pronunciation/english/screwdriver"
+    }
+  ],
+  "assets": [
+    {
+      "scene": "EN-031",
+      "photo": {
+        "bytes": 2704245,
+        "sha256": "554e62ab518cb0dfe03319c1c66d206f216f63aef1d6e1efc18cde9ad2b63ef6",
+        "git_blob": "8e3ff2906f2244aadec5ba0c67e159b98316f32e"
+      },
+      "source": {
+        "bytes": 4048,
+        "sha256": "29ada9a76bd17c8108d8096ed705bc213c4691aad02a2c02eee40a7221032675",
+        "git_blob": "331363032b16e954ac2887ff7a4f31f44d9850ae"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-031.json",
+      "single_pdf": {
+        "bytes": 4562432,
+        "sha256": "62e08511b04032c670d107ef752c6f23282ea09e865953fdd186004a1638c929",
+        "git_blob": "a44d317d65bce02408c3fe0bb2bff37002b402cf"
+      },
+      "changed": true,
+      "original_source": {
+        "bytes": 2244,
+        "sha256": "ac3ef900a899be351a99f4cef1c87654ea2357ae74882b84053497435bf1ee70",
+        "git_blob": "641b9537169369a9a0fa42611ffd878283afe9c1"
+      }
+    },
+    {
+      "scene": "EN-032",
+      "photo": {
+        "bytes": 2320559,
+        "sha256": "96a85ef29cecedb03434374301cecb3d1fbf752fa9b1ab5c2b3706df10e69610",
+        "git_blob": "1d732a792a71b5d7583b05f2e117a394f9fbeb7b"
+      },
+      "source": {
+        "bytes": 3981,
+        "sha256": "05f6c9b44d0799685f4ed944768dfe70712922b3fb0813d6ca849528e15def49",
+        "git_blob": "5b96315a9e7724deda070edd4fe1c8baefe4d3e9"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-032.json",
+      "single_pdf": {
+        "bytes": 3993022,
+        "sha256": "5252895d577b93372579a4a36989259cf4faa2d0519f5650862f2664933cc6f1",
+        "git_blob": "e30104b4030a16c92517f9bf98ed7062d3f9f97b"
+      },
+      "changed": false,
+      "original_source": {
+        "bytes": 3981,
+        "sha256": "05f6c9b44d0799685f4ed944768dfe70712922b3fb0813d6ca849528e15def49",
+        "git_blob": "5b96315a9e7724deda070edd4fe1c8baefe4d3e9"
+      }
+    },
+    {
+      "scene": "EN-033",
+      "photo": {
+        "bytes": 2498702,
+        "sha256": "44f6f09454f851f4480a514c99de568409c065a05d362da44857ce6ee7bad805",
+        "git_blob": "1881a10eab00551456b83c3ad5da85f6d38d26b3"
+      },
+      "source": {
+        "bytes": 3972,
+        "sha256": "f9d139d7738f342a1d6852d6add5e226c0413efbee0b0d18dce4e501fbf1fd42",
+        "git_blob": "3bf69101f7d652bf8da319e11cd4cb3d0a532706"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-033.json",
+      "single_pdf": {
+        "bytes": 4529399,
+        "sha256": "e188b56fec780dc2e63dc78353d1598bc5b31c8578a0f373f493f0fe9b0b5b8f",
+        "git_blob": "4fa35abe40235f6f75c8447f124d41f4c4590240"
+      },
+      "changed": false,
+      "original_source": {
+        "bytes": 3972,
+        "sha256": "f9d139d7738f342a1d6852d6add5e226c0413efbee0b0d18dce4e501fbf1fd42",
+        "git_blob": "3bf69101f7d652bf8da319e11cd4cb3d0a532706"
+      }
+    },
+    {
+      "scene": "EN-034",
+      "photo": {
+        "bytes": 2879236,
+        "sha256": "4b42edbca89f6b476f2ba033cec200b91a96482ddfb517ce44ff780580e42624",
+        "git_blob": "5c48f29507938da24ffdffe622d8d525674cb6c9"
+      },
+      "source": {
+        "bytes": 4026,
+        "sha256": "eb3ef971e4ef18398def6c9f5a644d9efd570f10e5d0b4222033b715a3247d06",
+        "git_blob": "722d86002fad23fe1507e08eef345a99e8dbc20d"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-034.json",
+      "single_pdf": {
+        "bytes": 4459602,
+        "sha256": "3661fb11b73784f436d022a06a20be2452bdaffc436e0001b69c24981c770e2c",
+        "git_blob": "f6511fcae2b416bb2fe43688a474050adb4eedf5"
+      },
+      "changed": true,
+      "original_source": {
+        "bytes": 4024,
+        "sha256": "51ca8c24ae4fef990d78abbbf80170441351cc69a207c5434d217fd82ad33cf2",
+        "git_blob": "d255cdd83f610e5275d9cb7b5a787fcf191ae983"
+      }
+    },
+    {
+      "scene": "EN-035",
+      "photo": {
+        "bytes": 2072330,
+        "sha256": "885f7dc86a1601f2688a72431e7c44efa6faab0d9a0862d076236d6c0ba32b6a",
+        "git_blob": "054035a7f97f559f6e431fd04745c0b80f8fe0f3"
+      },
+      "source": {
+        "bytes": 4010,
+        "sha256": "d6f52eac387e799e02db782eb2d2ec48cd20dd3a341bc6366fc30c247f39af59",
+        "git_blob": "a32dabadeee75b6de48420843a48d115a6799d06"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-035.json",
+      "single_pdf": {
+        "bytes": 4353659,
+        "sha256": "21be7638b61317a845f254d8ed74046888ad06f40256f536f55f00fbec533f34",
+        "git_blob": "6a03a4b094e9acd9733abeb573a7ab7f23ad1687"
+      },
+      "changed": false,
+      "original_source": {
+        "bytes": 4010,
+        "sha256": "d6f52eac387e799e02db782eb2d2ec48cd20dd3a341bc6366fc30c247f39af59",
+        "git_blob": "a32dabadeee75b6de48420843a48d115a6799d06"
+      }
+    },
+    {
+      "scene": "EN-036",
+      "photo": {
+        "bytes": 2390912,
+        "sha256": "9a75d103a5a75e799d043b01f23bce20b84f2445d807c2ee74198f7dcb080eea",
+        "git_blob": "64ec4ce8987e802433ec1d6094510a0dbc0c9779"
+      },
+      "source": {
+        "bytes": 3964,
+        "sha256": "9c39235406edc5d3cddcb986aab87ea98c134fb5dfdcf2f46884498aa6380df9",
+        "git_blob": "bc2ab414965d4637a8bc5dbb9f8a08d9ca05daaa"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-036.json",
+      "single_pdf": {
+        "bytes": 4601180,
+        "sha256": "61ce869162f5c5786e3419870583816ec0db428c91af20e829fa8c1fd2360e8d",
+        "git_blob": "0884c91b8fc988271cdffc2cc2d71e761989401c"
+      },
+      "changed": false,
+      "original_source": {
+        "bytes": 3964,
+        "sha256": "9c39235406edc5d3cddcb986aab87ea98c134fb5dfdcf2f46884498aa6380df9",
+        "git_blob": "bc2ab414965d4637a8bc5dbb9f8a08d9ca05daaa"
+      }
+    },
+    {
+      "scene": "EN-037",
+      "photo": {
+        "bytes": 2454037,
+        "sha256": "4664737cf1f648efb0e3f19b83dfd0e9fc0b886b4b206c261a8daf2edaf4f408",
+        "git_blob": "69a9e326f65c243eb61a59a6f9e4ff271eed7aeb"
+      },
+      "source": {
+        "bytes": 3929,
+        "sha256": "cb6a98670733d315663089be81564fd7aa145fc5b7559b2b84d8a1c3e1db7e20",
+        "git_blob": "e98dac8f86946b3906e5cf1d0c37e9c03be71046"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-037.json",
+      "single_pdf": {
+        "bytes": 4595795,
+        "sha256": "6124b3a7c1554370c01904ac4969cb7d4f77da9c9a829c63d87e450c25376ad8",
+        "git_blob": "80d4529d83e2380c541a65c475232b8ff9664034"
+      },
+      "changed": false,
+      "original_source": {
+        "bytes": 3929,
+        "sha256": "cb6a98670733d315663089be81564fd7aa145fc5b7559b2b84d8a1c3e1db7e20",
+        "git_blob": "e98dac8f86946b3906e5cf1d0c37e9c03be71046"
+      }
+    },
+    {
+      "scene": "EN-038",
+      "photo": {
+        "bytes": 2746339,
+        "sha256": "526dcad25570646bf49766e6730ef6ee6bcabdef40876af61939960bb646b4d7",
+        "git_blob": "84d772e043cddfafd9e847e25ca1dd16d47e3248"
+      },
+      "source": {
+        "bytes": 4002,
+        "sha256": "7f41a1b1d36b2a22640144e69aa285695b05d0e6f302ddd4cb274dbdea661311",
+        "git_blob": "b870acff82a233f9fe522940b7134412b121e279"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-038.json",
+      "single_pdf": {
+        "bytes": 4974109,
+        "sha256": "4768da864ac3c6f6f1e3e8f7fefadc1466f525bc7b34e8ad0808a96867b8de08",
+        "git_blob": "7e852be20d6a5b17eba8af8cdc892623136e07aa"
+      },
+      "changed": true,
+      "original_source": {
+        "bytes": 4000,
+        "sha256": "0cf08d23ec85fabc530bc2e025337bf0267357a9e53071b0bacaaf3d11d40cda",
+        "git_blob": "43fe8ad29d0b4ac8d645342b105fe39c7441b1f0"
+      }
+    },
+    {
+      "scene": "EN-039",
+      "photo": {
+        "bytes": 2493717,
+        "sha256": "03f5421ccc56eb5e4bec0f4e3a573a6c21cfcaafc184f877fa899a14d5a7312e",
+        "git_blob": "35fed39ee63321a033417c9a7062254295c6f0f2"
+      },
+      "source": {
+        "bytes": 3947,
+        "sha256": "7003e8c68e314fd63eb82ae84504dba42f7ed53d34b7c7e133a2a1b1cf6faea7",
+        "git_blob": "ce013b677088c74369c35e363775f6b52f060c55"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-039.json",
+      "single_pdf": {
+        "bytes": 4574903,
+        "sha256": "4cc42d73ca02411d6cb086d706a42ee338776b1b7854b85fee3f30622828ebda",
+        "git_blob": "0fbe29bd775ae7e7f98fe5d26ae19a512eb48fbc"
+      },
+      "changed": true,
+      "original_source": {
+        "bytes": 3945,
+        "sha256": "6579c192cf9cab60e2d796424560c5bc375a4d1a696719e7726b6e75cad58553",
+        "git_blob": "75dd49c1876187a92c096aeedab1f9c3796e137a"
+      }
+    },
+    {
+      "scene": "EN-040",
+      "photo": {
+        "bytes": 2614862,
+        "sha256": "7c108459a64ea4040310611d327241d6efa022cf4c760d5d1d751f37707d0422",
+        "git_blob": "554c76009033ba68f54bedf78a76331c63eb4673"
+      },
+      "source": {
+        "bytes": 4108,
+        "sha256": "6ca2b2b038f1791b2e5ec39180b434a33ec23e66af5cc2abcecb5dd764e0f699",
+        "git_blob": "55b15e641211bafd84aacc755ef47c94957ba433"
+      },
+      "source_path": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/EN-040.json",
+      "single_pdf": {
+        "bytes": 5040195,
+        "sha256": "a7fbc2b4664d6f1ec487d42e37fdce38695730f58fb93503fcf09f723d12211f",
+        "git_blob": "37efb14bfcd318529096e1cf2bd8a605cb0fa4d0"
+      },
+      "changed": true,
+      "original_source": {
+        "bytes": 4104,
+        "sha256": "01681d8958a4f9e6731980ee5a340304805ac83d1c8455035dad71d3ab2a679f",
+        "git_blob": "5aa68ce8238f7715b3b42fde6362524c8e148918"
+      }
+    }
+  ],
+  "qa": {
+    "geometry": "10/10 exact checker, 0.15 pt",
+    "changed_pages": [
+      "EN-031",
+      "EN-034",
+      "EN-038",
+      "EN-039",
+      "EN-040"
+    ],
+    "unchanged_original_pages": "5/5 exact 2x RGB pixel equality; original single-page PDF bytes reused",
+    "merged_raster_parity": "30/30 at 1.7x,2x,3x",
+    "text_extraction": "10/10 exact original text after only six IPA substitutions",
+    "visual_review": "Changed-page 2x contact sheet and six before/after IPA crops inspected, no new visible clipping/overlap. Poppler 144 DPI rendered all five changed pages; PyMuPDF was visually inspected.",
+    "original_archive_sha256": "e37095bd4422fa6d18ffdb92c20f198980d8e2db614f27d74aa0d8fdc011e535",
+    "renderer_git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+    "checker_git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+    "physical_print": "pending",
+    "audio_listening": "pending",
+    "remote_binary": "not uploaded"
+  }
+}

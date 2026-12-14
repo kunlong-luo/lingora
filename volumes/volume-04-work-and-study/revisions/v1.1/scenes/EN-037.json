@@ -1,0 +1,304 @@
+{
+  "n": 37,
+  "title": "Break room",
+  "ipa": "/ˈbreɪk ruːm/",
+  "photo": "EN-037.png",
+  "labels": [
+    [
+      "fridge",
+      "/frɪdʒ/",
+      [
+        405,
+        350
+      ],
+      [
+        300,
+        140
+      ]
+    ],
+    [
+      "cupboard",
+      "/ˈkʌbəd/",
+      [
+        990,
+        150
+      ],
+      [
+        920,
+        50
+      ]
+    ],
+    [
+      "microwave",
+      "/ˈmaɪkrəweɪv/",
+      [
+        758,
+        395
+      ],
+      [
+        610,
+        260
+      ]
+    ],
+    [
+      "kettle",
+      "/ˈketəl/",
+      [
+        912,
+        402
+      ],
+      [
+        875,
+        260
+      ]
+    ],
+    [
+      "sink",
+      "/sɪŋk/",
+      [
+        1155,
+        462
+      ],
+      [
+        1090,
+        350
+      ]
+    ],
+    [
+      "washing-up liquid",
+      "/ˌwɒʃɪŋ ˈʌp ˌlɪkwɪd/",
+      [
+        1333,
+        421
+      ],
+      [
+        1220,
+        255
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        186,
+        559
+      ],
+      [
+        25,
+        440
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        650,
+        606
+      ],
+      [
+        460,
+        525
+      ]
+    ],
+    [
+      "lunchbox",
+      "/ˈlʌntʃbɒks/",
+      [
+        712,
+        720
+      ],
+      [
+        610,
+        630
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        931,
+        634
+      ],
+      [
+        800,
+        490
+      ]
+    ],
+    [
+      "mug",
+      "/mʌɡ/",
+      [
+        460,
+        810
+      ],
+      [
+        320,
+        690
+      ]
+    ],
+    [
+      "bin",
+      "/bɪn/",
+      [
+        1380,
+        720
+      ],
+      [
+        1350,
+        510
+      ]
+    ],
+    [
+      "table",
+      "/ˈteɪbəl/",
+      [
+        310,
+        900
+      ],
+      [
+        155,
+        930
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "tap",
+      "/tæp/",
+      [
+        1250,
+        333
+      ],
+      [
+        1300,
+        350
+      ]
+    ],
+    [
+      "worktop",
+      "/ˈwɜːktɒp/",
+      [
+        638,
+        466
+      ],
+      [
+        600,
+        440
+      ]
+    ],
+    [
+      "toaster",
+      "/ˈtəʊstə/",
+      [
+        1028,
+        415
+      ],
+      [
+        1025,
+        310
+      ]
+    ],
+    [
+      "tea towel",
+      "/ˈtiː ˌtaʊəl/",
+      [
+        1120,
+        567
+      ],
+      [
+        1190,
+        560
+      ]
+    ],
+    [
+      "spoon",
+      "/spuːn/",
+      [
+        615,
+        906
+      ],
+      [
+        550,
+        960
+      ]
+    ],
+    [
+      "plate",
+      "/pleɪt/",
+      [
+        820,
+        845
+      ],
+      [
+        810,
+        925
+      ]
+    ],
+    [
+      "bowl",
+      "/bəʊl/",
+      [
+        1040,
+        809
+      ],
+      [
+        1120,
+        880
+      ]
+    ]
+  ],
+  "phrases": [
+    "take a break",
+    "make a cup of tea",
+    "boil the kettle",
+    "heat up lunch",
+    "wash your mug",
+    "wipe the worktop",
+    "put food in the fridge",
+    "have a snack",
+    "sit down",
+    "chat with a colleague",
+    "fill your bottle",
+    "clear the table"
+  ],
+  "adj": [
+    "hot / cold",
+    "clean / dirty",
+    "full / empty"
+  ],
+  "prep": [
+    "in the fridge",
+    "on the worktop",
+    "by the sink",
+    "at the table"
+  ],
+  "sent": [
+    "Fancy a cup of tea?",
+    "I'm just heating up my lunch.",
+    "Is there any milk left?",
+    "Could you pass me a spoon?",
+    "I'll wash my mug.",
+    "Let's get back to work."
+  ],
+  "cs": [
+    [
+      "Fancy a CUP‿of TEA?",
+      "Linking: cup‿of; weak of /əv/"
+    ],
+    [
+      "Is there‿any MILK LEFT?",
+      "Linking r before any"
+    ],
+    [
+      "Let's get BACK to WORK.",
+      "Weak to /tə/"
+    ]
+  ],
+  "q": [
+    "What can you use to heat food?",
+    "Where is the kettle?",
+    "What do you do on a break?"
+  ],
+  "challenge": "Describe your lunch break.",
+  "volume": "WORK & STUDY"
+}

@@ -1,0 +1,304 @@
+{
+  "n": 32,
+  "title": "Meeting room",
+  "ipa": "/ˈmiːtɪŋ ruːm/",
+  "photo": "EN-032.png",
+  "labels": [
+    [
+      "meeting table",
+      "/ˈmiːtɪŋ ˌteɪbəl/",
+      [
+        850,
+        875
+      ],
+      [
+        650,
+        920
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        186,
+        638
+      ],
+      [
+        30,
+        765
+      ]
+    ],
+    [
+      "whiteboard",
+      "/ˈwaɪtbɔːd/",
+      [
+        610,
+        400
+      ],
+      [
+        470,
+        315
+      ]
+    ],
+    [
+      "screen",
+      "/skriːn/",
+      [
+        1015,
+        350
+      ],
+      [
+        920,
+        175
+      ]
+    ],
+    [
+      "projector",
+      "/prəˈdʒektə/",
+      [
+        775,
+        111
+      ],
+      [
+        850,
+        60
+      ]
+    ],
+    [
+      "laptop",
+      "/ˈlæptɒp/",
+      [
+        930,
+        605
+      ],
+      [
+        810,
+        460
+      ]
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/",
+      [
+        970,
+        852
+      ],
+      [
+        960,
+        930
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        569,
+        630
+      ],
+      [
+        390,
+        550
+      ]
+    ],
+    [
+      "ring binder",
+      "/ˈrɪŋ ˌbaɪndə/",
+      [
+        355,
+        790
+      ],
+      [
+        200,
+        820
+      ]
+    ],
+    [
+      "document",
+      "/ˈdɒkjəmənt/",
+      [
+        650,
+        835
+      ],
+      [
+        455,
+        900
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1267,
+        183
+      ],
+      [
+        1175,
+        30
+      ]
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        125,
+        300
+      ],
+      [
+        20,
+        150
+      ]
+    ],
+    [
+      "door",
+      "/dɔː/",
+      [
+        1480,
+        410
+      ],
+      [
+        1380,
+        280
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "pen",
+      "/pen/",
+      [
+        1068,
+        823
+      ],
+      [
+        1135,
+        770
+      ]
+    ],
+    [
+      "marker",
+      "/ˈmɑːkə/",
+      [
+        1050,
+        705
+      ],
+      [
+        980,
+        740
+      ]
+    ],
+    [
+      "glass",
+      "/ɡlɑːs/",
+      [
+        647,
+        658
+      ],
+      [
+        700,
+        630
+      ]
+    ],
+    [
+      "remote control",
+      "/rɪˌməʊt kənˈtrəʊl/",
+      [
+        1153,
+        636
+      ],
+      [
+        1180,
+        580
+      ]
+    ],
+    [
+      "socket",
+      "/ˈsɒkɪt/",
+      [
+        1290,
+        625
+      ],
+      [
+        1330,
+        570
+      ]
+    ],
+    [
+      "cable",
+      "/ˈkeɪbəl/",
+      [
+        803,
+        664
+      ],
+      [
+        750,
+        700
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        343,
+        448
+      ],
+      [
+        265,
+        370
+      ]
+    ]
+  ],
+  "phrases": [
+    "join a meeting",
+    "take a seat",
+    "share an idea",
+    "ask a question",
+    "write on the board",
+    "open the laptop",
+    "connect the projector",
+    "take some notes",
+    "give a presentation",
+    "discuss the plan",
+    "agree on a date",
+    "end the meeting"
+  ],
+  "adj": [
+    "early / late",
+    "full / empty",
+    "formal / informal"
+  ],
+  "prep": [
+    "at the table",
+    "on the board",
+    "under the table",
+    "by the door"
+  ],
+  "sent": [
+    "Is this seat free?",
+    "Shall we start the meeting?",
+    "Can you share your screen?",
+    "I've got a question.",
+    "Let's discuss the plan.",
+    "Thanks for your time."
+  ],
+  "cs": [
+    [
+      "Is this seat FREE?",
+      "Suggested stress: free"
+    ],
+    [
+      "Shall we START the MEETING?",
+      "Weak the /ðə/"
+    ],
+    [
+      "I've GOT‿a QUESTION.",
+      "Linking: got‿a; weak a /ə/"
+    ]
+  ],
+  "q": [
+    "What is on the table?",
+    "Where is the whiteboard?",
+    "How do you start a meeting?"
+  ],
+  "challenge": "Describe a meeting at work.",
+  "volume": "WORK & STUDY"
+}

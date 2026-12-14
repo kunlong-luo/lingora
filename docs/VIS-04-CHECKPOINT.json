@@ -34,21 +34,18 @@
     },
     "independent_dictionary_review": {
       "record": "VIS-04-DICTIONARY-REVIEW.json",
-      "current_direct_evidence": 101,
-      "exact_matches": 96,
-      "secondary_stress_differences": 5,
+      "current_direct_evidence": 104,
       "prior_targeted_review": 9,
-      "pending_direct_reference": 21,
-      "component_or_inflection_review_only": 21,
-      "tracked_direct_or_prior": 110,
+      "tracked_direct_or_prior": 113,
+      "component_or_inflection_review_only": 18,
+      "editorial_decision_completed": 131,
       "segment_evidence_or_derivation": 131,
-      "whole_entry_evidence_occurrences": 177,
-      "title_direct_exact": 4,
-      "title_direct_stress_variant": 1,
+      "title_editorial_decisions": 10,
       "title_components_only": 5,
       "connected_speech_textual_review": 30,
       "listening_review": false,
-      "original_bytes_preserved": true
+      "original_bytes_preserved": true,
+      "full_entry_evidence_incomplete": true
     }
   },
   "assets": [
@@ -352,8 +349,8 @@
   ],
   "remaining": [],
   "blockers": [
-    "Local GitHub DNS lookup returns no address; connector cannot directly transfer local binary files. No new binary import.",
-    "Canonical source promotion, exhaustive independent dictionary/listening QA and physical print validation pending."
+    "No verified GitHub binary transfer channel in current runtime; original and revised PDFs and photos local only.",
+    "Physical print, distribution/rights and independent listening as applicable not evidenced. Bounded editorial language decisions complete; whole-entry evidence unavailable for 18 terms and five titles, tracked explicitly. Do not restart broad searches without new evidence."
   ],
   "prior_visual_QA": "All ten actual pages rendered and digital geometry QA passed; see per-scene records and VIS-04-VOLUME-QA.json.",
   "local_final": {
@@ -366,5 +363,28 @@
     "bytes": 45566135,
     "sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
     "git_blob": "bb3d0dab7325a3745b7ce310ca894595dfe6fa8b"
-  }
+  },
+  "revision_candidates": [
+    {
+      "version": "v1.1",
+      "record": "VIS-04-REVISION-v1.1.json",
+      "local_pdf": {
+        "name": "Lingora_Volume-04_Work-and-Study_A4_v1.1.pdf",
+        "bytes": 45565771,
+        "sha256": "cb409611c8b8d104c880cb248f57ab397c67f008e0e10bc491986d9868988e2d",
+        "git_blob": "6407e87c9f14903041e53ac7dc5bb132f5340795"
+      },
+      "local_bundle": {
+        "name": "Lingora_VIS-04_EN-031-040_v1.1_source.zip",
+        "bytes": 98754357,
+        "members": 34,
+        "sha256": "f94a09bbf5f692907f4bce010494e0a4acd2e6eba97493e966a82dafdbb5e9b4",
+        "zip_crc": "pass",
+        "all_members_byte_verified": true
+      },
+      "source_directory": "volumes/volume-04-work-and-study/revisions/v1.1/scenes/",
+      "remote_binaries_verified": false,
+      "canonical_promotion": false
+    }
+  ]
 }

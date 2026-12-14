@@ -1,7 +1,7 @@
 {
-  "scope": "VIS-04 independent dictionary evidence batches 1–2; not final language acceptance",
+  "scope": "VIS-04 independent dictionary evidence batches 1–3 and editorial resolution; not independent expert or listening acceptance",
   "date": "2026-12-14",
-  "base_commit": "e70b3253335a7282c7ee65d76de7868001d221c2",
+  "base_commit": "6cee11daeb42ee92f559224540cf8222203722b4",
   "source_blobs": [
     {
       "scene": 31,
@@ -45,23 +45,26 @@
     }
   ],
   "local_pdf_sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
-  "method": "Only count explicit UK IPA retrieved in this batch. Remove dictionary syllable dots and spaces; suppress conditional final r in non-rhotic citation form. Preserve primary and secondary stress for comparison. A secondary-stress omission is a notation consistency issue, not a segment error. Prior nine flagged words are tracked separately; prior general dictionary references not recounted. Batch 2 retrieves exact UK IPA from Cambridge and Collins; component-only evidence and regular inflections are explicitly separate from direct full-entry evidence.",
+  "method": "Only count explicit UK IPA retrieved in this batch. Remove dictionary syllable dots and spaces; suppress conditional final r in non-rhotic citation form. Preserve primary and secondary stress for comparison. A secondary-stress omission is a notation consistency issue, not a segment error. Prior nine flagged words are tracked separately; prior general dictionary references not recounted. Batch 2 retrieves exact UK IPA from Cambridge and Collins; component-only evidence and regular inflections are explicitly separate from direct full-entry evidence. Batch 3: normalise Collins ɛ versus Cambridge e for DRESS; record unstressed i/ɪ and stress variants separately. For unresolved multiword entries use component evidence plus general compound stress guidance or inflection rules; this is editorial judgement, not direct IPA evidence. Keep original source_ipa as v1.0; v1_1_ipa explicitly identifies candidate text.",
   "coverage": {
     "occurrences": 200,
     "distinct_pairs": 131,
-    "reference_match": 96,
-    "pending_direct_reference": 21,
+    "reference_match": 97,
+    "editorial_component_accepted": 18,
     "prior_targeted_review": 9,
+    "notation_variant": 1,
     "secondary_stress_difference": 5,
-    "current_direct_evidence": 101,
+    "stress_variant": 1,
+    "current_direct_evidence": 104,
     "previous_targeted_evidence": 9,
-    "tracked_direct_or_prior": 110,
-    "component_or_inflection_review_only": 21,
+    "tracked_direct_or_prior": 113,
+    "component_or_inflection_review_only": 18,
     "segment_evidence_or_derivation": 131,
-    "latest_batch_direct": 59,
-    "latest_batch_exact": 58,
-    "latest_batch_secondary_stress_difference": 1,
-    "whole_entry_evidence_occurrences": 177
+    "editorial_decision_completed": 131,
+    "pending_direct_reference": 18,
+    "whole_entry_evidence_occurrences": 180,
+    "latest_batch_direct": 3,
+    "latest_batch_editorial_rules": 18
   },
   "items": [
     {
@@ -74,7 +77,9 @@
         "reference_ipa": "/ˈɑːmtʃeə/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/armchair"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈɑːmtʃeə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "backpack",
@@ -86,7 +91,9 @@
         "reference_ipa": "/ˈbækpæk/",
         "url": "https://dictionary.cambridge.org/uk/pronunciation/english/backpack"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈbækpæk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "bag",
@@ -102,7 +109,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/bæɡ/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "barcode scanner",
@@ -110,7 +119,7 @@
       "scenes": [
         38
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -129,7 +138,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Retain first-component main stress and secondary scanner stress as an editorial teaching form; Collins has a collocation, not explicit whole-phrase IPA.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈbɑːkəʊd ˌskænə/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "bin",
@@ -144,7 +165,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/bɪn/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "blinds",
@@ -152,7 +175,7 @@
       "scenes": [
         31
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -166,7 +189,19 @@
         "plural_suffix": "/z/",
         "segment_match": true,
         "finding": "Base-word UK IPA and regular voiced plural /z/ support the form; full inflected entry not independently retrieved from a major learner dictionary."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Regular plural /z/ after voiced /d/; source is monosyllabic, so no lexical stress marker needed.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/blaɪndz/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "book",
@@ -181,7 +216,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/bʊk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "bookcase",
@@ -193,7 +230,9 @@
         "reference_ipa": "/ˈbʊkkeɪs/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/bookcase"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈbʊkkeɪs/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "bookmark",
@@ -205,7 +244,9 @@
         "reference_ipa": "/ˈbʊkmɑːk/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/bookmark"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈbʊkmɑːk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "bookshelf",
@@ -217,7 +258,9 @@
         "reference_ipa": "/ˈbʊkʃelf/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/bookshelf"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈbʊkʃelf/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "bowl",
@@ -232,7 +275,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/bəʊl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "brochure",
@@ -244,7 +289,9 @@
         "reference_ipa": "/ˈbrəʊʃə/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/brochure"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈbrəʊʃə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "cable",
@@ -261,7 +308,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈkeɪbəl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "cable tray",
@@ -269,7 +318,7 @@
       "scenes": [
         34
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -288,7 +337,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Function/type compound; retain first-component primary stress as a neutral teaching default.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈkeɪbəl treɪ/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "camera",
@@ -300,7 +361,9 @@
       "evidence": {
         "record": "VIS-04-LANGUAGE-SCREENING.json",
         "scope": "previous segment adjudication; not rechecked in current batch"
-      }
+      },
+      "v1_1_ipa": "/ˈkæmərə/",
+      "v1_1_decision": "retain previous supported variant; not a new independent check"
     },
     {
       "word": "candidate",
@@ -312,7 +375,9 @@
       "evidence": {
         "record": "VIS-04-LANGUAGE-SCREENING.json",
         "scope": "previous segment adjudication; not rechecked in current batch"
-      }
+      },
+      "v1_1_ipa": "/ˈkændɪdət/",
+      "v1_1_decision": "retain previous supported variant; not a new independent check"
     },
     {
       "word": "ceiling",
@@ -327,7 +392,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈsiːlɪŋ/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "ceiling light",
@@ -335,7 +402,7 @@
       "scenes": [
         34
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -354,7 +421,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Location/type compound; retain first-component main stress as one plausible citation pattern.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈsiːlɪŋ laɪt/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "chair",
@@ -374,7 +453,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/tʃeə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "charger",
@@ -389,7 +470,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈtʃɑːdʒə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "clock",
@@ -409,7 +492,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/klɒk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "coffee table",
@@ -421,7 +506,9 @@
         "reference_ipa": "/ˈkɒfi ˌteɪbəl/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/coffee-table"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈkɒfi ˌteɪbəl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "computer",
@@ -436,7 +523,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/kəmˈpjuːtə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "counter",
@@ -451,7 +540,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈkaʊntə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "cupboard",
@@ -463,7 +554,9 @@
         "reference_ipa": "/ˈkʌbəd/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/cupboard"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈkʌbəd/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "CV",
@@ -475,7 +568,9 @@
         "reference_ipa": "/ˌsiːˈviː/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/cv"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˌsiː ˈviː/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "desk",
@@ -489,7 +584,9 @@
         "reference_ipa": "/desk/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/desk"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/desk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "desk lamp",
@@ -499,7 +596,7 @@
         33,
         38
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -519,7 +616,20 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Purpose/location compound; first-component main stress is a plausible default. Collins page confirms usage and component lamp /læmp/, not a whole-entry IPA.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false,
+        "supplemental_reference": "https://www.collinsdictionary.com/dictionary/english/desk-lamp"
+      },
+      "v1_1_ipa": "/ˈdesk læmp/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "document",
@@ -531,7 +641,9 @@
       "evidence": {
         "record": "VIS-04-LANGUAGE-SCREENING.json",
         "scope": "previous segment adjudication; not rechecked in current batch"
-      }
+      },
+      "v1_1_ipa": "/ˈdɒkjəmənt/",
+      "v1_1_decision": "retain previous supported variant; not a new independent check"
     },
     {
       "word": "door",
@@ -550,7 +662,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/dɔː/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "drill",
@@ -565,7 +679,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/drɪl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "ear defenders",
@@ -577,7 +693,9 @@
       "evidence": {
         "record": "VIS-04-LANGUAGE-SCREENING.json",
         "scope": "previous segment adjudication; not rechecked in current batch"
-      }
+      },
+      "v1_1_ipa": "/ˈɪə dɪˌfendəz/",
+      "v1_1_decision": "retain previous supported variant; not a new independent check"
     },
     {
       "word": "emergency stop",
@@ -585,7 +703,7 @@
       "scenes": [
         40
       ],
-      "status": "pending_direct_reference",
+      "status": "notation_variant",
       "component_review": {
         "batch": 2,
         "components": [
@@ -604,7 +722,17 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "evidence": {
+        "reference_ipa": "/ɪˈmɜːdʒənsɪ stɒp/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/emergency-stop",
+        "finding": "Collins UK driving-sense headword supports whole-phrase primary stress; final unstressed ɪ vs Cambridge-style i is a transcription/accent variant. Retain source i; no claim about machinery operation.",
+        "batch": 3,
+        "accessed": "2026-12-14",
+        "scope": "whole expression UK IPA"
+      },
+      "v1_1_ipa": "/ɪˈmɜːdʒənsi stɒp/",
+      "v1_1_decision": "retain baseline transcription convention"
     },
     {
       "word": "extension lead",
@@ -616,7 +744,9 @@
       "evidence": {
         "record": "VIS-04-LANGUAGE-SCREENING.json",
         "scope": "previous segment adjudication; not rechecked in current batch"
-      }
+      },
+      "v1_1_ipa": "/ɪkˈstenʃən ˌliːd/",
+      "v1_1_decision": "retain previous supported variant; not a new independent check"
     },
     {
       "word": "filing cabinet",
@@ -628,7 +758,9 @@
         "reference_ipa": "/ˈfaɪlɪŋ ˌkæbɪnət/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/filing-cabinet"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈfaɪlɪŋ ˌkæbɪnət/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "first aid kit",
@@ -640,7 +772,9 @@
         "reference_ipa": "/ˌfɜːst ˈeɪd ˌkɪt/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/first-aid-kit"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˌfɜːst ˈeɪd ˌkɪt/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "floor",
@@ -655,7 +789,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/flɔː/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "floor tile",
@@ -663,7 +799,7 @@
       "scenes": [
         34
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -682,7 +818,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Type/location compound; retain first-component main stress for neutral label reading.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈflɔː taɪl/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "floor vent",
@@ -690,7 +838,7 @@
       "scenes": [
         34
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -709,7 +857,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Type/location compound; retain first-component main stress for neutral label reading.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈflɔː vent/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "folder",
@@ -724,7 +884,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈfəʊldə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "fridge",
@@ -739,7 +901,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/frɪdʒ/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "glass",
@@ -752,7 +916,9 @@
       "evidence": {
         "record": "VIS-04-LANGUAGE-SCREENING.json",
         "scope": "previous segment adjudication; not rechecked in current batch"
-      }
+      },
+      "v1_1_ipa": "/ɡlɑːs/",
+      "v1_1_decision": "retain previous supported variant; not a new independent check"
     },
     {
       "word": "gloves",
@@ -760,7 +926,7 @@
       "scenes": [
         40
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -774,7 +940,20 @@
         "plural_suffix": "/z/",
         "segment_match": true,
         "finding": "Base-word UK IPA and regular voiced plural /z/ support the form; full inflected entry not independently retrieved from a major learner dictionary."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Regular plural /z/ after voiced /v/; Cambridge boxing gloves independently contains /ɡlʌvz/; standalone inflection derived, not promoted to direct entry.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false,
+        "supplemental_reference": "https://dictionary.cambridge.org/pronunciation/english/boxing-gloves"
+      },
+      "v1_1_ipa": "/ɡlʌvz/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "hammer",
@@ -789,7 +968,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈhæmə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "handle",
@@ -804,7 +985,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈhændəl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "hard hat",
@@ -816,7 +999,9 @@
         "reference_ipa": "/ˈhɑːd ˌhæt/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/hard-hat"
       },
-      "status": "secondary_stress_difference"
+      "status": "secondary_stress_difference",
+      "v1_1_ipa": "/ˈhɑːd ˌhæt/",
+      "v1_1_decision": "adopt reference notation in separate revision"
     },
     {
       "word": "headphones",
@@ -828,7 +1013,9 @@
         "reference_ipa": "/ˈhedfəʊnz/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/headphones"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈhedfəʊnz/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "indicator light",
@@ -843,7 +1030,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole phrase pronunciation, Collins automotive sense; pronunciation applies to the generic collocation, not a claim about the machine's function"
-      }
+      },
+      "v1_1_ipa": "/ˈɪndɪˌkeɪtə laɪt/",
+      "v1_1_decision": "adopt reference notation in separate revision"
     },
     {
       "word": "interviewer",
@@ -855,7 +1044,9 @@
         "reference_ipa": "/ˈɪntəvjuːə/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/interviewer"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈɪntəvjuːə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "jacket",
@@ -870,7 +1061,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈdʒækɪt/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "kettle",
@@ -885,7 +1078,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈketəl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "keyboard",
@@ -900,7 +1095,9 @@
         "reference_ipa": "/ˈkiːbɔːd/",
         "url": "https://dictionary.cambridge.org/uk/pronunciation/english/keyboard"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈkiːbɔːd/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "label",
@@ -915,7 +1112,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈleɪbəl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "laptop",
@@ -929,7 +1128,9 @@
         "reference_ipa": "/ˈlæptɒp/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/laptop"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈlæptɒp/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "librarian",
@@ -941,7 +1142,9 @@
         "reference_ipa": "/laɪˈbreəriən/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/librarian"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/laɪˈbreəriən/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "lift",
@@ -956,7 +1159,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/lɪft/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "lunchbox",
@@ -971,7 +1176,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈlʌntʃbɒks/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "machine",
@@ -986,7 +1193,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/məˈʃiːn/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "magazine",
@@ -998,7 +1207,9 @@
       "evidence": {
         "record": "VIS-04-LANGUAGE-SCREENING.json",
         "scope": "previous segment adjudication; not rechecked in current batch"
-      }
+      },
+      "v1_1_ipa": "/ˌmæɡəˈziːn/",
+      "v1_1_decision": "retain previous supported variant; not a new independent check"
     },
     {
       "word": "map",
@@ -1013,7 +1224,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/mæp/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "marker",
@@ -1029,7 +1242,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈmɑːkə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "meeting table",
@@ -1037,7 +1252,7 @@
       "scenes": [
         32
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1056,7 +1271,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Purpose compound; retain first-component main stress and secondary table stress as a pedagogical choice.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈmiːtɪŋ ˌteɪbəl/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "microphone",
@@ -1068,7 +1295,9 @@
         "reference_ipa": "/ˈmaɪkrəfəʊn/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/microphone"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈmaɪkrəfəʊn/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "microwave",
@@ -1080,7 +1309,9 @@
       "evidence": {
         "record": "VIS-04-LANGUAGE-SCREENING.json",
         "scope": "previous segment adjudication; not rechecked in current batch"
-      }
+      },
+      "v1_1_ipa": "/ˈmaɪkrəweɪv/",
+      "v1_1_decision": "retain previous supported variant; not a new independent check"
     },
     {
       "word": "monitor",
@@ -1095,7 +1326,9 @@
         "reference_ipa": "/ˈmɒnɪtə/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/monitor"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈmɒnɪtə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "mouse",
@@ -1112,7 +1345,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/maʊs/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "mouse mat",
@@ -1127,7 +1362,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈmaʊs ˌmæt/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "mug",
@@ -1144,7 +1381,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/mʌɡ/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "name badge",
@@ -1152,7 +1391,7 @@
       "scenes": [
         35
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1171,7 +1410,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Purpose/type compound; first-component main stress as neutral label reading.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈneɪm bædʒ/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "network switch",
@@ -1179,7 +1430,7 @@
       "scenes": [
         34
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1198,7 +1449,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Type compound; first-component main stress as neutral label reading.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈnetwɜːk swɪtʃ/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "newspaper",
@@ -1210,7 +1473,9 @@
         "reference_ipa": "/ˈnjuːzˌpeɪpə/",
         "url": "https://dictionary.cambridge.org/zht/%E7%99%BC%E9%9F%B3/%E8%8B%B1%E8%AA%9E/newspaper"
       },
-      "status": "secondary_stress_difference"
+      "status": "secondary_stress_difference",
+      "v1_1_ipa": "/ˈnjuːzˌpeɪpə/",
+      "v1_1_decision": "adopt reference notation in separate revision"
     },
     {
       "word": "notebook",
@@ -1227,7 +1492,9 @@
         "reference_ipa": "/ˈnəʊtbʊk/",
         "url": "https://dictionary.cambridge.org/zhs/%E5%8F%91%E9%9F%B3/%E8%8B%B1%E8%AF%AD/notebook"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈnəʊtbʊk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "noticeboard",
@@ -1239,7 +1506,9 @@
         "reference_ipa": "/ˈnəʊtɪsbɔːd/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/noticeboard"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈnəʊtɪsbɔːd/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "office chair",
@@ -1247,7 +1516,7 @@
       "scenes": [
         31
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1266,7 +1535,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Type/purpose compound; first-component main stress as neutral label reading.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈɒfɪs tʃeə/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "pen",
@@ -1286,7 +1567,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/pen/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "pencil",
@@ -1302,7 +1585,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈpensəl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "pencil case",
@@ -1314,7 +1599,9 @@
         "reference_ipa": "/ˈpensəl ˌkeɪs/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/pencil-case"
       },
-      "status": "secondary_stress_difference"
+      "status": "secondary_stress_difference",
+      "v1_1_ipa": "/ˈpensəl ˌkeɪs/",
+      "v1_1_decision": "adopt reference notation in separate revision"
     },
     {
       "word": "phone",
@@ -1329,7 +1616,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/fəʊn/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "plant",
@@ -1346,7 +1635,9 @@
       "evidence": {
         "record": "VIS-04-LANGUAGE-SCREENING.json",
         "scope": "previous segment adjudication; not rechecked in current batch"
-      }
+      },
+      "v1_1_ipa": "/plɑːnt/",
+      "v1_1_decision": "retain previous supported variant; not a new independent check"
     },
     {
       "word": "plate",
@@ -1361,7 +1652,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/pleɪt/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "pliers",
@@ -1376,7 +1669,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈplaɪəz/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "poster",
@@ -1391,7 +1686,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈpəʊstə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "printer",
@@ -1407,7 +1704,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈprɪntə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "projector",
@@ -1420,7 +1719,9 @@
         "reference_ipa": "/prəˈdʒektə/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/projector"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/prəˈdʒektə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "rack",
@@ -1435,7 +1736,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ræk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "reading table",
@@ -1443,7 +1746,7 @@
       "scenes": [
         38
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1462,7 +1765,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Purpose compound; first-component main stress and secondary table stress retained.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈriːdɪŋ ˌteɪbəl/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "reception desk",
@@ -1470,7 +1785,7 @@
       "scenes": [
         36
       ],
-      "status": "pending_direct_reference",
+      "status": "reference_match",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1490,7 +1805,17 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "evidence": {
+        "reference_ipa": "/rɪˈsɛpʃən dɛsk/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/reception-desk",
+        "finding": "Collins uses ɛ rather than Cambridge e for DRESS; identical broad segments and stress after notation normalisation.",
+        "batch": 3,
+        "accessed": "2026-12-14",
+        "scope": "whole expression UK IPA"
+      },
+      "v1_1_ipa": "/rɪˈsepʃən desk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "receptionist",
@@ -1502,7 +1827,9 @@
         "reference_ipa": "/rɪˈsepʃənɪst/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/receptionist"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/rɪˈsepʃənɪst/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "remote control",
@@ -1514,7 +1841,9 @@
         "reference_ipa": "/rɪˌməʊt kənˈtrəʊl/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/remote-control"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/rɪˌməʊt kənˈtrəʊl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "ring binder",
@@ -1527,7 +1856,9 @@
         "reference_ipa": "/ˈrɪŋ ˌbaɪndə/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/ring-binder"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈrɪŋ ˌbaɪndə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "rubber",
@@ -1542,7 +1873,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈrʌbə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "ruler",
@@ -1557,7 +1890,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈruːlə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "safety boots",
@@ -1565,7 +1900,7 @@
       "scenes": [
         40
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1584,7 +1919,19 @@
         "plural_suffix": "/s/",
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Function compound; first-component main stress; plural /s/ after voiceless /t/.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈseɪfti buːts/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "safety goggles",
@@ -1592,7 +1939,7 @@
       "scenes": [
         40
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1611,7 +1958,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Function compound; first-component main stress and secondary goggles stress retained. Collins collocation not whole-entry IPA.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈseɪfti ˌɡɒɡəlz/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "school bag",
@@ -1623,7 +1982,9 @@
         "reference_ipa": "/ˈskuːlbæɡ/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/schoolbag"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈskuːl bæɡ/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "screen",
@@ -1639,7 +2000,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/skriːn/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "screwdriver",
@@ -1651,7 +2014,9 @@
         "reference_ipa": "/ˈskruːˌdraɪvə/",
         "url": "https://dictionary.cambridge.org/uk/pronunciation/english/screwdriver"
       },
-      "status": "secondary_stress_difference"
+      "status": "secondary_stress_difference",
+      "v1_1_ipa": "/ˈskruːˌdraɪvə/",
+      "v1_1_decision": "adopt reference notation in separate revision"
     },
     {
       "word": "server",
@@ -1663,7 +2028,9 @@
         "reference_ipa": "/ˈsɜːvə/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/server"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈsɜːvə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "shelf",
@@ -1678,7 +2045,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ʃelf/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "shirt",
@@ -1693,7 +2062,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ʃɜːt/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "sign-in sheet",
@@ -1701,7 +2072,7 @@
       "scenes": [
         36
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1725,7 +2096,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Compound involving nominal sign-in; retain primary stress on sign as a teaching default; secondary/phrase emphasis may vary.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈsaɪn ɪn ʃiːt/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "sink",
@@ -1740,7 +2123,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/sɪŋk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "socket",
@@ -1756,7 +2141,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈsɒkɪt/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "sofa",
@@ -1771,7 +2158,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈsəʊfə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "spanner",
@@ -1786,7 +2175,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈspænə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "spoon",
@@ -1801,7 +2192,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/spuːn/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "student",
@@ -1816,7 +2209,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈstjuːdənt/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "table",
@@ -1832,7 +2227,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈteɪbəl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "tap",
@@ -1847,7 +2244,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/tæp/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "tape measure",
@@ -1859,7 +2258,9 @@
         "reference_ipa": "/ˈteɪp ˌmeʒə/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/tape-measure"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈteɪp ˌmeʒə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "tea towel",
@@ -1871,7 +2272,9 @@
         "reference_ipa": "/ˈtiː ˌtaʊəl/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/tea-towel"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈtiː ˌtaʊəl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "teacher",
@@ -1886,7 +2289,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈtiːtʃə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "telephone",
@@ -1899,7 +2304,9 @@
         "reference_ipa": "/ˈtelɪfəʊn/",
         "url": "https://dictionary.cambridge.org/uk/pronunciation/english/telephone"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈtelɪfəʊn/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "textbook",
@@ -1911,7 +2318,9 @@
         "reference_ipa": "/ˈtekstbʊk/",
         "url": "https://dictionary.cambridge.org/zht/%E7%99%BC%E9%9F%B3/%E8%8B%B1%E8%AA%9E/textbook"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈtekstbʊk/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "toaster",
@@ -1926,7 +2335,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈtəʊstə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "toolbox",
@@ -1939,7 +2350,9 @@
         "reference_ipa": "/ˈtuːlbɒks/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/toolbox"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈtuːlbɒks/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "trolley",
@@ -1956,7 +2369,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈtrɒli/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "USB hub",
@@ -1964,7 +2379,7 @@
       "scenes": [
         33
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -1983,7 +2398,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Retain letter-name stress of USB, with hub unstressed in this teaching label; phrase-final focus also possible.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˌjuː es ˈbiː hʌb/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "vice",
@@ -1998,7 +2425,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/vaɪs/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "visitor",
@@ -2013,7 +2442,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈvɪzɪtə/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "visitor badge",
@@ -2021,7 +2452,7 @@
       "scenes": [
         36
       ],
-      "status": "pending_direct_reference",
+      "status": "editorial_component_accepted",
       "component_review": {
         "batch": 2,
         "components": [
@@ -2040,7 +2471,19 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "editorial_resolution": {
+        "scope": "editorial acceptance; no complete independent IPA entry",
+        "rule": "Purpose/type compound; first-component main stress as neutral label reading.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+          "https://africa.teachingenglish.org.uk/classroom/pronunciation/snake-or-fly"
+        ],
+        "whole_entry_dictionary_verified": false
+      },
+      "v1_1_ipa": "/ˈvɪzɪtə bædʒ/",
+      "v1_1_decision": "retain rule-backed pedagogical citation form"
     },
     {
       "word": "warning sign",
@@ -2055,7 +2498,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈwɔːnɪŋ saɪn/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "washing-up liquid",
@@ -2067,7 +2512,9 @@
         "reference_ipa": "/ˌwɒʃɪŋˈʌp ˌlɪkwɪd/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/washing-up-liquid"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˌwɒʃɪŋ ˈʌp ˌlɪkwɪd/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "wastepaper bin",
@@ -2075,7 +2522,7 @@
       "scenes": [
         31
       ],
-      "status": "pending_direct_reference",
+      "status": "stress_variant",
       "component_review": {
         "batch": 2,
         "components": [
@@ -2094,7 +2541,17 @@
         "plural_suffix": null,
         "segment_match": true,
         "finding": "Components (and plural suffix if applicable) support the segments; whole-compound stress remains unverified. Do not count as direct reference."
-      }
+      },
+      "evidence": {
+        "reference_ipa": "/ˌweɪstˈpeɪpəbɪn/",
+        "url": "https://www.collinsdictionary.com/dictionary/english-spanish/wastepaper-basket",
+        "finding": "Explicit British IPA for alternative wastepaper bin. Adopt this stress pattern in v1.1 while retaining original v1.0.",
+        "batch": 3,
+        "accessed": "2026-12-14",
+        "scope": "whole expression UK IPA"
+      },
+      "v1_1_ipa": "/ˌweɪstˈpeɪpə bɪn/",
+      "v1_1_decision": "adopt reference notation in separate revision"
     },
     {
       "word": "watch",
@@ -2109,7 +2566,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/wɒtʃ/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "water bottle",
@@ -2123,7 +2582,9 @@
         "reference_ipa": "/ˈwɔːtə ˌbɒtəl/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/water-bottle"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈwɔːtə ˌbɒtəl/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "webcam",
@@ -2135,7 +2596,9 @@
         "reference_ipa": "/ˈwebkæm/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/webcam"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈwebkæm/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "whiteboard",
@@ -2148,7 +2611,9 @@
         "reference_ipa": "/ˈwaɪtbɔːd/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/whiteboard"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈwaɪtbɔːd/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "window",
@@ -2168,7 +2633,9 @@
         "batch": 2,
         "accessed": "2026-12-14",
         "scope": "whole entry UK IPA"
-      }
+      },
+      "v1_1_ipa": "/ˈwɪndəʊ/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "workbench",
@@ -2180,7 +2647,9 @@
         "reference_ipa": "/ˈwɜːkbentʃ/",
         "url": "https://dictionary.cambridge.org/uk/pronunciation/english/workbench"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈwɜːkbentʃ/",
+      "v1_1_decision": "retain existing reference-supported form"
     },
     {
       "word": "worktop",
@@ -2192,7 +2661,9 @@
         "reference_ipa": "/ˈwɜːktɒp/",
         "url": "https://dictionary.cambridge.org/pronunciation/english/worktop"
       },
-      "status": "reference_match"
+      "status": "reference_match",
+      "v1_1_ipa": "/ˈwɜːktɒp/",
+      "v1_1_decision": "retain existing reference-supported form"
     }
   ],
   "titles": [
@@ -2204,7 +2675,8 @@
       "sources": [
         "https://dictionary.cambridge.org/pronunciation/english/office"
       ],
-      "finding": "Exact citation form."
+      "finding": "Exact citation form.",
+      "v1_1_ipa": "/ˈɒfɪs/"
     },
     {
       "scene": 32,
@@ -2215,7 +2687,18 @@
         "https://dictionary.cambridge.org/pronunciation/english/meeting",
         "https://dictionary.cambridge.org/pronunciation/english/room"
       ],
-      "finding": "Component segments verified; whole-compound secondary stress not independently established."
+      "finding": "Component segments verified; whole-compound secondary stress not independently established.",
+      "v1_1_ipa": "/ˈmiːtɪŋ ruːm/",
+      "editorial_resolution": {
+        "rule": "Retain first-part compound stress as neutral label reading; Cambridge meeting-room entry found but IPA not retrieved, so not direct evidence.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds"
+        ],
+        "whole_phrase_reference": false,
+        "not_a_unique_mandatory_stress": true,
+        "usage_reference": "https://dictionary.cambridge.org/pronunciation/english/meeting-room"
+      }
     },
     {
       "scene": 33,
@@ -2226,7 +2709,17 @@
         "https://dictionary.cambridge.org/pronunciation/english/developer",
         "https://dictionary.cambridge.org/pronunciation/english/workspace"
       ],
-      "finding": "Component segments and lexical stress supported; phrase-level emphasis varies."
+      "finding": "Component segments and lexical stress supported; phrase-level emphasis varies.",
+      "v1_1_ipa": "/dɪˈveləpə ˈwɜːkspeɪs/",
+      "editorial_resolution": {
+        "rule": "Retain lexical stress of both developer and workspace; descriptive two-word title with variable phrase emphasis.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds"
+        ],
+        "whole_phrase_reference": false,
+        "not_a_unique_mandatory_stress": true
+      }
     },
     {
       "scene": 34,
@@ -2237,7 +2730,17 @@
         "https://dictionary.cambridge.org/pronunciation/english/server",
         "https://dictionary.cambridge.org/pronunciation/english/room"
       ],
-      "finding": "Component forms supported; compound stress remains to be verified."
+      "finding": "Component forms supported; compound stress remains to be verified.",
+      "v1_1_ipa": "/ˈsɜːvə ruːm/",
+      "editorial_resolution": {
+        "rule": "Retain first-part stress as a purpose/type compound; context can shift emphasis.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds"
+        ],
+        "whole_phrase_reference": false,
+        "not_a_unique_mandatory_stress": true
+      }
     },
     {
       "scene": 35,
@@ -2250,7 +2753,17 @@
         "https://www.collinsdictionary.com/dictionary/english/job-interview"
       ],
       "finding": "Collins whole-phrase UK IPA confirms segment sequence but differs from printed stress allocation. Retain as open stress variant for consolidated revision; do not treat as exact match.",
-      "reference_ipa": "/dʒɒb ˈɪntəˌvjuː/"
+      "reference_ipa": "/dʒɒb ˈɪntəˌvjuː/",
+      "v1_1_ipa": "/ˈdʒɒb ˌɪntəvjuː/",
+      "editorial_resolution": {
+        "rule": "Retain original first-part stress as pedagogical neutral compound reading; Collins alternate stress allocation remains documented.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds"
+        ],
+        "whole_phrase_reference": true,
+        "not_a_unique_mandatory_stress": true
+      }
     },
     {
       "scene": 36,
@@ -2260,7 +2773,8 @@
       "sources": [
         "https://dictionary.cambridge.org/pronunciation/english/reception"
       ],
-      "finding": "Exact citation form."
+      "finding": "Exact citation form.",
+      "v1_1_ipa": "/rɪˈsepʃən/"
     },
     {
       "scene": 37,
@@ -2271,7 +2785,18 @@
         "https://dictionary.cambridge.org/pronunciation/english/break",
         "https://dictionary.cambridge.org/pronunciation/english/room"
       ],
-      "finding": "Component segments supported; whole phrase and regional preference not established by these entries."
+      "finding": "Component segments supported; whole phrase and regional preference not established by these entries.",
+      "v1_1_ipa": "/ˈbreɪk ruːm/",
+      "editorial_resolution": {
+        "rule": "Retain first-part compound stress; Collins confirms UK usage but its retrieved entry did not provide IPA.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds"
+        ],
+        "whole_phrase_reference": false,
+        "not_a_unique_mandatory_stress": true,
+        "usage_reference": "https://www.collinsdictionary.com/dictionary/english/break-room"
+      }
     },
     {
       "scene": 38,
@@ -2281,7 +2806,8 @@
       "sources": [
         "https://dictionary.cambridge.org/pronunciation/english/library"
       ],
-      "finding": "Exact citation form."
+      "finding": "Exact citation form.",
+      "v1_1_ipa": "/ˈlaɪbrəri/"
     },
     {
       "scene": 39,
@@ -2291,7 +2817,8 @@
       "sources": [
         "https://dictionary.cambridge.org/pronunciation/english/classroom"
       ],
-      "finding": "Exact citation form."
+      "finding": "Exact citation form.",
+      "v1_1_ipa": "/ˈklɑːsruːm/"
     },
     {
       "scene": 40,
@@ -2302,7 +2829,17 @@
         "https://dictionary.cambridge.org/pronunciation/english/factory",
         "https://dictionary.cambridge.org/pronunciation/english/workshop"
       ],
-      "finding": "Both component forms supported; phrase-level stress varies."
+      "finding": "Both component forms supported; phrase-level stress varies.",
+      "v1_1_ipa": "/ˈfæktəri ˈwɜːkʃɒp/",
+      "editorial_resolution": {
+        "rule": "Retain lexical stress of factory and workshop; descriptive title, phrase emphasis may vary.",
+        "references": [
+          "https://dictionary.cambridge.org/us/grammar/british-grammar/compound",
+          "https://dictionary.cambridge.org/grammar/british-grammar/compounds"
+        ],
+        "whole_phrase_reference": false,
+        "not_a_unique_mandatory_stress": true
+      }
     }
   ],
   "connected_speech": {
@@ -2530,14 +3067,13 @@
       }
     ]
   },
-  "decision": "Preserve exact source and PDF bytes. Five secondary stress consistency differences and one whole-title stress variant now recorded; assess together after remaining phrase-level evidence. All 131 pairs have direct/prior or component/inflection segment support, but 21 are not whole-entry verified. Five titles still component-only; one whole-title stress variant remains. No listening or physical acceptance.",
+  "decision": "Complete bounded editorial review; adopt six dictionary-supported stress notation changes in separate v1.1 candidate. Keep all original sources, photos and PDF unchanged. All 131 distinct pairs and 10 titles have editorial decisions; 18 entries and five titles remain component-only, not full-entry dictionary verified. Nine earlier targeted adjudications remain distinct; no new exhaustive independent stress/listening assessment of those nine. No repeated searches for unsupported whole-compound IPA absent new evidence. Listening/physical print/actual binary delivery remain open.",
   "unavailable_direct_entries": [
     "barcode scanner",
     "blinds",
     "cable tray",
     "ceiling light",
     "desk lamp",
-    "emergency stop",
     "floor tile",
     "floor vent",
     "gloves",
@@ -2546,15 +3082,13 @@
     "network switch",
     "office chair",
     "reading table",
-    "reception desk",
     "safety boots",
     "safety goggles",
     "sign-in sheet",
     "USB hub",
-    "visitor badge",
-    "wastepaper bin"
+    "visitor badge"
   ],
-  "limitations": "Retrieved search text with explicit UK IPA only; inaccessible or collocation-only pages did not count as whole-entry references. Prior nine segment adjudications not reclassified as complete stress checks. Whole-phrase stress may vary and is not established by components; physical and listening review remain open. No new binary transfer or re-render.",
+  "limitations": "Direct evidence counts reflect retrieved whole-expression UK IPA or documented prior targeted review, not an independent human linguist. General compound stress rules are tendencies; inflection and context matter. Some pages unavailable or only definitions/collocations. Five title component-only entries and 18 vocabulary items remain without whole-entry evidence; not claimed independently verified. v1.1 is a local candidate, not remote publication.",
   "updated_date": "2026-12-14",
   "batches": [
     {
@@ -2569,6 +3103,64 @@
       "matches": 58,
       "secondary_stress_differences": 1,
       "components_only": 21
+    },
+    {
+      "n": 3,
+      "direct": 3,
+      "matches": 1,
+      "notation_variant": 1,
+      "stress_variant": 1,
+      "component_editorial_resolutions": 18
     }
-  ]
+  ],
+  "revision": {
+    "version": "v1.1",
+    "original_pdf_sha256": "b03a960b945555cc7703894c0967624985b342d8a7fd10ac622d214a1cc1d880",
+    "candidate_pdf_sha256": "cb409611c8b8d104c880cb248f57ab397c67f008e0e10bc491986d9868988e2d",
+    "changes": [
+      {
+        "scene": 31,
+        "word": "wastepaper bin",
+        "before": "/ˈweɪstpeɪpə bɪn/",
+        "after": "/ˌweɪstˈpeɪpə bɪn/",
+        "url": "https://www.collinsdictionary.com/dictionary/english-spanish/wastepaper-basket"
+      },
+      {
+        "scene": 34,
+        "word": "indicator light",
+        "before": "/ˈɪndɪkeɪtə laɪt/",
+        "after": "/ˈɪndɪˌkeɪtə laɪt/",
+        "url": "https://www.collinsdictionary.com/us/dictionary/english/indicator-light"
+      },
+      {
+        "scene": 38,
+        "word": "newspaper",
+        "before": "/ˈnjuːzpeɪpə/",
+        "after": "/ˈnjuːzˌpeɪpə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/newspaper"
+      },
+      {
+        "scene": 39,
+        "word": "pencil case",
+        "before": "/ˈpensəl keɪs/",
+        "after": "/ˈpensəl ˌkeɪs/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/pencil-case"
+      },
+      {
+        "scene": 40,
+        "word": "hard hat",
+        "before": "/ˈhɑːd hæt/",
+        "after": "/ˈhɑːd ˌhæt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/hard-hat"
+      },
+      {
+        "scene": 40,
+        "word": "screwdriver",
+        "before": "/ˈskruːdraɪvə/",
+        "after": "/ˈskruːˌdraɪvə/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/screwdriver"
+      }
+    ],
+    "original_sources_preserved": true
+  }
 }

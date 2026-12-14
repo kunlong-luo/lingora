@@ -1,0 +1,304 @@
+{
+  "n": 33,
+  "title": "Developer workspace",
+  "ipa": "/dɪˈveləpə ˈwɜːkspeɪs/",
+  "photo": "EN-033.png",
+  "labels": [
+    [
+      "monitor",
+      "/ˈmɒnɪtə/",
+      [
+        650,
+        330
+      ],
+      [
+        470,
+        100
+      ]
+    ],
+    [
+      "laptop",
+      "/ˈlæptɒp/",
+      [
+        320,
+        565
+      ],
+      [
+        200,
+        470
+      ]
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/",
+      [
+        927,
+        670
+      ],
+      [
+        775,
+        740
+      ]
+    ],
+    [
+      "mouse",
+      "/maʊs/",
+      [
+        1194,
+        631
+      ],
+      [
+        1170,
+        685
+      ]
+    ],
+    [
+      "headphones",
+      "/ˈhedfəʊnz/",
+      [
+        1224,
+        511
+      ],
+      [
+        1290,
+        565
+      ]
+    ],
+    [
+      "webcam",
+      "/ˈwebkæm/",
+      [
+        765,
+        198
+      ],
+      [
+        795,
+        115
+      ]
+    ],
+    [
+      "microphone",
+      "/ˈmaɪkrəfəʊn/",
+      [
+        1035,
+        499
+      ],
+      [
+        950,
+        370
+      ]
+    ],
+    [
+      "desk",
+      "/desk/",
+      [
+        820,
+        845
+      ],
+      [
+        750,
+        900
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        1430,
+        790
+      ],
+      [
+        1340,
+        890
+      ]
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/",
+      [
+        590,
+        850
+      ],
+      [
+        440,
+        920
+      ]
+    ],
+    [
+      "mug",
+      "/mʌɡ/",
+      [
+        645,
+        675
+      ],
+      [
+        455,
+        680
+      ]
+    ],
+    [
+      "desk lamp",
+      "/ˈdesk læmp/",
+      [
+        325,
+        198
+      ],
+      [
+        50,
+        85
+      ]
+    ],
+    [
+      "computer",
+      "/kəmˈpjuːtə/",
+      [
+        1370,
+        350
+      ],
+      [
+        1300,
+        185
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "mouse mat",
+      "/ˈmaʊs ˌmæt/",
+      [
+        1100,
+        735
+      ],
+      [
+        1080,
+        780
+      ]
+    ],
+    [
+      "cable",
+      "/ˈkeɪbəl/",
+      [
+        205,
+        777
+      ],
+      [
+        160,
+        735
+      ]
+    ],
+    [
+      "charger",
+      "/ˈtʃɑːdʒə/",
+      [
+        47,
+        730
+      ],
+      [
+        45,
+        800
+      ]
+    ],
+    [
+      "socket",
+      "/ˈsɒkɪt/",
+      [
+        137,
+        713
+      ],
+      [
+        105,
+        650
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        650,
+        798
+      ],
+      [
+        720,
+        810
+      ]
+    ],
+    [
+      "phone",
+      "/fəʊn/",
+      [
+        285,
+        852
+      ],
+      [
+        345,
+        930
+      ]
+    ],
+    [
+      "USB hub",
+      "/ˌjuː es ˈbiː hʌb/",
+      [
+        754,
+        600
+      ],
+      [
+        770,
+        565
+      ]
+    ]
+  ],
+  "phrases": [
+    "write some code",
+    "fix a bug",
+    "run a test",
+    "save a file",
+    "open a terminal",
+    "check the logs",
+    "review the code",
+    "join a call",
+    "plug in the charger",
+    "use a keyboard",
+    "restart the computer",
+    "push a change"
+  ],
+  "adj": [
+    "fast / slow",
+    "online / offline",
+    "simple / complex"
+  ],
+  "prep": [
+    "on the screen",
+    "at the desk",
+    "next to the laptop",
+    "behind the monitor"
+  ],
+  "sent": [
+    "I'm working on a new feature.",
+    "Could you check this code?",
+    "There's a bug in the app.",
+    "I'll run the tests again.",
+    "The server is back online.",
+    "Let's fix this issue first."
+  ],
+  "cs": [
+    [
+      "I'm WORKING‿on a new FEATURE.",
+      "Linking: working‿on"
+    ],
+    [
+      "There's a BUG‿in the APP.",
+      "Linking: bug‿in"
+    ],
+    [
+      "I'll RUN the TESTS again.",
+      "Contraction: I will"
+    ]
+  ],
+  "q": [
+    "What is on the desk?",
+    "What do you use to type?",
+    "What are you working on?"
+  ],
+  "challenge": "Describe your workspace.",
+  "volume": "WORK & STUDY"
+}

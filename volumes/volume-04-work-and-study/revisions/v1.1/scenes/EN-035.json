@@ -1,0 +1,304 @@
+{
+  "n": 35,
+  "title": "Job interview",
+  "ipa": "/ˈdʒɒb ˌɪntəvjuː/",
+  "photo": "EN-035.png",
+  "labels": [
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        421,
+        190
+      ],
+      [
+        20,
+        70
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        744,
+        100
+      ],
+      [
+        815,
+        20
+      ]
+    ],
+    [
+      "door",
+      "/dɔː/",
+      [
+        1460,
+        180
+      ],
+      [
+        1390,
+        80
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        640,
+        350
+      ],
+      [
+        560,
+        200
+      ]
+    ],
+    [
+      "interviewer",
+      "/ˈɪntəvjuːə/",
+      [
+        340,
+        427
+      ],
+      [
+        345,
+        275
+      ]
+    ],
+    [
+      "candidate",
+      "/ˈkændɪdət/",
+      [
+        1350,
+        290
+      ],
+      [
+        1260,
+        165
+      ]
+    ],
+    [
+      "CV",
+      "/ˌsiː ˈviː/",
+      [
+        735,
+        514
+      ],
+      [
+        675,
+        415
+      ]
+    ],
+    [
+      "laptop",
+      "/ˈlæptɒp/",
+      [
+        510,
+        650
+      ],
+      [
+        385,
+        555
+      ]
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/",
+      [
+        175,
+        809
+      ],
+      [
+        22,
+        875
+      ]
+    ],
+    [
+      "folder",
+      "/ˈfəʊldə/",
+      [
+        880,
+        780
+      ],
+      [
+        740,
+        845
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        40,
+        460
+      ],
+      [
+        15,
+        500
+      ]
+    ],
+    [
+      "table",
+      "/ˈteɪbəl/",
+      [
+        520,
+        915
+      ],
+      [
+        400,
+        950
+      ]
+    ],
+    [
+      "bag",
+      "/bæɡ/",
+      [
+        1120,
+        945
+      ],
+      [
+        1230,
+        930
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "glass",
+      "/ɡlɑːs/",
+      [
+        644,
+        661
+      ],
+      [
+        610,
+        725
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        725,
+        632
+      ],
+      [
+        766,
+        650
+      ]
+    ],
+    [
+      "watch",
+      "/wɒtʃ/",
+      [
+        1109,
+        744
+      ],
+      [
+        1090,
+        800
+      ]
+    ],
+    [
+      "jacket",
+      "/ˈdʒækɪt/",
+      [
+        1397,
+        694
+      ],
+      [
+        1460,
+        660
+      ]
+    ],
+    [
+      "shirt",
+      "/ʃɜːt/",
+      [
+        1281,
+        489
+      ],
+      [
+        1335,
+        545
+      ]
+    ],
+    [
+      "name badge",
+      "/ˈneɪm bædʒ/",
+      [
+        285,
+        575
+      ],
+      [
+        300,
+        510
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        235,
+        786
+      ],
+      [
+        280,
+        745
+      ]
+    ]
+  ],
+  "phrases": [
+    "apply for a job",
+    "introduce yourself",
+    "talk about experience",
+    "answer a question",
+    "give an example",
+    "explain your skills",
+    "ask about the role",
+    "discuss the salary",
+    "take a seat",
+    "hand over your CV",
+    "make eye contact",
+    "thank the interviewer"
+  ],
+  "adj": [
+    "confident / nervous",
+    "formal / informal",
+    "experienced / inexperienced"
+  ],
+  "prep": [
+    "at the table",
+    "across the table",
+    "on the table",
+    "by the door"
+  ],
+  "sent": [
+    "Thank you for inviting me.",
+    "I've worked in software for years.",
+    "Could you tell me about the role?",
+    "I enjoy solving problems.",
+    "When would I start?",
+    "It was nice to meet you."
+  ],
+  "cs": [
+    [
+      "Thank you for‿INVITING me.",
+      "Linking r; weak for /fər/"
+    ],
+    [
+      "Could you TELL me about the ROLE?",
+      "Weak the /ðə/"
+    ],
+    [
+      "It was NICE to MEET you.",
+      "Weak to /tə/"
+    ]
+  ],
+  "q": [
+    "Who is asking questions?",
+    "What is on the table?",
+    "How would you introduce yourself?"
+  ],
+  "challenge": "Introduce yourself at an interview.",
+  "volume": "WORK & STUDY"
+}

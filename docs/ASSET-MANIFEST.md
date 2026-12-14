@@ -17,7 +17,7 @@ Status is per actual Git path, not conversation history. All source photos were 
 
 ## Current Volume 04 checkpoint (local only)
 
-VIS-04 remains READY (local digital production complete; acceptance/delivery pending): ten digitally checked local pages/photos EN-031–040, complete ten-page A4 PDF and ten matching anchored drafts in Git. No scene photo production remains. Canonical promotion, remote photo/PDF binaries, exhaustive independent dictionary/listening QA and physical-print validation remain pending. Do not start VIS-05 or EDU-04 until applicable gates pass.
+VIS-04 remains BLOCKED on final delivery/physical evidence; local digital production and bounded editorial review complete. See current revision status below.
 [Machine-readable checkpoint](VIS-04-CHECKPOINT.json) records 30 core assets, two exact scripts, the ten-page complete PDF, the full ZIP SHA-256, and twelve remote text/script paths. A local hash is not evidence of a remote binary. Historical import records below remain unchanged.
 
 ## Verified binary paths
@@ -134,3 +134,8 @@ Independent dictionary review batch 1 (2026-12-14): explicit UK IPA evidence for
 Dictionary batch 2: 59 new whole-entry UK IPA references (58 matches and one secondary-stress difference); remaining 21 entries have component/inflection segment evidence, not whole-entry stress verification. Cumulative 110/131 distinct pairs with direct or prior targeted evidence (177/200 occurrences); all 131 have segment evidence or derivation. Five secondary-stress differences and one Job interview title stress variant are recorded for a consolidated revision. Five titles still component-only. Source and PDF unchanged; listening, physical printing, canonical promotion and remote binary delivery remain open. VIS-04 not closed.
 
 [Updated evidence ledger](VIS-04-DICTIONARY-REVIEW.json). Next: resolve remaining whole-entry or phrase-stress evidence, review prior nine segment adjudications for stress, decide revision policy, and address outstanding actual delivery/print gates. Do not repeat accepted visual production.
+
+## VIS-04 — v1.1 revision and bounded editorial completion
+VIS-04 local digital production and bounded editorial review are complete; v1.1 is a separate digitally validated candidate, not a released or canonical volume. All 131 distinct word–IPA pairs (200 occurrences), ten title IPAs and 30 connected-speech annotations have editorial decisions. Evidence: 104 direct whole-expression references plus nine prior targeted adjudications (113/131, covering 180/200 occurrences); 18 vocabulary entries and five titles retain explicit component/inflection-rule evidence, not whole-entry independent verification. Six stress notation changes across five pages; original v1.0 source/photo/PDF bytes preserved. v1.1 geometry 10/10, 30/30 merged raster comparisons, and 5/5 original unaffected pages pixel-identical; only six IPA strings differ in extracted teaching text. No new remote binary, physical-print, rights/distribution or independent listening acceptance. Preserve original acceptance requirements and do not count either version as durably delivered. No further scene generation or repeated broad dictionary searches without new evidence.
+
+[v1.1 revision manifest](VIS-04-REVISION-v1.1.json) · [Updated language evidence](VIS-04-DICTIONARY-REVIEW.json).

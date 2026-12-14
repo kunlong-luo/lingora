@@ -1,0 +1,304 @@
+{
+  "n": 39,
+  "title": "Classroom",
+  "ipa": "/ˈklɑːsruːm/",
+  "photo": "EN-039.png",
+  "labels": [
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        235,
+        185
+      ],
+      [
+        22,
+        115
+      ]
+    ],
+    [
+      "map",
+      "/mæp/",
+      [
+        486,
+        280
+      ],
+      [
+        410,
+        140
+      ]
+    ],
+    [
+      "projector",
+      "/prəˈdʒektə/",
+      [
+        712,
+        77
+      ],
+      [
+        480,
+        24
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1043,
+        98
+      ],
+      [
+        1100,
+        25
+      ]
+    ],
+    [
+      "whiteboard",
+      "/ˈwaɪtbɔːd/",
+      [
+        945,
+        245
+      ],
+      [
+        820,
+        150
+      ]
+    ],
+    [
+      "teacher",
+      "/ˈtiːtʃə/",
+      [
+        710,
+        353
+      ],
+      [
+        570,
+        265
+      ]
+    ],
+    [
+      "student",
+      "/ˈstjuːdənt/",
+      [
+        1190,
+        440
+      ],
+      [
+        950,
+        490
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        45,
+        723
+      ],
+      [
+        15,
+        505
+      ]
+    ],
+    [
+      "school bag",
+      "/ˈskuːl bæɡ/",
+      [
+        275,
+        798
+      ],
+      [
+        135,
+        900
+      ]
+    ],
+    [
+      "textbook",
+      "/ˈtekstbʊk/",
+      [
+        754,
+        774
+      ],
+      [
+        535,
+        620
+      ]
+    ],
+    [
+      "pencil case",
+      "/ˈpensəl ˌkeɪs/",
+      [
+        1340,
+        675
+      ],
+      [
+        1290,
+        530
+      ]
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/",
+      [
+        1410,
+        861
+      ],
+      [
+        1360,
+        780
+      ]
+    ],
+    [
+      "desk",
+      "/desk/",
+      [
+        550,
+        945
+      ],
+      [
+        395,
+        925
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "marker",
+      "/ˈmɑːkə/",
+      [
+        868,
+        398
+      ],
+      [
+        925,
+        355
+      ]
+    ],
+    [
+      "rubber",
+      "/ˈrʌbə/",
+      [
+        1126,
+        897
+      ],
+      [
+        1195,
+        912
+      ]
+    ],
+    [
+      "pencil",
+      "/ˈpensəl/",
+      [
+        1282,
+        783
+      ],
+      [
+        1260,
+        755
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        1000,
+        878
+      ],
+      [
+        930,
+        900
+      ]
+    ],
+    [
+      "ruler",
+      "/ˈruːlə/",
+      [
+        1155,
+        953
+      ],
+      [
+        1260,
+        995
+      ]
+    ],
+    [
+      "poster",
+      "/ˈpəʊstə/",
+      [
+        1250,
+        255
+      ],
+      [
+        1320,
+        230
+      ]
+    ],
+    [
+      "door",
+      "/dɔː/",
+      [
+        1465,
+        238
+      ],
+      [
+        1440,
+        190
+      ]
+    ]
+  ],
+  "phrases": [
+    "open your book",
+    "listen to the teacher",
+    "raise your hand",
+    "ask a question",
+    "answer a question",
+    "write a sentence",
+    "read aloud",
+    "work in pairs",
+    "practise speaking",
+    "check your answers",
+    "do your homework",
+    "take a test"
+  ],
+  "adj": [
+    "easy / difficult",
+    "right / wrong",
+    "clear / unclear"
+  ],
+  "prep": [
+    "at the front",
+    "on the board",
+    "under the desk",
+    "next to a student"
+  ],
+  "sent": [
+    "Could you say that again?",
+    "What does this word mean?",
+    "How do you spell it?",
+    "I don't understand this sentence.",
+    "Let's practise in pairs.",
+    "I've finished my homework."
+  ],
+  "cs": [
+    [
+      "Could you SAY that‿again?",
+      "Linking: that‿again"
+    ],
+    [
+      "What does this WORD MEAN?",
+      "Weak does /dəz/ possible"
+    ],
+    [
+      "How do you SPELL‿it?",
+      "Linking: spell‿it"
+    ]
+  ],
+  "q": [
+    "What is the teacher doing?",
+    "What is on your desk?",
+    "How do you ask for help?"
+  ],
+  "challenge": "Describe an English lesson.",
+  "volume": "WORK & STUDY"
+}

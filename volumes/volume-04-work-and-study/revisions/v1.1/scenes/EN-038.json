@@ -1,0 +1,304 @@
+{
+  "n": 38,
+  "title": "Library",
+  "ipa": "/ˈlaɪbrəri/",
+  "photo": "EN-038.png",
+  "labels": [
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        385,
+        75
+      ],
+      [
+        20,
+        15
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        721,
+        95
+      ],
+      [
+        795,
+        25
+      ]
+    ],
+    [
+      "bookshelf",
+      "/ˈbʊkʃelf/",
+      [
+        1070,
+        260
+      ],
+      [
+        975,
+        95
+      ]
+    ],
+    [
+      "librarian",
+      "/laɪˈbreəriən/",
+      [
+        294,
+        350
+      ],
+      [
+        280,
+        120
+      ]
+    ],
+    [
+      "monitor",
+      "/ˈmɒnɪtə/",
+      [
+        185,
+        365
+      ],
+      [
+        12,
+        235
+      ]
+    ],
+    [
+      "counter",
+      "/ˈkaʊntə/",
+      [
+        340,
+        570
+      ],
+      [
+        150,
+        610
+      ]
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/",
+      [
+        1000,
+        653
+      ],
+      [
+        1000,
+        690
+      ]
+    ],
+    [
+      "desk lamp",
+      "/ˈdesk læmp/",
+      [
+        1206,
+        428
+      ],
+      [
+        1280,
+        275
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        750,
+        652
+      ],
+      [
+        700,
+        565
+      ]
+    ],
+    [
+      "reading table",
+      "/ˈriːdɪŋ ˌteɪbəl/",
+      [
+        1158,
+        973
+      ],
+      [
+        1170,
+        930
+      ]
+    ],
+    [
+      "newspaper",
+      "/ˈnjuːzˌpeɪpə/",
+      [
+        337,
+        770
+      ],
+      [
+        125,
+        685
+      ]
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/",
+      [
+        1135,
+        825
+      ],
+      [
+        1210,
+        760
+      ]
+    ],
+    [
+      "book",
+      "/bʊk/",
+      [
+        740,
+        799
+      ],
+      [
+        565,
+        690
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "barcode scanner",
+      "/ˈbɑːkəʊd ˌskænə/",
+      [
+        325,
+        425
+      ],
+      [
+        390,
+        455
+      ]
+    ],
+    [
+      "printer",
+      "/ˈprɪntə/",
+      [
+        55,
+        442
+      ],
+      [
+        55,
+        350
+      ]
+    ],
+    [
+      "backpack",
+      "/ˈbækpæk/",
+      [
+        705,
+        428
+      ],
+      [
+        745,
+        360
+      ]
+    ],
+    [
+      "pencil",
+      "/ˈpensəl/",
+      [
+        1065,
+        805
+      ],
+      [
+        1185,
+        790
+      ]
+    ],
+    [
+      "bookmark",
+      "/ˈbʊkmɑːk/",
+      [
+        820,
+        911
+      ],
+      [
+        890,
+        965
+      ]
+    ],
+    [
+      "magazine",
+      "/ˌmæɡəˈziːn/",
+      [
+        376,
+        890
+      ],
+      [
+        475,
+        970
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        1290,
+        652
+      ],
+      [
+        1450,
+        590
+      ]
+    ]
+  ],
+  "phrases": [
+    "borrow a book",
+    "return a book",
+    "show your card",
+    "look for a title",
+    "read a magazine",
+    "use the computer",
+    "find a seat",
+    "study quietly",
+    "take some notes",
+    "ask the librarian",
+    "renew a book",
+    "keep your voice down"
+  ],
+  "adj": [
+    "quiet / noisy",
+    "available / unavailable",
+    "old / new"
+  ],
+  "prep": [
+    "on the shelf",
+    "at the counter",
+    "between the shelves",
+    "by the window"
+  ],
+  "sent": [
+    "Can I borrow this book?",
+    "When is it due back?",
+    "Where are the English books?",
+    "I'd like to renew this book.",
+    "Is anyone sitting here?",
+    "Please keep your voice down."
+  ],
+  "cs": [
+    [
+      "Can‿I BORROW this BOOK?",
+      "Weak can /kən/; linking"
+    ],
+    [
+      "When‿is‿it DUE BACK?",
+      "Linking between words"
+    ],
+    [
+      "I'd LIKE to reNEW this BOOK.",
+      "Weak to /tə/"
+    ]
+  ],
+  "q": [
+    "What can you borrow?",
+    "Where is the reading table?",
+    "What do you like to read?"
+  ],
+  "challenge": "Describe your visit to a library.",
+  "volume": "WORK & STUDY"
+}
