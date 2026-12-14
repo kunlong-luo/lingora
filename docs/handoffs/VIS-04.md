@@ -2,7 +2,7 @@
 
 Base main `48088488610e0aefdad63bc51d6d1bc6222553f2`. Scope EN-031–040 only. VIS-04 remains READY to resume; not DONE. No VIS-05, EDU-04 or audio task was started.
 
-## Current state — v1.1 candidate validated locally; final delivery blocked
+## Current state — v1.1 staging verified; final delivery blocked
 
 VIS-04 remains BLOCKED on final delivery/physical evidence; local digital production and bounded editorial review complete. See current revision status below.
 
@@ -97,3 +97,9 @@ VIS-04 local digital production and bounded editorial review are complete; v1.1 
 
 ### Next executable step
 Do not start VIS-05 or EDU-04 in this session. Resume VIS-04 only when a verified binary-transfer channel and/or actual acceptance evidence is available. Retain v1.0 originals and v1.1 candidate with separate checksums. Remaining whole-entry references are explicitly recorded rather than repeatedly searched; independent listening/print/rights and remote canonical pairing remain open. The next distinct task requires the plan's acceptance/authorization gates. Never report another identical staging or search attempt as new production.
+
+
+## Current executable delivery gate
+v1.1 delivery preparation (2026-12-14): supplied 98,754,357-byte archive matches the revision manifest; 34/34 member Git blob IDs match, including the two scripts and QA record. New `scripts/prepare_vis04_v11_import.py` verifies the exact v1.1 ZIP, stages 21 proposed files and refuses wrong version, incorrect archive/member hashes and existing output. Local staged readback 21/21 passed. Tests used the local manifest projection cross-checked against all remote member IDs; this is not actual GitHub binary delivery. Current main still has ten v1.1 versioned JSONs and zero canonical photos/scenes/full PDFs for Volume 04. No new network/authenticated transfer channel or actual print/listening evidence. VIS-04 stays BLOCKED; do not repeat completed local checks without changed inputs. No downstream task started in this session.
+
+Use [v1.1 delivery QA](../VIS-04-DELIVERY-v1.1-QA.json) and [runbook](../VIS-04-DELIVERY.md). With unchanged inputs and unavailable transfer/print evidence, no further productive VIS-04 action remains. The independently READY VIS-05 is the next visual production task if the owner chooses to proceed in a separate session while VIS-04 remains blocked. EDU-04 still requires the canonical text handoff; do not falsely close VIS-04.

@@ -45,3 +45,13 @@ VIS-04 local digital production and bounded editorial review are complete; v1.1 
 
 ### Version-aware delivery
 `scripts/prepare_vis04_import.py` and the original delivery QA remain v1.0-specific; do not feed the v1.1 ZIP into that original manifest. v1.1 has its own 34-member archive and manifest. Verify the v1.1 archive SHA-256, CRC, exact ten photo/ten JSON/ten single-page PDF member hashes, the candidate full-PDF hash and exact source blob IDs in the v1.1 revision manifest. Before canonical promotion select one release candidate explicitly, review the actual print sample and rights/distribution evidence, then transfer its exact binaries to the verified target paths. Do not overwrite v1.0 originals or mix versioned source with the other PDF. No remote transfer claimed.
+
+
+## v1.1 tested staging tool — current delivery entry point
+v1.1 delivery preparation (2026-12-14): supplied 98,754,357-byte archive matches the revision manifest; 34/34 member Git blob IDs match, including the two scripts and QA record. New `scripts/prepare_vis04_v11_import.py` verifies the exact v1.1 ZIP, stages 21 proposed files and refuses wrong version, incorrect archive/member hashes and existing output. Local staged readback 21/21 passed. Tests used the local manifest projection cross-checked against all remote member IDs; this is not actual GitHub binary delivery. Current main still has ten v1.1 versioned JSONs and zero canonical photos/scenes/full PDFs for Volume 04. No new network/authenticated transfer channel or actual print/listening evidence. VIS-04 stays BLOCKED; do not repeat completed local checks without changed inputs. No downstream task started in this session.
+
+```sh
+python scripts/prepare_vis04_v11_import.py /path/to/Lingora_VIS-04_EN-031-040_v1.1_source.zip --manifest docs/VIS-04-REVISION-v1.1.json --output /path/to/new-vis04-v11-stage
+```
+
+Omit `--output` for verification only. Use a new staging directory; the script never pushes, promotes sources or changes existing files. The proposed canonical paths are listed with exact hashes in [v1.1 delivery QA](VIS-04-DELIVERY-v1.1-QA.json). Do not run the v1.0 tool on the v1.1 archive. A future authenticated delivery must verify actual remote paths and preserve both original versions. Physical print is still untested. If neither delivery nor acceptance evidence is available, leave this task blocked rather than generating more staging reports.

@@ -46,6 +46,13 @@
       "listening_review": false,
       "original_bytes_preserved": true,
       "full_entry_evidence_incomplete": true
+    },
+    "v11_delivery_preparation": {
+      "record": "VIS-04-DELIVERY-v1.1-QA.json",
+      "verified_members": 34,
+      "staged_readback": "21/21",
+      "remote_uploaded": false,
+      "script": "scripts/prepare_vis04_v11_import.py"
     }
   },
   "assets": [

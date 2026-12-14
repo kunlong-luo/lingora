@@ -139,3 +139,7 @@ Dictionary batch 2: 59 new whole-entry UK IPA references (58 matches and one sec
 VIS-04 local digital production and bounded editorial review are complete; v1.1 is a separate digitally validated candidate, not a released or canonical volume. All 131 distinct word–IPA pairs (200 occurrences), ten title IPAs and 30 connected-speech annotations have editorial decisions. Evidence: 104 direct whole-expression references plus nine prior targeted adjudications (113/131, covering 180/200 occurrences); 18 vocabulary entries and five titles retain explicit component/inflection-rule evidence, not whole-entry independent verification. Six stress notation changes across five pages; original v1.0 source/photo/PDF bytes preserved. v1.1 geometry 10/10, 30/30 merged raster comparisons, and 5/5 original unaffected pages pixel-identical; only six IPA strings differ in extracted teaching text. No new remote binary, physical-print, rights/distribution or independent listening acceptance. Preserve original acceptance requirements and do not count either version as durably delivered. No further scene generation or repeated broad dictionary searches without new evidence.
 
 [v1.1 revision manifest](VIS-04-REVISION-v1.1.json) · [Updated language evidence](VIS-04-DICTIONARY-REVIEW.json).
+
+
+## VIS-04 v1.1 proposed delivery paths
+[Delivery QA](VIS-04-DELIVERY-v1.1-QA.json) lists the 21 proposed canonical files and their exact hashes. All 34 archive members verified; no change to remote binary/canonical counts. Original v1.0 inventory remains unchanged.

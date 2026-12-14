@@ -1,0 +1,164 @@
+{
+  "scope": "VIS-04 v1.1 exact-byte staging, not publication",
+  "base_main": "ae9286692942a57f8d24e237848bab0cb8e74b7f",
+  "bundle": {
+    "name": "Lingora_VIS-04_EN-031-040_v1.1_source.zip",
+    "bytes": 98754357,
+    "members": 34,
+    "sha256": "f94a09bbf5f692907f4bce010494e0a4acd2e6eba97493e966a82dafdbb5e9b4",
+    "zip_crc": "pass",
+    "all_members_byte_verified": true
+  },
+  "verified_members": 34,
+  "verification_method": "Tested local script against locally computed projection of candidate manifest; compared all 34 local Git blob identities and full ZIP SHA-256 to current remote revision manifest. No new visual rendering or listening/print tests.",
+  "script": {
+    "path": "scripts/prepare_vis04_v11_import.py",
+    "git_blob": "1a6dcd61ecedf1cde4b9424aa267cc7882a0ce43",
+    "verify_only": "pass",
+    "staging": "pass",
+    "staged_readback": "21/21 byte size/SHA-256/Git blob",
+    "negative_tests": {
+      "wrong_version": "rejected",
+      "incorrect_archive_sha256": "rejected before staging",
+      "incorrect_member_sha256": "rejected before staging",
+      "existing_output": "rejected without overwriting"
+    }
+  },
+  "proposed_paths": [
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-031.png",
+      "bytes": 2704245,
+      "sha256": "554e62ab518cb0dfe03319c1c66d206f216f63aef1d6e1efc18cde9ad2b63ef6",
+      "git_blob": "8e3ff2906f2244aadec5ba0c67e159b98316f32e"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-031.json",
+      "bytes": 4048,
+      "sha256": "29ada9a76bd17c8108d8096ed705bc213c4691aad02a2c02eee40a7221032675",
+      "git_blob": "331363032b16e954ac2887ff7a4f31f44d9850ae"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-032.png",
+      "bytes": 2320559,
+      "sha256": "96a85ef29cecedb03434374301cecb3d1fbf752fa9b1ab5c2b3706df10e69610",
+      "git_blob": "1d732a792a71b5d7583b05f2e117a394f9fbeb7b"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-032.json",
+      "bytes": 3981,
+      "sha256": "05f6c9b44d0799685f4ed944768dfe70712922b3fb0813d6ca849528e15def49",
+      "git_blob": "5b96315a9e7724deda070edd4fe1c8baefe4d3e9"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-033.png",
+      "bytes": 2498702,
+      "sha256": "44f6f09454f851f4480a514c99de568409c065a05d362da44857ce6ee7bad805",
+      "git_blob": "1881a10eab00551456b83c3ad5da85f6d38d26b3"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-033.json",
+      "bytes": 3972,
+      "sha256": "f9d139d7738f342a1d6852d6add5e226c0413efbee0b0d18dce4e501fbf1fd42",
+      "git_blob": "3bf69101f7d652bf8da319e11cd4cb3d0a532706"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-034.png",
+      "bytes": 2879236,
+      "sha256": "4b42edbca89f6b476f2ba033cec200b91a96482ddfb517ce44ff780580e42624",
+      "git_blob": "5c48f29507938da24ffdffe622d8d525674cb6c9"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-034.json",
+      "bytes": 4026,
+      "sha256": "eb3ef971e4ef18398def6c9f5a644d9efd570f10e5d0b4222033b715a3247d06",
+      "git_blob": "722d86002fad23fe1507e08eef345a99e8dbc20d"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-035.png",
+      "bytes": 2072330,
+      "sha256": "885f7dc86a1601f2688a72431e7c44efa6faab0d9a0862d076236d6c0ba32b6a",
+      "git_blob": "054035a7f97f559f6e431fd04745c0b80f8fe0f3"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-035.json",
+      "bytes": 4010,
+      "sha256": "d6f52eac387e799e02db782eb2d2ec48cd20dd3a341bc6366fc30c247f39af59",
+      "git_blob": "a32dabadeee75b6de48420843a48d115a6799d06"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-036.png",
+      "bytes": 2390912,
+      "sha256": "9a75d103a5a75e799d043b01f23bce20b84f2445d807c2ee74198f7dcb080eea",
+      "git_blob": "64ec4ce8987e802433ec1d6094510a0dbc0c9779"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-036.json",
+      "bytes": 3964,
+      "sha256": "9c39235406edc5d3cddcb986aab87ea98c134fb5dfdcf2f46884498aa6380df9",
+      "git_blob": "bc2ab414965d4637a8bc5dbb9f8a08d9ca05daaa"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-037.png",
+      "bytes": 2454037,
+      "sha256": "4664737cf1f648efb0e3f19b83dfd0e9fc0b886b4b206c261a8daf2edaf4f408",
+      "git_blob": "69a9e326f65c243eb61a59a6f9e4ff271eed7aeb"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-037.json",
+      "bytes": 3929,
+      "sha256": "cb6a98670733d315663089be81564fd7aa145fc5b7559b2b84d8a1c3e1db7e20",
+      "git_blob": "e98dac8f86946b3906e5cf1d0c37e9c03be71046"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-038.png",
+      "bytes": 2746339,
+      "sha256": "526dcad25570646bf49766e6730ef6ee6bcabdef40876af61939960bb646b4d7",
+      "git_blob": "84d772e043cddfafd9e847e25ca1dd16d47e3248"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-038.json",
+      "bytes": 4002,
+      "sha256": "7f41a1b1d36b2a22640144e69aa285695b05d0e6f302ddd4cb274dbdea661311",
+      "git_blob": "b870acff82a233f9fe522940b7134412b121e279"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-039.png",
+      "bytes": 2493717,
+      "sha256": "03f5421ccc56eb5e4bec0f4e3a573a6c21cfcaafc184f877fa899a14d5a7312e",
+      "git_blob": "35fed39ee63321a033417c9a7062254295c6f0f2"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-039.json",
+      "bytes": 3947,
+      "sha256": "7003e8c68e314fd63eb82ae84504dba42f7ed53d34b7c7e133a2a1b1cf6faea7",
+      "git_blob": "ce013b677088c74369c35e363775f6b52f060c55"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/photos/EN-040.png",
+      "bytes": 2614862,
+      "sha256": "7c108459a64ea4040310611d327241d6efa022cf4c760d5d1d751f37707d0422",
+      "git_blob": "554c76009033ba68f54bedf78a76331c63eb4673"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/scenes/EN-040.json",
+      "bytes": 4108,
+      "sha256": "6ca2b2b038f1791b2e5ec39180b434a33ec23e66af5cc2abcecb5dd764e0f699",
+      "git_blob": "55b15e641211bafd84aacc755ef47c94957ba433"
+    },
+    {
+      "path": "volumes/volume-04-work-and-study/visual/Lingora_Volume-04_Work-and-Study_A4_v1.1.pdf",
+      "name": "Lingora_Volume-04_Work-and-Study_A4_v1.1.pdf",
+      "bytes": 45565771,
+      "sha256": "cb409611c8b8d104c880cb248f57ab397c67f008e0e10bc491986d9868988e2d",
+      "git_blob": "6407e87c9f14903041e53ac7dc5bb132f5340795"
+    }
+  ],
+  "actual_remote": {
+    "versioned_json": 10,
+    "canonical_json": 0,
+    "photos": 0,
+    "pdf": 0
+  },
+  "blocker": "Local environment has no GitHub DNS resolution, gh executable or GH_TOKEN/GITHUB_TOKEN. Connected GitHub blob action requires literal content and has no local-file reference argument. Browser connector read-only in this mode. No authenticated file-to-GitHub channel established. No binary transfer attempted through unrelated third-party services.",
+  "next": "Use a verified authenticated environment that can access exact v1.1 archive and GitHub; confirm selected version and rights, check current main and collisions, stage 21 paths, transfer exact bytes, verify remote blob IDs and actual print evidence. No repeat of unchanged staging or language work."
+}
