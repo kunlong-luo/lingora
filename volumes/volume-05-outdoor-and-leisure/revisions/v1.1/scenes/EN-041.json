@@ -1,0 +1,304 @@
+{
+  "n": 41,
+  "title": "Park",
+  "ipa": "/pɑːk/",
+  "photo": "EN-041.png",
+  "labels": [
+    [
+      "tree",
+      "/triː/",
+      [
+        160,
+        250
+      ],
+      [
+        20,
+        55
+      ]
+    ],
+    [
+      "lawn",
+      "/lɔːn/",
+      [
+        30,
+        454
+      ],
+      [
+        5,
+        325
+      ]
+    ],
+    [
+      "lamppost",
+      "/ˈlæmppəʊst/",
+      [
+        660,
+        280
+      ],
+      [
+        500,
+        130
+      ]
+    ],
+    [
+      "bridge",
+      "/brɪdʒ/",
+      [
+        860,
+        413
+      ],
+      [
+        800,
+        300
+      ]
+    ],
+    [
+      "fountain",
+      "/ˈfaʊntɪn/",
+      [
+        1173,
+        420
+      ],
+      [
+        1070,
+        290
+      ]
+    ],
+    [
+      "pond",
+      "/pɒnd/",
+      [
+        1030,
+        484
+      ],
+      [
+        950,
+        395
+      ]
+    ],
+    [
+      "hedge",
+      "/hedʒ/",
+      [
+        524,
+        487
+      ],
+      [
+        400,
+        440
+      ]
+    ],
+    [
+      "litter bin",
+      "/ˈlɪtə ˌbɪn/",
+      [
+        605,
+        535
+      ],
+      [
+        460,
+        560
+      ]
+    ],
+    [
+      "bench",
+      "/bentʃ/",
+      [
+        815,
+        566
+      ],
+      [
+        720,
+        680
+      ]
+    ],
+    [
+      "sign",
+      "/saɪn/",
+      [
+        1390,
+        470
+      ],
+      [
+        1310,
+        335
+      ]
+    ],
+    [
+      "bicycle",
+      "/ˈbaɪsɪkəl/",
+      [
+        205,
+        595
+      ],
+      [
+        20,
+        780
+      ]
+    ],
+    [
+      "picnic blanket",
+      "/ˈpɪknɪk ˌblæŋkɪt/",
+      [
+        375,
+        907
+      ],
+      [
+        40,
+        940
+      ]
+    ],
+    [
+      "path",
+      "/pɑːθ/",
+      [
+        1000,
+        870
+      ],
+      [
+        1100,
+        915
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "duck",
+      "/dʌk/",
+      [
+        1133,
+        535
+      ],
+      [
+        1160,
+        506
+      ]
+    ],
+    [
+      "flower bed",
+      "/ˈflaʊə ˌbed/",
+      [
+        1390,
+        740
+      ],
+      [
+        1450,
+        820
+      ]
+    ],
+    [
+      "railings",
+      "/ˈreɪlɪŋz/",
+      [
+        1045,
+        585
+      ],
+      [
+        1080,
+        640
+      ]
+    ],
+    [
+      "basket",
+      "/ˈbɑːskɪt/",
+      [
+        330,
+        820
+      ],
+      [
+        320,
+        725
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        430,
+        836
+      ],
+      [
+        485,
+        775
+      ]
+    ],
+    [
+      "helmet",
+      "/ˈhelmɪt/",
+      [
+        299,
+        526
+      ],
+      [
+        337,
+        490
+      ]
+    ],
+    [
+      "cloud",
+      "/klaʊd/",
+      [
+        1210,
+        155
+      ],
+      [
+        1155,
+        125
+      ]
+    ]
+  ],
+  "phrases": [
+    "go for a walk",
+    "sit on a bench",
+    "have a picnic",
+    "ride a bike",
+    "follow the path",
+    "cross the bridge",
+    "watch the ducks",
+    "enjoy the sunshine",
+    "sit in the shade",
+    "take a break",
+    "pick up litter",
+    "take a photo"
+  ],
+  "adj": [
+    "sunny / cloudy",
+    "quiet / noisy",
+    "clean / dirty"
+  ],
+  "prep": [
+    "on the lawn",
+    "along the path",
+    "by the pond",
+    "under the tree"
+  ],
+  "sent": [
+    "Let's go for a walk.",
+    "Shall we sit on the bench?",
+    "Look at the ducks!",
+    "The path goes across the bridge.",
+    "I've brought a picnic blanket.",
+    "Please put your litter in the bin."
+  ],
+  "cs": [
+    [
+      "Let's GO for‿a WALK.",
+      "Weak for /fər/ before a; a /ə/"
+    ],
+    [
+      "Look‿at the DUCKS!",
+      "Linking: look‿at; weak at /ət/"
+    ],
+    [
+      "Please put your LITTER‿in the BIN.",
+      "Linking r before in; weak your /jə/"
+    ]
+  ],
+  "q": [
+    "Where is the bicycle?",
+    "What can you see in the pond?",
+    "What do you like doing in a park?"
+  ],
+  "challenge": "Describe your ideal day in the park.",
+  "volume": "OUTDOOR & LEISURE"
+}

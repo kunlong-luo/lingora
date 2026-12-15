@@ -1,0 +1,304 @@
+{
+  "n": 42,
+  "title": "Gym",
+  "ipa": "/dʒɪm/",
+  "photo": "EN-042.png",
+  "labels": [
+    [
+      "treadmill",
+      "/ˈtredmɪl/",
+      [
+        220,
+        550
+      ],
+      [
+        15,
+        365
+      ]
+    ],
+    [
+      "exercise bike",
+      "/ˈeksəsaɪz ˌbaɪk/",
+      [
+        445,
+        470
+      ],
+      [
+        340,
+        150
+      ]
+    ],
+    [
+      "rowing machine",
+      "/ˈrəʊɪŋ məˌʃiːn/",
+      [
+        773,
+        463
+      ],
+      [
+        710,
+        235
+      ]
+    ],
+    [
+      "mirror",
+      "/ˈmɪrə/",
+      [
+        830,
+        215
+      ],
+      [
+        700,
+        100
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1226,
+        139
+      ],
+      [
+        1110,
+        10
+      ]
+    ],
+    [
+      "locker",
+      "/ˈlɒkə/",
+      [
+        1400,
+        260
+      ],
+      [
+        1340,
+        185
+      ]
+    ],
+    [
+      "dumbbell rack",
+      "/ˈdʌmbel ræk/",
+      [
+        1108,
+        389
+      ],
+      [
+        970,
+        270
+      ]
+    ],
+    [
+      "bench",
+      "/bentʃ/",
+      [
+        1125,
+        486
+      ],
+      [
+        1080,
+        535
+      ]
+    ],
+    [
+      "exercise ball",
+      "/ˈeksəsaɪz bɔːl/",
+      [
+        1455,
+        581
+      ],
+      [
+        1310,
+        365
+      ]
+    ],
+    [
+      "foam roller",
+      "/ˈfəʊm ˌrəʊlə/",
+      [
+        1327,
+        726
+      ],
+      [
+        1320,
+        830
+      ]
+    ],
+    [
+      "gym bag",
+      "/ˈdʒɪm bæɡ/",
+      [
+        190,
+        799
+      ],
+      [
+        40,
+        925
+      ]
+    ],
+    [
+      "kettlebell",
+      "/ˈketəlbel/",
+      [
+        524,
+        796
+      ],
+      [
+        370,
+        625
+      ]
+    ],
+    [
+      "barbell",
+      "/ˈbɑːbel/",
+      [
+        709,
+        601
+      ],
+      [
+        570,
+        505
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "weight plate",
+      "/ˈweɪt pleɪt/",
+      [
+        940,
+        604
+      ],
+      [
+        935,
+        535
+      ]
+    ],
+    [
+      "dumbbell",
+      "/ˈdʌmbel/",
+      [
+        1125,
+        709
+      ],
+      [
+        1170,
+        760
+      ]
+    ],
+    [
+      "mat",
+      "/mæt/",
+      [
+        1210,
+        850
+      ],
+      [
+        1260,
+        925
+      ]
+    ],
+    [
+      "towel",
+      "/taʊəl/",
+      [
+        1090,
+        853
+      ],
+      [
+        1140,
+        895
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        955,
+        779
+      ],
+      [
+        915,
+        730
+      ]
+    ],
+    [
+      "resistance band",
+      "/rɪˈzɪstəns ˌbænd/",
+      [
+        731,
+        877
+      ],
+      [
+        640,
+        800
+      ]
+    ],
+    [
+      "skipping rope",
+      "/ˈskɪpɪŋ ˌrəʊp/",
+      [
+        890,
+        928
+      ],
+      [
+        820,
+        980
+      ]
+    ]
+  ],
+  "phrases": [
+    "warm up",
+    "work out",
+    "lift weights",
+    "use the treadmill",
+    "ride an exercise bike",
+    "do some stretches",
+    "take a short break",
+    "drink some water",
+    "do ten reps",
+    "put the weights back",
+    "wipe down the bench",
+    "cool down"
+  ],
+  "adj": [
+    "heavy / light",
+    "strong / weak",
+    "fit / unfit"
+  ],
+  "prep": [
+    "on the mat",
+    "by the mirror",
+    "in the locker",
+    "next to the bench"
+  ],
+  "sent": [
+    "Is this machine free?",
+    "How many reps should I do?",
+    "Can I use this bench?",
+    "These weights are too heavy.",
+    "I need a short break.",
+    "Please put the weights back."
+  ],
+  "cs": [
+    [
+      "Is this machine FREE?",
+      "Suggested stress on free"
+    ],
+    [
+      "Can‿I USE this BENCH?",
+      "Weak can /kən/; linking n"
+    ],
+    [
+      "I need‿a short BREAK.",
+      "Linking: need‿a; weak a /ə/"
+    ]
+  ],
+  "q": [
+    "Which machine would you use?",
+    "Where is the water bottle?",
+    "How often do you work out?"
+  ],
+  "challenge": "Describe your usual workout.",
+  "volume": "OUTDOOR & LEISURE"
+}

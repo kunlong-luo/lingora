@@ -1,0 +1,304 @@
+{
+  "n": 49,
+  "title": "Zoo",
+  "ipa": "/zuː/",
+  "photo": "EN-049.png",
+  "labels": [
+    [
+      "tree",
+      "/triː/",
+      [
+        45,
+        215
+      ],
+      [
+        15,
+        10
+      ]
+    ],
+    [
+      "feeder",
+      "/ˈfiːdə/",
+      [
+        219,
+        306
+      ],
+      [
+        100,
+        225
+      ]
+    ],
+    [
+      "hay",
+      "/heɪ/",
+      [
+        320,
+        315
+      ],
+      [
+        365,
+        95
+      ]
+    ],
+    [
+      "giraffe",
+      "/dʒɪˈrɑːf/",
+      [
+        518,
+        355
+      ],
+      [
+        515,
+        175
+      ]
+    ],
+    [
+      "shelter",
+      "/ˈʃeltə/",
+      [
+        906,
+        290
+      ],
+      [
+        740,
+        120
+      ]
+    ],
+    [
+      "zebra",
+      "/ˈzebrə/",
+      [
+        1090,
+        385
+      ],
+      [
+        1070,
+        245
+      ]
+    ],
+    [
+      "pond",
+      "/pɒnd/",
+      [
+        1090,
+        502
+      ],
+      [
+        950,
+        410
+      ]
+    ],
+    [
+      "sign",
+      "/saɪn/",
+      [
+        1410,
+        523
+      ],
+      [
+        1330,
+        370
+      ]
+    ],
+    [
+      "gate",
+      "/ɡeɪt/",
+      [
+        160,
+        455
+      ],
+      [
+        15,
+        330
+      ]
+    ],
+    [
+      "backpack",
+      "/ˈbækpæk/",
+      [
+        270,
+        780
+      ],
+      [
+        15,
+        850
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        471,
+        760
+      ],
+      [
+        310,
+        535
+      ]
+    ],
+    [
+      "camera",
+      "/ˈkæmərə/",
+      [
+        811,
+        800
+      ],
+      [
+        690,
+        650
+      ]
+    ],
+    [
+      "binoculars",
+      "/bɪˈnɒkjələz/",
+      [
+        611,
+        882
+      ],
+      [
+        455,
+        960
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "enclosure",
+      "/ɪnˈkləʊʒə/",
+      [
+        815,
+        406
+      ],
+      [
+        800,
+        235
+      ]
+    ],
+    [
+      "fence",
+      "/fens/",
+      [
+        1160,
+        610
+      ],
+      [
+        1200,
+        570
+      ]
+    ],
+    [
+      "path",
+      "/pɑːθ/",
+      [
+        1330,
+        895
+      ],
+      [
+        1430,
+        865
+      ]
+    ],
+    [
+      "bench",
+      "/bentʃ/",
+      [
+        550,
+        698
+      ],
+      [
+        590,
+        620
+      ]
+    ],
+    [
+      "rock",
+      "/rɒk/",
+      [
+        1450,
+        285
+      ],
+      [
+        1490,
+        225
+      ]
+    ],
+    [
+      "grass",
+      "/ɡrɑːs/",
+      [
+        740,
+        464
+      ],
+      [
+        780,
+        440
+      ]
+    ],
+    [
+      "map",
+      "/mæp/",
+      [
+        894,
+        905
+      ],
+      [
+        1000,
+        975
+      ]
+    ]
+  ],
+  "phrases": [
+    "visit the zoo",
+    "look at the animals",
+    "read the sign",
+    "follow the path",
+    "check the map",
+    "take a photo",
+    "watch the giraffes",
+    "stay behind the fence",
+    "keep your distance",
+    "find a bench",
+    "have a snack",
+    "visit another enclosure"
+  ],
+  "adj": [
+    "tall / short",
+    "big / small",
+    "active / still"
+  ],
+  "prep": [
+    "behind the fence",
+    "in the enclosure",
+    "by the path",
+    "under the tree"
+  ],
+  "sent": [
+    "Let's go to the zoo.",
+    "Look at that giraffe!",
+    "Where are the zebras?",
+    "Can we take a photo?",
+    "Please stay behind the fence.",
+    "Which animals do you like best?"
+  ],
+  "cs": [
+    [
+      "Let's GO to the ZOO.",
+      "Weak to /tə/; weak the /ðə/"
+    ],
+    [
+      "Look‿at that GIRAFFE!",
+      "Linking: look‿at; weak at /ət/"
+    ],
+    [
+      "Where‿are the ZEBRAS?",
+      "Linking r before are"
+    ]
+  ],
+  "q": [
+    "What animals can you see?",
+    "Where is the sign?",
+    "Which animal do you like best?"
+  ],
+  "challenge": "Describe your favourite animal.",
+  "volume": "OUTDOOR & LEISURE"
+}

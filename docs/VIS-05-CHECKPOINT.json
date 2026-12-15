@@ -1,6 +1,6 @@
 {
-  "scope": "VIS-05 Volume 05 Outdoor & Leisure — all ten local digital pages complete; final language and release pending",
-  "base_commit": "c4abdf3fcab215a3d308ab86fd9a1903f0bd6305",
+  "scope": "VIS-05 ten local digital pages, bounded editorial review and v1.1 candidate complete; independent evidence and release gates pending",
+  "base_commit": "9dfb06f22a0e6ce4531f130e4ee0bf1a7fc49e72",
   "counts": {
     "local_photos": 10,
     "local_single_page_pdfs": 10,
@@ -455,8 +455,9 @@
   "next_scene": null,
   "remaining": [],
   "blockers": [
-    "No verified local-file-to-GitHub binary transfer channel from previous VIS-04 attempts; no new binary transfer claimed.",
-    "Full independent dictionary review, physical printing and listening not yet completed."
+    "Original and revised PDF/photos not delivered to GitHub; verified binary transfer channel needed.",
+    "Physical print, applicable independent listening and rights/release evidence pending.",
+    "102 vocabulary pairs lack recorded whole-entry reference; bounded editorial/segment screen complete, not exhaustive independent dictionary or stress acceptance."
   ],
   "checks": {
     "prior_assets": "58/58 prior ZIP members identical before assembly; 57 non-preview members preserved",
@@ -507,8 +508,47 @@
       "physical": "pending",
       "listening": "pending",
       "remote_binary": false
+    },
+    "language_editorial": {
+      "record": "VIS-05-DICTIONARY-REVIEW.json",
+      "pairs": 159,
+      "occurrences": 200,
+      "normalized_segment_matches": 145,
+      "adjudicated_differences": 14,
+      "whole_entry_reference_records": 57,
+      "reference_occurrences": 72,
+      "no_whole_entry_reference": 102,
+      "titles_editorially_reviewed": 10,
+      "sentences": 60,
+      "connected_speech": 30,
+      "full_independent_dictionary": false,
+      "listening": false
     }
   },
   "prospective_drafts": [],
-  "next_task": "VIS-05 bounded whole-volume language review of 159 distinct word–IPA pairs, ten titles, 60 sentences and 30 connected-speech examples; versioned revision only if needed"
+  "next_task": "VIS-05: independent dictionary/stress evidence for 102 entries if required by acceptance standard; actual print, listening, rights and verified binary delivery. Avoid repeated machine screening. VIS-06 independent READY only upon separate task selection.",
+  "revision_candidates": [
+    {
+      "version": "v1.1",
+      "record": "VIS-05-REVISION-v1.1.json",
+      "source_directory": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/",
+      "local_pdf": {
+        "name": "Lingora_Volume-05_Outdoor-and-Leisure_A4_v1.1.pdf",
+        "bytes": 52733160,
+        "sha256": "137ab0825e452a1826560862fad097f0a7cf994ba52d5366cd078d1381029a41",
+        "git_blob": "f19f06138a3a5ca655eed597fc8d53ce9df3afec",
+        "pages": 10
+      },
+      "local_bundle": {
+        "name": "Lingora_VIS-05_EN-041-050_v1.1_source.zip",
+        "bytes": 118477770,
+        "sha256": "a76524f214cce49e5324c6f99cda4aa4c435574feee7f3a1770d3a4f647bf9a2",
+        "git_blob": "ea1ce3ff56e0593f16adb3707d3f2c07f9d9a574",
+        "members": 35,
+        "crc": "pass"
+      },
+      "canonical_promotion": false,
+      "remote_binary": false
+    }
+  ]
 }

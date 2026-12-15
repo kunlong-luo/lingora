@@ -1,0 +1,2211 @@
+{
+  "scope": "VIS-05 bounded editorial language review and automated segment screening; not independent linguist or complete dictionary acceptance",
+  "base_commit": "9dfb06f22a0e6ce4531f130e4ee0bf1a7fc49e72",
+  "date": "2026-12-14",
+  "method": {
+    "engine": "eSpeak 1.48.15 en-gb --ipa=3",
+    "normalization": "Remove stress, syllable boundaries, spaces, joiners and tie bars; map engine ɹ→r, g→ɡ, ɛ→e, a→æ. This is segment-only screening, not stress/intonation or actual listening. No BATH normalization; review flagged cases individually.",
+    "compound_stress_guidance": "https://dictionary.cambridge.org/grammar/british-grammar/compounds",
+    "compound_stress_limit": "Usual first-part stress is a tendency; exact stress of remaining compounds not independently verified. No blanket substitution.",
+    "plural_component_example": "flip-flops: Cambridge singular /ˈflɪp.flɒp/ plus regular /s/; https://dictionary.cambridge.org/ko/%EB%B0%9C%EC%9D%8C/%EC%98%81%EC%96%B4/flip-flop"
+  },
+  "counts": {
+    "total": 159,
+    "occurrences": 200,
+    "machine_segment_matches": 145,
+    "adjudicated_segment_differences": 14,
+    "whole_entry_reference_records": 57,
+    "whole_entry_reference_occurrences": 72,
+    "no_whole_entry_reference": 102,
+    "new_or_rechecked_reference_words": 17,
+    "revision_words": 4
+  },
+  "items": [
+    {
+      "word": "aisle",
+      "ipa": "/aɪl/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/aɪl/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "ˈaɪəl",
+      "adjudication": "Retain Cambridge /aɪl/; engine inserts schwa.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/aɪl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/aisle",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "armrest",
+      "ipa": "/ˈɑːmrest/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈɑːmrest/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈɑːm.rest/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/armrest",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "backboard",
+      "ipa": "/ˈbækbɔːd/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/ˈbækbɔːd/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈbæk.bɔːd/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/backboard",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "backpack",
+      "ipa": "/ˈbækpæk/",
+      "scenes": [
+        "EN-049"
+      ],
+      "v1_1_ipa": "/ˈbækpæk/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈbækpæk/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/backpack",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "barbell",
+      "ipa": "/ˈbɑːbel/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈbɑːbel/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈbɑː.bel/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/barbell",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "barn",
+      "ipa": "/bɑːn/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/bɑːn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "basket",
+      "ipa": "/ˈbɑːskɪt/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/ˈbɑːskɪt/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "bˈaskɪt",
+      "adjudication": "Retain Cambridge /ɑː/; BATH vowel variant.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈbɑː.skɪt/",
+        "url": "https://dictionary.cambridge.org/dictionary/english/basket",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "basketball",
+      "ipa": "/ˈbɑːskɪtbɔːl/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/ˈbɑːskɪtbɔːl/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "bˈaskɪtbˌɔːl",
+      "adjudication": "Retain previously recorded Cambridge /ɑː/.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈbɑː.skɪt.bɔːl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/basketball",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "beach bag",
+      "ipa": "/ˈbiːtʃ bæɡ/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ˈbiːtʃ bæɡ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "beach ball",
+      "ipa": "/ˈbiːtʃ ˌbɔːl/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ˈbiːtʃ ˌbɔːl/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈbiːtʃ ˌbɔːl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/beach-ball",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "beach umbrella",
+      "ipa": "/ˈbiːtʃ ʌmˌbrelə/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ˈbiːtʃ ʌmˌbrelə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "bench",
+      "ipa": "/bentʃ/",
+      "scenes": [
+        "EN-041",
+        "EN-042",
+        "EN-043",
+        "EN-044",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/bentʃ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "bicycle",
+      "ipa": "/ˈbaɪsɪkəl/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/ˈbaɪsɪkəl/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "binoculars",
+      "ipa": "/bɪˈnɒkjələz/",
+      "scenes": [
+        "EN-046",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/bɪˈnɒkjələz/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "bɪnˈɒkjʊləz",
+      "adjudication": "Retain Cambridge unstressed /ə/.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/bɪˈnɒk.jə.ləz/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/binoculars",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "branch",
+      "ipa": "/brɑːntʃ/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/brɑːntʃ/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "bɹˈantʃ",
+      "adjudication": "Retain Cambridge /ɑː/.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/brɑːntʃ/",
+        "url": "https://dictionary.cambridge.org/dictionary/english/branch",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "bridge",
+      "ipa": "/brɪdʒ/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/brɪdʒ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "bucket",
+      "ipa": "/ˈbʌkɪt/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ˈbʌkɪt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "camera",
+      "ipa": "/ˈkæmərə/",
+      "scenes": [
+        "EN-049"
+      ],
+      "v1_1_ipa": "/ˈkæmərə/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "kˈamɹə",
+      "adjudication": "Collins supports three-syllable and two-syllable variants; retain three.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈkæmərə/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/camera",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "camping chair",
+      "ipa": "/ˈkæmpɪŋ tʃeə/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈkæmpɪŋ tʃeə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "camping stove",
+      "ipa": "/ˈkæmpɪŋ ˌstəʊv/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈkæmpɪŋ ˌstəʊv/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈkæm.pɪŋ ˌstəʊv/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/camping-stove",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "carpet",
+      "ipa": "/ˈkɑːpɪt/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈkɑːpɪt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "ceiling",
+      "ipa": "/ˈsiːlɪŋ/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈsiːlɪŋ/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈsiːlɪŋ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/ceiling",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "centre circle",
+      "ipa": "/ˈsentə ˌsɜːkəl/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/ˈsentə ˌsɜːkəl/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "clock",
+      "ipa": "/klɒk/",
+      "scenes": [
+        "EN-042",
+        "EN-043"
+      ],
+      "v1_1_ipa": "/klɒk/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/klɒk/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/clock",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "cloud",
+      "ipa": "/klaʊd/",
+      "scenes": [
+        "EN-041",
+        "EN-045",
+        "EN-046",
+        "EN-047"
+      ],
+      "v1_1_ipa": "/klaʊd/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "compass",
+      "ipa": "/ˈkʌmpəs/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/ˈkʌmpəs/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "cone",
+      "ipa": "/kəʊn/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/kəʊn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "cool box",
+      "ipa": "/ˈkuːl bɒks/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈkuːl ˌbɒks/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈkuːl ˌbɒks/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cool-box",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "adopt reference secondary stress"
+    },
+    {
+      "word": "court",
+      "ipa": "/kɔːt/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/kɔːt/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/kɔːt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/court",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "cow",
+      "ipa": "/kaʊ/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/kaʊ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/kʌp/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "cup holder",
+      "ipa": "/ˈkʌp ˌhəʊldə/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈkʌp ˌhəʊldə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "curtain",
+      "ipa": "/ˈkɜːtən/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈkɜːtən/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "deckchair",
+      "ipa": "/ˈdektʃeə/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ˈdektʃeə/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈdek.tʃeə r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/deckchair",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "door",
+      "ipa": "/dɔː/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/dɔː/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/dɔː r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/door",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "drain",
+      "ipa": "/dreɪn/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/dreɪn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/dʌk/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "dumbbell",
+      "ipa": "/ˈdʌmbel/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈdʌmbel/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "dumbbell rack",
+      "ipa": "/ˈdʌmbel ræk/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈdʌmbel ræk/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "enclosure",
+      "ipa": "/ɪnˈkləʊʒə/",
+      "scenes": [
+        "EN-049"
+      ],
+      "v1_1_ipa": "/ɪnˈkləʊʒə/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "ɛnklˈəʊʒə",
+      "adjudication": "Retain historical Cambridge initial /ɪ/ and non-rhotic ending.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ɪnˈkləʊ.ʒə r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/enclosure",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "exercise ball",
+      "ipa": "/ˈeksəsaɪz bɔːl/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈeksəsaɪz bɔːl/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "exercise bike",
+      "ipa": "/ˈeksəsaɪz ˌbaɪk/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈeksəsaɪz ˌbaɪk/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈek.sə.saɪz ˌbaɪk/",
+        "url": "https://dictionary.cambridge.org/us/pronunciation/english/exercise-bike",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "exit sign",
+      "ipa": "/ˈeɡzɪt saɪn/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈeɡzɪt saɪn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "farmhouse",
+      "ipa": "/ˈfɑːmhaʊs/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/ˈfɑːmhaʊs/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈfɑːm.haʊs/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/farmhouse",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "feeder",
+      "ipa": "/ˈfiːdə/",
+      "scenes": [
+        "EN-049"
+      ],
+      "v1_1_ipa": "/ˈfiːdə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "fence",
+      "ipa": "/fens/",
+      "scenes": [
+        "EN-044",
+        "EN-047",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/fens/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "fern",
+      "ipa": "/fɜːn/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/fɜːn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/fiːld/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "flag",
+      "ipa": "/flæɡ/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/flæɡ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "flip-flops",
+      "ipa": "/ˈflɪp flɒps/",
+      "scenes": [
+        "EN-043",
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ˈflɪp flɒps/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "flippers",
+      "ipa": "/ˈflɪpəz/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈflɪpəz/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "flower bed",
+      "ipa": "/ˈflaʊə ˌbed/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/ˈflaʊə ˌbed/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_reference_optional_secondary_stress",
+      "evidence": {
+        "reference_ipa": "/ˈflaʊə bed/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/flower-bed",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain optional secondary stress; reference omits it"
+    },
+    {
+      "word": "foam roller",
+      "ipa": "/ˈfəʊm ˌrəʊlə/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈfəʊm ˌrəʊlə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "folding table",
+      "ipa": "/ˈfəʊldɪŋ teɪbəl/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈfəʊldɪŋ teɪbəl/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "footbridge",
+      "ipa": "/ˈfʊtbrɪdʒ/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/ˈfʊtbrɪdʒ/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈfʊt.brɪdʒ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/footbridge",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "fountain",
+      "ipa": "/ˈfaʊntɪn/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/ˈfaʊntɪn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "gate",
+      "ipa": "/ɡeɪt/",
+      "scenes": [
+        "EN-047",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/ɡeɪt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "giraffe",
+      "ipa": "/dʒɪˈrɑːf/",
+      "scenes": [
+        "EN-049"
+      ],
+      "v1_1_ipa": "/dʒɪˈrɑːf/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "dʒɪɹˈaf",
+      "adjudication": "Retain historical Cambridge /ɑː/.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/dʒɪˈrɑːf/",
+        "url": "https://dictionary.cambridge.org/us/pronunciation/english/giraffe",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "goggles",
+      "ipa": "/ˈɡɒɡəlz/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈɡɒɡəlz/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "grass",
+      "ipa": "/ɡrɑːs/",
+      "scenes": [
+        "EN-047",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/ɡrɑːs/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "ɡɹˈas",
+      "adjudication": "Retain Cambridge /ɑː/.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ɡrɑːs/",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/grass",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "groundsheet",
+      "ipa": "/ˈɡraʊndʃiːt/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈɡraʊndʃiːt/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈɡraʊnd.ʃiːt/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/groundsheet",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "guy rope",
+      "ipa": "/ˈɡaɪ rəʊp/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈɡaɪ ˌrəʊp/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈɡaɪ ˌrəʊp/",
+        "url": "https://dictionary.cambridge.org/dictionary/english-chinese-traditional/guy",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "adopt reference secondary stress"
+    },
+    {
+      "word": "gym bag",
+      "ipa": "/ˈdʒɪm bæɡ/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈdʒɪm bæɡ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "halfway line",
+      "ipa": "/ˌhɑːfweɪ ˈlaɪn/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/ˌhɑːfweɪ ˈlaɪn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "handrail",
+      "ipa": "/ˈhændreɪl/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈhændreɪl/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈhænd.reɪl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/handrail",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "hat",
+      "ipa": "/hæt/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/hæt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "hay",
+      "ipa": "/heɪ/",
+      "scenes": [
+        "EN-049"
+      ],
+      "v1_1_ipa": "/heɪ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "hay bale",
+      "ipa": "/ˈheɪ beɪl/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/ˈheɪ beɪl/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "hedge",
+      "ipa": "/hedʒ/",
+      "scenes": [
+        "EN-041",
+        "EN-044",
+        "EN-047"
+      ],
+      "v1_1_ipa": "/hedʒ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "helmet",
+      "ipa": "/ˈhelmɪt/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/ˈhelmɪt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "hiking boot",
+      "ipa": "/ˈhaɪkɪŋ buːt/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/ˈhaɪkɪŋ buːt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "hill",
+      "ipa": "/hɪl/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/hɪl/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "hoop",
+      "ipa": "/huːp/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/huːp/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/huːp/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/hoop",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "horse",
+      "ipa": "/hɔːs/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/hɔːs/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "kettlebell",
+      "ipa": "/ˈketəlbel/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈketəlbel/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈket.əl.bel/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/kettlebell",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "kickboard",
+      "ipa": "/ˈkɪkbɔːd/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈkɪkbɔːd/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈkɪk.bɔːd/",
+        "url": "https://dictionary.cambridge.org/ja/pronunciation/english/kickboard",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "ladder",
+      "ipa": "/ˈlædə/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈlædə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "lamppost",
+      "ipa": "/ˈlæmppəʊst/",
+      "scenes": [
+        "EN-041",
+        "EN-044"
+      ],
+      "v1_1_ipa": "/ˈlæmppəʊst/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "lˈampəʊst",
+      "adjudication": "Retain historical Cambridge /p.p/; engine simplifies the boundary.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈlæmp.pəʊst/",
+        "url": "https://dictionary.cambridge.org/de/aussprache/englisch/lamppost",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "lane",
+      "ipa": "/leɪn/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/leɪn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "lane rope",
+      "ipa": "/ˈleɪn rəʊp/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈleɪn rəʊp/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "lantern",
+      "ipa": "/ˈlæntən/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈlæntən/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "lawn",
+      "ipa": "/lɔːn/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/lɔːn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "lifebuoy",
+      "ipa": "/ˈlaɪfbɔɪ/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈlaɪfbɔɪ/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈlaɪfbɔɪ/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/life-buoy",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "lifeguard chair",
+      "ipa": "/ˈlaɪfɡɑːd tʃeə/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈlaɪfɡɑːd tʃeə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "litter bin",
+      "ipa": "/ˈlɪtə ˌbɪn/",
+      "scenes": [
+        "EN-041",
+        "EN-044"
+      ],
+      "v1_1_ipa": "/ˈlɪtə ˌbɪn/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈlɪt.ə ˌbɪn/",
+        "url": "https://dictionary.cambridge.org/us/pronunciation/english/litter-bin",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "locker",
+      "ipa": "/ˈlɒkə/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈlɒkə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "log",
+      "ipa": "/lɒɡ/",
+      "scenes": [
+        "EN-046",
+        "EN-050"
+      ],
+      "v1_1_ipa": "/lɒɡ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "scenes": [
+        "EN-046",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/mæp/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/mæp/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/map",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "mat",
+      "ipa": "/mæt/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/mæt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "mirror",
+      "ipa": "/ˈmɪrə/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈmɪrə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "moss",
+      "ipa": "/mɒs/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/mɒs/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "mountain",
+      "ipa": "/ˈmaʊntɪn/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/ˈmaʊntɪn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "mug",
+      "ipa": "/mʌɡ/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/mʌɡ/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/mʌɡ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/mug",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "net",
+      "ipa": "/net/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/net/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "path",
+      "ipa": "/pɑːθ/",
+      "scenes": [
+        "EN-041",
+        "EN-046",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/pɑːθ/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "pˈaθ",
+      "adjudication": "Retain Cambridge /ɑː/.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/pɑːθ/",
+        "url": "https://dictionary.cambridge.org/dictionary/english/path?topic=ways-of-achieving-things",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "phone",
+      "ipa": "/fəʊn/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/fəʊn/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/fəʊn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/phone",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "picnic blanket",
+      "ipa": "/ˈpɪknɪk ˌblæŋkɪt/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/ˈpɪknɪk ˌblæŋkɪt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "plant",
+      "ipa": "/plɑːnt/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/plɑːnt/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "plˈant",
+      "adjudication": "Retain Cambridge /ɑː/.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/plɑːnt/",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/plant",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "plate",
+      "ipa": "/pleɪt/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/pleɪt/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/pleɪt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/plate",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "pond",
+      "ipa": "/pɒnd/",
+      "scenes": [
+        "EN-041",
+        "EN-047",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/pɒnd/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "popcorn",
+      "ipa": "/ˈpɒpkɔːn/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈpɒpkɔːn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "post",
+      "ipa": "/pəʊst/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/pəʊst/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "pump",
+      "ipa": "/pʌmp/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/pʌmp/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "railings",
+      "ipa": "/ˈreɪlɪŋz/",
+      "scenes": [
+        "EN-041"
+      ],
+      "v1_1_ipa": "/ˈreɪlɪŋz/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "resistance band",
+      "ipa": "/rɪˈzɪstəns bænd/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/rɪˈzɪstəns ˌbænd/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "ɹɪsˈɪstəns bˈand",
+      "adjudication": "Cambridge confirms /z/ and secondary stress on band; add secondary stress.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/rɪˈzɪs.təns ˌbænd/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/resistance-band",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "adopt reference secondary stress"
+    },
+    {
+      "word": "rock",
+      "ipa": "/rɒk/",
+      "scenes": [
+        "EN-046",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/rɒk/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "rocks",
+      "ipa": "/rɒks/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/rɒks/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "row",
+      "ipa": "/rəʊ/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/rəʊ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "rowing machine",
+      "ipa": "/ˈrəʊɪŋ məˌʃiːn/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈrəʊɪŋ məˌʃiːn/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈrəʊ.ɪŋ məˌʃiːn/",
+        "url": "https://dictionary.cambridge.org/es/pronunciaci%C3%B3n/ingles/rowing-machine",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "rucksack",
+      "ipa": "/ˈrʌksæk/",
+      "scenes": [
+        "EN-046",
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈrʌksæk/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈrʌk.sæk/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/rucksack",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "sand",
+      "ipa": "/sænd/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/sænd/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "saucepan",
+      "ipa": "/ˈsɔːspən/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈsɔːspən/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈsɔː.spən/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/saucepan",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "scarecrow",
+      "ipa": "/ˈskeəkrəʊ/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/ˈskeəkrəʊ/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈskeə.krəʊ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/scarecrow",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "screen",
+      "ipa": "/skriːn/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/skriːn/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/skriːn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/screen",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "sea",
+      "ipa": "/siː/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/siː/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "seat",
+      "ipa": "/siːt/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/siːt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/ʃiːp/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "shell",
+      "ipa": "/ʃel/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ʃel/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "shelter",
+      "ipa": "/ˈʃeltə/",
+      "scenes": [
+        "EN-049"
+      ],
+      "v1_1_ipa": "/ˈʃeltə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "sign",
+      "ipa": "/saɪn/",
+      "scenes": [
+        "EN-041",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/saɪn/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "skipping rope",
+      "ipa": "/ˈskɪpɪŋ ˌrəʊp/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈskɪpɪŋ ˌrəʊp/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈskɪp.ɪŋ ˌrəʊp/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/skipping-rope",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "sky",
+      "ipa": "/skaɪ/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/skaɪ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "sleeping bag",
+      "ipa": "/ˈsliːpɪŋ ˌbæɡ/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈsliːpɪŋ ˌbæɡ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "sleeping mat",
+      "ipa": "/ˈsliːpɪŋ mæt/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈsliːpɪŋ mæt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "spade",
+      "ipa": "/speɪd/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/speɪd/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "speaker",
+      "ipa": "/ˈspiːkə/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈspiːkə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "sports bag",
+      "ipa": "/ˈspɔːts bæɡ/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/ˈspɔːts bæɡ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "starting block",
+      "ipa": "/ˈstɑːtɪŋ ˌblɒk/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈstɑːtɪŋ ˌblɒk/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈstɑː.tɪŋ ˌblɒk/",
+        "url": "https://dictionary.cambridge.org/us/pronunciation/english/starting-block",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "step",
+      "ipa": "/step/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/step/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "straw",
+      "ipa": "/strɔː/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/strɔː/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "straw hat",
+      "ipa": "/ˈstrɔː hæt/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ˈstrɔː hæt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "stream",
+      "ipa": "/striːm/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/striːm/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "sun cream",
+      "ipa": "/ˈsʌn ˌkriːm/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ˈsʌn ˌkriːm/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈsʌn ˌkriːm/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/sun-cream",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "sunglasses",
+      "ipa": "/ˈsʌŋˌɡlɑːsɪz/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/ˈsʌŋˌɡlɑːsɪz/",
+      "screen": "segment_difference_adjudicated",
+      "machine_ipa": "sˈʌŋɡlasɪz",
+      "adjudication": "Retain historical Cambridge /ɑː/ and stress.",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈsʌŋˌɡlɑː.sɪz/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/sunglasses",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "swimming bag",
+      "ipa": "/ˈswɪmɪŋ bæɡ/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈswɪmɪŋ bæɡ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "swimming cap",
+      "ipa": "/ˈswɪmɪŋ kæp/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈswɪmɪŋ kæp/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "swimming pool",
+      "ipa": "/ˈswɪmɪŋ ˌpuːl/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈswɪmɪŋ ˌpuːl/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈswɪm.ɪŋ ˌpuːl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/swimming-pool",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "tent",
+      "ipa": "/tent/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/tent/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "tent peg",
+      "ipa": "/ˈtent peɡ/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈtent ˌpeɡ/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈtent ˌpeɡ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/tent-peg",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "adopt reference secondary stress"
+    },
+    {
+      "word": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈtɪkɪt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "tiles",
+      "ipa": "/taɪlz/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/taɪlz/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "torch",
+      "ipa": "/tɔːtʃ/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/tɔːtʃ/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "towel",
+      "ipa": "/taʊəl/",
+      "scenes": [
+        "EN-042",
+        "EN-043",
+        "EN-044",
+        "EN-045"
+      ],
+      "v1_1_ipa": "/taʊəl/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "tractor",
+      "ipa": "/ˈtræktə/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/ˈtræktə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "trainers",
+      "ipa": "/ˈtreɪnəz/",
+      "scenes": [
+        "EN-044"
+      ],
+      "v1_1_ipa": "/ˈtreɪnəz/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "treadmill",
+      "ipa": "/ˈtredmɪl/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈtredmɪl/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "scenes": [
+        "EN-041",
+        "EN-044",
+        "EN-046",
+        "EN-047",
+        "EN-049",
+        "EN-050"
+      ],
+      "v1_1_ipa": "/triː/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "walking pole",
+      "ipa": "/ˈwɔːkɪŋ ˌpəʊl/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/ˈwɔːkɪŋ ˌpəʊl/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈwɔː.kɪŋ ˌpəʊl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/walking-pole",
+        "origin": "retrieved UK IPA this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "wall light",
+      "ipa": "/ˈwɔːl laɪt/",
+      "scenes": [
+        "EN-048"
+      ],
+      "v1_1_ipa": "/ˈwɔːl laɪt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "water bottle",
+      "ipa": "/ˈwɔːtə ˌbɒtəl/",
+      "scenes": [
+        "EN-041",
+        "EN-042",
+        "EN-043",
+        "EN-044",
+        "EN-045",
+        "EN-046",
+        "EN-049"
+      ],
+      "v1_1_ipa": "/ˈwɔːtə ˌbɒtəl/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈwɔːtə ˌbɒtəl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/water-bottle",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "water container",
+      "ipa": "/ˈwɔːtə kənˌteɪnə/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/ˈwɔːtə kənˌteɪnə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "wave",
+      "ipa": "/weɪv/",
+      "scenes": [
+        "EN-045"
+      ],
+      "v1_1_ipa": "/weɪv/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "weight plate",
+      "ipa": "/ˈweɪt pleɪt/",
+      "scenes": [
+        "EN-042"
+      ],
+      "v1_1_ipa": "/ˈweɪt pleɪt/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "well",
+      "ipa": "/wel/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/wel/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "wheelbarrow",
+      "ipa": "/ˈwiːlˌbærəʊ/",
+      "scenes": [
+        "EN-047"
+      ],
+      "v1_1_ipa": "/ˈwiːlˌbærəʊ/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈwiːlˌbær.əʊ/",
+        "url": "https://dictionary.cambridge.org/us/pronunciation/english/wheelbarrow",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "wildflower",
+      "ipa": "/ˈwaɪldflaʊə/",
+      "scenes": [
+        "EN-046"
+      ],
+      "v1_1_ipa": "/ˈwaɪldflaʊə/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    },
+    {
+      "word": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "scenes": [
+        "EN-043"
+      ],
+      "v1_1_ipa": "/ˈwɪndəʊ/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈwɪndəʊ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/window",
+        "origin": "reused exact prior VIS-04 dictionary evidence"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "zebra",
+      "ipa": "/ˈzebrə/",
+      "scenes": [
+        "EN-049"
+      ],
+      "v1_1_ipa": "/ˈzebrə/",
+      "screen": "normalized_segment_match",
+      "status": "recorded_whole_entry_reference",
+      "evidence": {
+        "reference_ipa": "/ˈzeb.rə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/zebra",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      },
+      "decision": "retain supported form"
+    },
+    {
+      "word": "zip",
+      "ipa": "/zɪp/",
+      "scenes": [
+        "EN-050"
+      ],
+      "v1_1_ipa": "/zɪp/",
+      "screen": "normalized_segment_match",
+      "status": "machine_segment_match_editorial_only",
+      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+    }
+  ],
+  "titles": [
+    {
+      "scene": "EN-041",
+      "title": "Park",
+      "ipa": "/pɑːk/",
+      "decision": "retain; editorial review"
+    },
+    {
+      "scene": "EN-042",
+      "title": "Gym",
+      "ipa": "/dʒɪm/",
+      "decision": "retain; editorial review"
+    },
+    {
+      "scene": "EN-043",
+      "title": "Swimming pool",
+      "ipa": "/ˈswɪmɪŋ ˌpuːl/",
+      "decision": "retain; editorial review",
+      "evidence": {
+        "reference_ipa": "/ˈswɪm.ɪŋ ˌpuːl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/swimming-pool",
+        "origin": "retrieved UK IPA this session"
+      }
+    },
+    {
+      "scene": "EN-044",
+      "title": "Basketball court",
+      "ipa": "/ˈbɑːskɪtbɔːl ˌkɔːt/",
+      "decision": "retain; editorial review"
+    },
+    {
+      "scene": "EN-045",
+      "title": "Beach",
+      "ipa": "/biːtʃ/",
+      "decision": "retain; editorial review",
+      "evidence": {
+        "reference_ipa": "/biːtʃ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/beach",
+        "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+      }
+    },
+    {
+      "scene": "EN-046",
+      "title": "Hiking trail",
+      "ipa": "/ˈhaɪkɪŋ treɪl/",
+      "decision": "retain; editorial review"
+    },
+    {
+      "scene": "EN-047",
+      "title": "Countryside",
+      "ipa": "/ˈkʌntrisaɪd/",
+      "decision": "retain; editorial review"
+    },
+    {
+      "scene": "EN-048",
+      "title": "Cinema",
+      "ipa": "/ˈsɪnəmə/",
+      "decision": "retain; editorial review"
+    },
+    {
+      "scene": "EN-049",
+      "title": "Zoo",
+      "ipa": "/zuː/",
+      "decision": "retain; editorial review"
+    },
+    {
+      "scene": "EN-050",
+      "title": "Campsite",
+      "ipa": "/ˈkæmpsaɪt/",
+      "decision": "retain; editorial review"
+    }
+  ],
+  "text_editorial": {
+    "phrases": 120,
+    "sentences": 60,
+    "connected_speech": 30,
+    "questions": 30,
+    "challenges": 10,
+    "adj_pairs": 30,
+    "prepositions": 40,
+    "decision": "Read all ten source pages, retain conversational British spelling and wording. All 30 connected-speech annotations match source sentences as recorded by prior actual volume QA; reviewed weak forms, consonant-vowel linking, linking r and optional stress. Do not imply a single mandatory intonation or audio listening. A1–A2 label refers to teaching format, not certification of every technical term."
+  },
+  "limitations": "Recorded whole-entry evidence includes prior records from VIS-04 and VIS-05, not all refreshed in this session. Remaining machine-matched entries editorially retained, not independent dictionary or stress verification; future reviewer can use this finite register. No physical or listening approval. Original v1.0 retained."
+}

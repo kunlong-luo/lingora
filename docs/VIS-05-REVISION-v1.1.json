@@ -1,0 +1,351 @@
+{
+  "version": "v1.1",
+  "base_commit": "9dfb06f22a0e6ce4531f130e4ee0bf1a7fc49e72",
+  "status": "locally digitally validated candidate; not formal release",
+  "original": {
+    "pdf": {
+      "name": "Lingora_Volume-05_Outdoor-and-Leisure_A4.pdf",
+      "bytes": 52733387,
+      "sha256": "efa2bd62618e0774bf6649ecd2c511b1a92380efd9db7472cca3ec5671f15dd6",
+      "git_blob": "c780d52b0c42a3704304acea29a2643b8836d091",
+      "pages": 10
+    },
+    "bundle": {
+      "name": "Lingora_VIS-05_EN-041-050_complete_source.zip",
+      "bytes": 156987396,
+      "sha256": "389c7dd5f0ed6d7f1fa848abc411edf7378fa1673d70f92400292456bcda1e72",
+      "git_blob": "940891f2b4f78b85d21355032606bf5620824bbb",
+      "members": 65,
+      "zip_crc": "pass"
+    },
+    "preserved": true
+  },
+  "candidate": {
+    "pdf": {
+      "name": "Lingora_Volume-05_Outdoor-and-Leisure_A4_v1.1.pdf",
+      "bytes": 52733160,
+      "sha256": "137ab0825e452a1826560862fad097f0a7cf994ba52d5366cd078d1381029a41",
+      "git_blob": "f19f06138a3a5ca655eed597fc8d53ce9df3afec",
+      "pages": 10
+    },
+    "bundle": {
+      "name": "Lingora_VIS-05_EN-041-050_v1.1_source.zip",
+      "bytes": 118477770,
+      "sha256": "a76524f214cce49e5324c6f99cda4aa4c435574feee7f3a1770d3a4f647bf9a2",
+      "git_blob": "ea1ce3ff56e0593f16adb3707d3f2c07f9d9a574",
+      "members": 35,
+      "crc": "pass"
+    },
+    "local_qa": {
+      "name": "REVISION-QA.json",
+      "bytes": 16491,
+      "sha256": "bf9b681a07e9f52d280d7c7b56fe287a8cd96a65ccc96b7d7238202191d2fd42",
+      "git_blob": "d837187777ad94332e9e252e4d9e09212608c757"
+    }
+  },
+  "changes": {
+    "42": {
+      "resistance band": [
+        "/rɪˈzɪstəns bænd/",
+        "/rɪˈzɪstəns ˌbænd/"
+      ]
+    },
+    "50": {
+      "cool box": [
+        "/ˈkuːl bɒks/",
+        "/ˈkuːl ˌbɒks/"
+      ],
+      "guy rope": [
+        "/ˈɡaɪ rəʊp/",
+        "/ˈɡaɪ ˌrəʊp/"
+      ],
+      "tent peg": [
+        "/ˈtent peɡ/",
+        "/ˈtent ˌpeɡ/"
+      ]
+    }
+  },
+  "assets": [
+    {
+      "scene": "EN-041",
+      "photo": {
+        "bytes": 4017978,
+        "sha256": "0d6b23fdd5a617dab927b8442e9f863808cc82b94a31241b3235ab63e500aa98",
+        "git_blob": "7a8529cd7cd7f9cef343df25f16dc6a29ec13c80"
+      },
+      "source": {
+        "bytes": 3997,
+        "sha256": "4f2b59df52a8ad2bcb01599f041764fc765aff6747d14098cbfc3de38a6a1c46",
+        "git_blob": "383f5c9fb2d7c7e2c4f93ed61a0649a08a01ad95"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-041.json",
+      "original_source": {
+        "bytes": 3997,
+        "sha256": "4f2b59df52a8ad2bcb01599f041764fc765aff6747d14098cbfc3de38a6a1c46",
+        "git_blob": "383f5c9fb2d7c7e2c4f93ed61a0649a08a01ad95"
+      },
+      "single_pdf": {
+        "bytes": 5648096,
+        "sha256": "fc3fa4af3134ea9352d79489d7071e12af5d073602f61ecf6ee373d5d2ca04c6",
+        "git_blob": "e0ddbb7749ecd87736d597db7420bd5deb98fc02"
+      },
+      "changed": false
+    },
+    {
+      "scene": "EN-042",
+      "photo": {
+        "bytes": 3154504,
+        "sha256": "8b003f163a83dfbd9ce510290856601f92feb75666ce72f5b23da51dcc9124c5",
+        "git_blob": "980f6833eb29f5bd9a382f4aff6d8af8e87d8782"
+      },
+      "source": {
+        "bytes": 4066,
+        "sha256": "19dd1da1a3e39792763d371138376c3af05e6c9d8f93ba03ffe36248606bc96b",
+        "git_blob": "110bb28fa7b75bf1f96bd0cdb3f01bc2319a8610"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-042.json",
+      "original_source": {
+        "bytes": 4064,
+        "sha256": "800fbb3181af778f7fe79c39513bb5b1dff645dce2565fbc6fa7a8426e0be43a",
+        "git_blob": "3482e0d77cb58c518e9bdc49ce9a1b56d148dc74"
+      },
+      "single_pdf": {
+        "bytes": 5136356,
+        "sha256": "b3b1891aa75e5f77a7e6471551319425297c046309cdd8db41243ad7ef3244ee",
+        "git_blob": "981627cd3a0ff17e738c23c8acbfe09de19b9de9"
+      },
+      "changed": true
+    },
+    {
+      "scene": "EN-043",
+      "photo": {
+        "bytes": 3115342,
+        "sha256": "db95845c256b4514c691af3d23e01eebe443363ac065b66c53b7a474a473fb9a",
+        "git_blob": "b043a3d997cd791521180b1ed930ee24337aaf80"
+      },
+      "source": {
+        "bytes": 4083,
+        "sha256": "9acbf93f09ae0f42c05aa7137fe616adeda848613f3eabe16168edddad97474d",
+        "git_blob": "ee024f3c4a3716fa8dcef0f8525f362dc311e626"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-043.json",
+      "original_source": {
+        "bytes": 4083,
+        "sha256": "9acbf93f09ae0f42c05aa7137fe616adeda848613f3eabe16168edddad97474d",
+        "git_blob": "ee024f3c4a3716fa8dcef0f8525f362dc311e626"
+      },
+      "single_pdf": {
+        "bytes": 5388098,
+        "sha256": "6420eb588ea001aad11e492c939515359372d536d49360bd4755937375ea1c7e",
+        "git_blob": "38bd1f85b35b97ce9d402ef048e735ebc43652f9"
+      },
+      "changed": false
+    },
+    {
+      "scene": "EN-044",
+      "photo": {
+        "bytes": 3476490,
+        "sha256": "f17ce95a632579a14afca48499dce30c11585fe36c96f38c132ed9a6757e1fbc",
+        "git_blob": "8184ee02c88c54e59b6496724e0453f9b4d3e0e1"
+      },
+      "source": {
+        "bytes": 3977,
+        "sha256": "9ee7d8dbd880cd262684855ad108d9eff6c4989ecd96c5be66c59d12fcf41289",
+        "git_blob": "bffada5c42a03a7027976e6e4064d0c36f9a0aa0"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-044.json",
+      "original_source": {
+        "bytes": 3977,
+        "sha256": "9ee7d8dbd880cd262684855ad108d9eff6c4989ecd96c5be66c59d12fcf41289",
+        "git_blob": "bffada5c42a03a7027976e6e4064d0c36f9a0aa0"
+      },
+      "single_pdf": {
+        "bytes": 5330630,
+        "sha256": "d3c76564ca5338788f81a023cbcb046053d668b41c514be6038ddf524c45a738",
+        "git_blob": "b7e4046f89424519bb7eb10d9e9a6f0d290d4dec"
+      },
+      "changed": false
+    },
+    {
+      "scene": "EN-045",
+      "photo": {
+        "bytes": 2911309,
+        "sha256": "0c5d8ffca7d9e9fb516fe93867231872875e0bc17569aa5c015d513b29663fa5",
+        "git_blob": "c9f250c1da287196a576af0db23662b935b60e01"
+      },
+      "source": {
+        "bytes": 4044,
+        "sha256": "c8c4087e8914dd1d1b03e75c8806a5c3dc0ee38ac2c542de9882d52c39bd7471",
+        "git_blob": "6e3cd10a3e180fd80bbf09282fcaec714d4750a1"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-045.json",
+      "original_source": {
+        "bytes": 4044,
+        "sha256": "c8c4087e8914dd1d1b03e75c8806a5c3dc0ee38ac2c542de9882d52c39bd7471",
+        "git_blob": "6e3cd10a3e180fd80bbf09282fcaec714d4750a1"
+      },
+      "single_pdf": {
+        "bytes": 4847230,
+        "sha256": "993a0e8e302b87678a12708996a8303d6b3afcd024e64495aec41250ccf7df0f",
+        "git_blob": "9a11facda40e08084df54f218e74f3f44c2c85ee"
+      },
+      "changed": false
+    },
+    {
+      "scene": "EN-046",
+      "photo": {
+        "bytes": 3888554,
+        "sha256": "12b7f7fd460d9dace03cb97770a2c4c938f6d190035097d370b98d47a13953fb",
+        "git_blob": "3381e1a2d9c209add2ae98e5e5bda106e480eb0e"
+      },
+      "source": {
+        "bytes": 4000,
+        "sha256": "e55ce98376f303a58384651e79ed0621d41be88c856f63d16a5e8ec22ddfdf16",
+        "git_blob": "c39190f179e9ee3b1d13d81cc0a8b94860fe60bf"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-046.json",
+      "original_source": {
+        "bytes": 4000,
+        "sha256": "e55ce98376f303a58384651e79ed0621d41be88c856f63d16a5e8ec22ddfdf16",
+        "git_blob": "c39190f179e9ee3b1d13d81cc0a8b94860fe60bf"
+      },
+      "single_pdf": {
+        "bytes": 5598360,
+        "sha256": "a88af325fdf3cb3e1f899b45dfe3aa45e0ec6a5098c2b44d51cd3d859c164d2d",
+        "git_blob": "5478b0f7ee8b52617c76fcc41e126eb4f564f05d"
+      },
+      "changed": false
+    },
+    {
+      "scene": "EN-047",
+      "photo": {
+        "bytes": 3519947,
+        "sha256": "0b7864040c03fe2859834abb73cec3df686fe704c806bc762c85d5b227c9bf03",
+        "git_blob": "dd4cea041857c359e393abb60c716205bc608305"
+      },
+      "source": {
+        "bytes": 3966,
+        "sha256": "a1c6d344d281c42e8d57d187255161c694b6edbcd503d493e91ba1d15e346d98",
+        "git_blob": "3d84726264afb6f77306ca018d28d56c903f286a"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-047.json",
+      "original_source": {
+        "bytes": 3966,
+        "sha256": "a1c6d344d281c42e8d57d187255161c694b6edbcd503d493e91ba1d15e346d98",
+        "git_blob": "3d84726264afb6f77306ca018d28d56c903f286a"
+      },
+      "single_pdf": {
+        "bytes": 5548196,
+        "sha256": "50749ec274378cdb40b2cdc0c2b7e611987e947746d84a6e009ecd9716b6a062",
+        "git_blob": "0426623b24f4fccd4ddec36a79c57f38604c05c1"
+      },
+      "changed": false
+    },
+    {
+      "scene": "EN-048",
+      "photo": {
+        "bytes": 2201087,
+        "sha256": "8b3ccd5dd9777cb78d4f59758071ff53fda2e9accc8da81b987c476fbf8bbb0f",
+        "git_blob": "6d05ed1bba72415ee9b70114b85bee77c7b6c296"
+      },
+      "source": {
+        "bytes": 3968,
+        "sha256": "c8067d4488d96c4fba74459586cad6aafdb521092ef07e538a5d608d476ebb79",
+        "git_blob": "00ddcc543013859225c861401f1fd34f9baa1bd5"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-048.json",
+      "original_source": {
+        "bytes": 3968,
+        "sha256": "c8067d4488d96c4fba74459586cad6aafdb521092ef07e538a5d608d476ebb79",
+        "git_blob": "00ddcc543013859225c861401f1fd34f9baa1bd5"
+      },
+      "single_pdf": {
+        "bytes": 4226090,
+        "sha256": "15db50dc1a3fc041529c7f34ebea4620db00d6c8daf5a52137ac17353e838d6b",
+        "git_blob": "45db51eaabdde34df351dc71316d8e6101915c64"
+      },
+      "changed": false
+    },
+    {
+      "scene": "EN-049",
+      "photo": {
+        "bytes": 3752128,
+        "sha256": "29a43419c6f0e4938ddc2a66982ed69c120a787a00a5a840d1314c41d471816b",
+        "git_blob": "55a0deb4e09baf3638724a3022af6dc488356391"
+      },
+      "source": {
+        "bytes": 3903,
+        "sha256": "e62719bc306c4a634f1bfed42571570968eb826007d46a208057640838fe1b14",
+        "git_blob": "f6af70a3def7ecc5894762fe7e057d490b66acb5"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-049.json",
+      "original_source": {
+        "bytes": 3903,
+        "sha256": "e62719bc306c4a634f1bfed42571570968eb826007d46a208057640838fe1b14",
+        "git_blob": "f6af70a3def7ecc5894762fe7e057d490b66acb5"
+      },
+      "single_pdf": {
+        "bytes": 5573592,
+        "sha256": "94107fe6fc5197029393007589faebd66c6e4910b29234ceafb31f5c3610b571",
+        "git_blob": "fac31b069f2523a4f06cde835314e09d9fc0b943"
+      },
+      "changed": false
+    },
+    {
+      "scene": "EN-050",
+      "photo": {
+        "bytes": 3162974,
+        "sha256": "f58425471671509eeb87c441184fae504151550ae705fb58757eacc0dad4d35f",
+        "git_blob": "c86a84c1c58d4acbd3ecce721d77e29cd8ad508a"
+      },
+      "source": {
+        "bytes": 4101,
+        "sha256": "41be59727b7aa3d3c73baecbdfa9962ed3214bba7bfe84170902185edce3b7b5",
+        "git_blob": "8074cc6cae35941a88906509b6a13e99b08e1190"
+      },
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-050.json",
+      "original_source": {
+        "bytes": 4095,
+        "sha256": "17abcd8d5b0b320be8a5d475957cf37c1770f443359e9944f67afa968575046f",
+        "git_blob": "edd2627b04d6f87c8006353d5e45967c5fbfb81b"
+      },
+      "single_pdf": {
+        "bytes": 5568532,
+        "sha256": "b3f515553241aa7d897f2a7ce4b9e00b0946c00ac9aae0d4e2fc90754987d0fd",
+        "git_blob": "d72d05c774b88e7c0998100c1a4efa32d90d570e"
+      },
+      "changed": true
+    }
+  ],
+  "qa": {
+    "geometry": "10/10 at 0.15 pt",
+    "raster_parity": "30/30 at 1.7x,2x,3x",
+    "unchanged_pages": "8/8 original vs revised pixel-identical at 2x; original single-page PDF bytes reused",
+    "text": "10/10 exact after four specified IPA substitutions",
+    "visual_review": "Actual Poppler 144 DPI for EN-042 and EN-050 inspected; no new clipping or occlusion. Existing four conservative near-label warnings remain; no new warnings.",
+    "scripts": [
+      {
+        "path": "scripts/render_scene.py",
+        "bytes": 6050,
+        "sha256": "fb42f7364b34cd4e3f591a9e2da68ad8b8c2dbd32179e40e9643d76651db7bca",
+        "git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b"
+      },
+      {
+        "path": "scripts/check_layout.py",
+        "bytes": 3447,
+        "sha256": "c37aeb2fa03d241a8eafca8ea2c6df711a02344a9b4d5d021afd5728273648cf",
+        "git_blob": "c71bf59c06b77580440e9b085855263752737d44"
+      },
+      {
+        "path": "scripts/check_anchors.py",
+        "bytes": 4042,
+        "sha256": "cdbb8b74f7693ec7dd561a8cd833c379191fee23c8b6771f85fdb7a932072d58",
+        "git_blob": "8f62268a40b6f8fa49127182fab41f6ab74af0d6"
+      }
+    ],
+    "physical_print": false,
+    "listening": false,
+    "remote_binary": false
+  },
+  "limitations": "Bounded editorial review and machine segment screen complete; 102/159 without whole-entry dictionary evidence. Original sources and photos preserved. No canonical promotion."
+}

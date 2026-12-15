@@ -1,0 +1,304 @@
+{
+  "n": 44,
+  "title": "Basketball court",
+  "ipa": "/ˈbɑːskɪtbɔːl ˌkɔːt/",
+  "photo": "EN-044.png",
+  "labels": [
+    [
+      "tree",
+      "/triː/",
+      [
+        202,
+        201
+      ],
+      [
+        35,
+        80
+      ]
+    ],
+    [
+      "lamppost",
+      "/ˈlæmppəʊst/",
+      [
+        405,
+        170
+      ],
+      [
+        450,
+        110
+      ]
+    ],
+    [
+      "fence",
+      "/fens/",
+      [
+        700,
+        320
+      ],
+      [
+        620,
+        170
+      ]
+    ],
+    [
+      "bench",
+      "/bentʃ/",
+      [
+        190,
+        415
+      ],
+      [
+        80,
+        300
+      ]
+    ],
+    [
+      "litter bin",
+      "/ˈlɪtə ˌbɪn/",
+      [
+        355,
+        433
+      ],
+      [
+        200,
+        480
+      ]
+    ],
+    [
+      "backboard",
+      "/ˈbækbɔːd/",
+      [
+        1245,
+        101
+      ],
+      [
+        1120,
+        5
+      ]
+    ],
+    [
+      "hoop",
+      "/huːp/",
+      [
+        1178,
+        161
+      ],
+      [
+        970,
+        120
+      ]
+    ],
+    [
+      "net",
+      "/net/",
+      [
+        1178,
+        202
+      ],
+      [
+        1190,
+        240
+      ]
+    ],
+    [
+      "post",
+      "/pəʊst/",
+      [
+        1328,
+        365
+      ],
+      [
+        1360,
+        345
+      ]
+    ],
+    [
+      "centre circle",
+      "/ˈsentə ˌsɜːkəl/",
+      [
+        290,
+        557
+      ],
+      [
+        10,
+        600
+      ]
+    ],
+    [
+      "sports bag",
+      "/ˈspɔːts bæɡ/",
+      [
+        200,
+        790
+      ],
+      [
+        55,
+        690
+      ]
+    ],
+    [
+      "basketball",
+      "/ˈbɑːskɪtbɔːl/",
+      [
+        820,
+        800
+      ],
+      [
+        690,
+        600
+      ]
+    ],
+    [
+      "trainers",
+      "/ˈtreɪnəz/",
+      [
+        1080,
+        850
+      ],
+      [
+        1010,
+        680
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "hedge",
+      "/hedʒ/",
+      [
+        800,
+        402
+      ],
+      [
+        820,
+        420
+      ]
+    ],
+    [
+      "court",
+      "/kɔːt/",
+      [
+        1240,
+        620
+      ],
+      [
+        1270,
+        600
+      ]
+    ],
+    [
+      "halfway line",
+      "/ˌhɑːfweɪ ˈlaɪn/",
+      [
+        655,
+        641
+      ],
+      [
+        610,
+        608
+      ]
+    ],
+    [
+      "towel",
+      "/taʊəl/",
+      [
+        445,
+        885
+      ],
+      [
+        435,
+        975
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        615,
+        802
+      ],
+      [
+        640,
+        760
+      ]
+    ],
+    [
+      "pump",
+      "/pʌmp/",
+      [
+        704,
+        950
+      ],
+      [
+        680,
+        995
+      ]
+    ],
+    [
+      "cone",
+      "/kəʊn/",
+      [
+        1320,
+        890
+      ],
+      [
+        1450,
+        910
+      ]
+    ]
+  ],
+  "phrases": [
+    "play basketball",
+    "warm up",
+    "dribble the ball",
+    "pass the ball",
+    "shoot the ball",
+    "score a point",
+    "take a shot",
+    "miss a shot",
+    "catch the ball",
+    "take a break",
+    "drink some water",
+    "play a match"
+  ],
+  "adj": [
+    "fast / slow",
+    "high / low",
+    "full / empty"
+  ],
+  "prep": [
+    "on the court",
+    "under the hoop",
+    "by the fence",
+    "near the bench"
+  ],
+  "sent": [
+    "Let's play basketball.",
+    "Can you pass me the ball?",
+    "That was a great shot!",
+    "The court is empty.",
+    "I need to practise my shots.",
+    "Shall we take a break?"
+  ],
+  "cs": [
+    [
+      "Can you PASS me the BALL?",
+      "Weak can /kən/; weak the /ðə/"
+    ],
+    [
+      "The court‿is EMPTY.",
+      "Linking: court‿is; stress on empty"
+    ],
+    [
+      "Shall we take‿a BREAK?",
+      "Linking: take‿a; weak a /ə/"
+    ]
+  ],
+  "q": [
+    "Where is the basketball?",
+    "What is next to the ball?",
+    "Do you like playing basketball?"
+  ],
+  "challenge": "Describe a game of basketball.",
+  "volume": "OUTDOOR & LEISURE"
+}
