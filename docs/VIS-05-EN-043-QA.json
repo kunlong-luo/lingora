@@ -1,0 +1,85 @@
+{
+  "scene": "EN-043",
+  "status": "local digital sample; whole volume and remote binary pending",
+  "photo_provenance": "independent AI-generated photorealistic indoor swimming pool",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found on all three pages; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 21740
+    }
+  ],
+  "visual_review": "Final Poppler 144 DPI reviewed. Initial towel/water bottle label collision fixed, lifebuoy anchor moved to ring, tile marker moved clear of bag. All 20 object anchors inspected; no visible label overlap/clipping.",
+  "language": "All fields editorially reviewed; connected-speech examples source-matched. Explicit UK IPA for starting block (secondary stress added), kickboard and lifebuoy. Remaining independent dictionary review pending.",
+  "dictionary_evidence": [
+    {
+      "word": "starting block",
+      "uk_ipa": "/ˈstɑː.tɪŋ ˌblɒk/",
+      "url": "https://dictionary.cambridge.org/us/pronunciation/english/starting-block"
+    },
+    {
+      "word": "kickboard",
+      "uk_ipa": "/ˈkɪk.bɔːd/",
+      "url": "https://dictionary.cambridge.org/ja/pronunciation/english/kickboard"
+    },
+    {
+      "word": "lifebuoy",
+      "uk_ipa": "/ˈlaɪfbɔɪ/",
+      "url": "https://www.collinsdictionary.com/dictionary/english/life-buoy"
+    }
+  ],
+  "prior_assets": "15/15 prior ZIP members byte-identical before assembly; prior per-scene asset SHA-256 and Git blob checks passed",
+  "combined_preview": "3 pages; geometry passed; 9/9 raster comparisons at 1.7x, 2x, 3x",
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-043.png": {
+      "bytes": 3115342,
+      "sha256": "db95845c256b4514c691af3d23e01eebe443363ac065b66c53b7a474a473fb9a",
+      "git_blob": "b043a3d997cd791521180b1ed930ee24337aaf80"
+    },
+    "scenes/EN-043.json": {
+      "bytes": 4083,
+      "sha256": "9acbf93f09ae0f42c05aa7137fe616adeda848613f3eabe16168edddad97474d",
+      "git_blob": "ee024f3c4a3716fa8dcef0f8525f362dc311e626"
+    },
+    "render/EN-043.pdf": {
+      "bytes": 5388098,
+      "sha256": "6420eb588ea001aad11e492c939515359372d536d49360bd4755937375ea1c7e",
+      "git_blob": "38bd1f85b35b97ce9d402ef048e735ebc43652f9"
+    },
+    "render/EN-043.png": {
+      "bytes": 2122759,
+      "sha256": "94fec535a07e160e10a8a1ed296fb813b04f7994f1725e31a6d213f5b09ac90a",
+      "git_blob": "e4117b43a0eb9415f9e95bcca7ae83d82ba88113"
+    },
+    "render/EN-043-poppler.png": {
+      "bytes": 1661007,
+      "sha256": "06fb8992ab7c893eb9e2cdf73c200d7cf87c5441f8b7bd5edbe0d58c67734c7b",
+      "git_blob": "b27e6a0f6d087e2e346c8a6be8c84bbad211bfae"
+    }
+  }
+}

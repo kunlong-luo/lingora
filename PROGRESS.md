@@ -46,7 +46,7 @@ Reported visual production: 30/60; generated companion PDF coverage: 30/60 (Volu
 | EN-040 | Factory workshop | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-041 | Park | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-042 | Gym | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
-| EN-043 | Swimming pool | Planned | Planned | Pending | Not started |
+| EN-043 | Swimming pool | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-044 | Basketball court | Planned | Planned | Pending | Not started |
 | EN-045 | Beach | Planned | Planned | Pending | Not started |
 | EN-046 | Hiking trail | Planned | Planned | Pending | Not started |
@@ -152,5 +152,10 @@ VIS-05 is now active (partial): EN-041 Park, one independent local RGB 1536×102
 
 ## VIS-05 current execution — 2026-12-14
 VIS-05 is active (partial): two locally rendered and digitally checked pages EN-041–042 (Park, Gym), 40 vocabulary anchors, 24 phrases, 12 sentences and two matching anchored drafts in Git. EN-042 uses an independent generated 1536×1024 RGB photograph; mirror and mat anchors corrected after actual visual review. All seven prior EN-041 asset/script hashes matched; 0.15 pt geometry, all teaching text, embedded fonts and six raster comparisons passed. Selected UK IPA evidence for barbell, rowing machine and skipping rope recorded; full independent dictionary/listening/physical and remote binary delivery still pending. Resume EN-043 Swimming pool; eight scenes remain. VIS-04 remains BLOCKED; no change to remote canonical/photo/PDF counts or audio acceptance.
+
+[Checkpoint](docs/VIS-05-CHECKPOINT.json) · [Photo queue](docs/VIS-05-PHOTO-QUEUE.md) · [Handoff](docs/handoffs/VIS-05.md).
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 is active (partial): three locally rendered and digitally checked pages EN-041–043 (Park, Gym, Swimming pool), 60 vocabulary anchors, 36 phrases, 18 sentences and three matching anchored drafts in Git. EN-043 uses an independent generated 1536×1024 RGB photograph; towel label overlap and lifebuoy/tile positions corrected after visual review. All 15 prior ZIP members were byte-identical before assembly, prior per-scene hashes matched, 0.15 pt geometry, all teaching text, embedded fonts and nine raster comparisons passed. Selected UK IPA evidence for starting block, kickboard and lifebuoy recorded. Complete independent dictionary/listening/physical review and remote binary delivery pending. Resume EN-044 Basketball court; seven scenes remain. VIS-04 remains BLOCKED; no change to remote canonical/photo/PDF counts or audio acceptance.
 
 [Checkpoint](docs/VIS-05-CHECKPOINT.json) · [Photo queue](docs/VIS-05-PHOTO-QUEUE.md) · [Handoff](docs/handoffs/VIS-05.md).

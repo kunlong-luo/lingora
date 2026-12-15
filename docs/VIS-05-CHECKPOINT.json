@@ -1,28 +1,28 @@
 {
   "scope": "VIS-05 Volume 05 Outdoor & Leisure — partial local sample",
-  "base_commit": "becda3229904cade866c0c479548f0af34bcdbc4",
+  "base_commit": "315bc6a3e38f7ccdfcde8bff062cd00dd666eba1",
   "counts": {
-    "local_photos": 2,
-    "local_single_page_pdfs": 2,
-    "remote_anchored_drafts": 2,
+    "local_photos": 3,
+    "local_single_page_pdfs": 3,
+    "remote_anchored_drafts": 3,
     "remote_canonical_scenes": 0,
     "remote_photos": 0,
     "remote_full_visual_pdf": 0
   },
   "local_bundle": {
-    "name": "Lingora_VIS-05_EN-041-042_samples.zip",
-    "bytes": 32420117,
-    "sha256": "96d39ec601be0f7c1d357657beb22ea8721be793b766fad0126a321e8b0c14f8",
-    "git_blob": "e8edef11125aeab4ad006304a93e3070be1790a8",
-    "members": 15,
+    "name": "Lingora_VIS-05_EN-041-043_samples.zip",
+    "bytes": 48031269,
+    "sha256": "512d1f8ee45bd27fa1b5377a5463a0396f596866a5337d989667f40e501b4f7c",
+    "git_blob": "5158786e1cf424e86b6f07cf51a57fa49413745a",
+    "members": 21,
     "zip_crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-05_EN-041-042_Preview_A4.pdf",
-    "bytes": 10769175,
-    "sha256": "0223f64cdbd15c9b6f3ec972dd1dc048037e7a2217760b17b55b8856d47ff41d",
-    "git_blob": "0c2d6a324b3c9d6ce52eacea07d21d5297c89a57",
-    "pages": 2
+    "name": "Lingora_Volume-05_EN-041-043_Preview_A4.pdf",
+    "bytes": 16142680,
+    "sha256": "a3806a2622fb152632f3d4ac6ca440fbfd7c785d6d8e5e8a902f4a8d0ce614c3",
+    "git_blob": "81e6b6156765f09aae6f0b0d94b100a9451d4cc1",
+    "pages": 3
   },
   "assets": [
     {
@@ -95,7 +95,7 @@
       "sha256": "800fbb3181af778f7fe79c39513bb5b1dff645dce2565fbc6fa7a8426e0be43a",
       "git_blob": "3482e0d77cb58c518e9bdc49ce9a1b56d148dc74",
       "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-042.json",
-      "remote_status": "draft blob created; verify main after commit"
+      "remote_status": "verified draft in prior main"
     },
     {
       "path": "render/EN-042.pdf",
@@ -120,11 +120,50 @@
       "git_blob": "e165afdb645038fa51ecc5e3ad7fcec905a63237",
       "remote_path": null,
       "remote_status": "local only"
+    },
+    {
+      "path": "photos/EN-043.png",
+      "bytes": 3115342,
+      "sha256": "db95845c256b4514c691af3d23e01eebe443363ac065b66c53b7a474a473fb9a",
+      "git_blob": "b043a3d997cd791521180b1ed930ee24337aaf80",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "scenes/EN-043.json",
+      "bytes": 4083,
+      "sha256": "9acbf93f09ae0f42c05aa7137fe616adeda848613f3eabe16168edddad97474d",
+      "git_blob": "ee024f3c4a3716fa8dcef0f8525f362dc311e626",
+      "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-043.json",
+      "remote_status": "draft blob created; verify main after commit"
+    },
+    {
+      "path": "render/EN-043.pdf",
+      "bytes": 5388098,
+      "sha256": "6420eb588ea001aad11e492c939515359372d536d49360bd4755937375ea1c7e",
+      "git_blob": "38bd1f85b35b97ce9d402ef048e735ebc43652f9",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-043.png",
+      "bytes": 2122759,
+      "sha256": "94fec535a07e160e10a8a1ed296fb813b04f7994f1725e31a6d213f5b09ac90a",
+      "git_blob": "e4117b43a0eb9415f9e95bcca7ae83d82ba88113",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-043-poppler.png",
+      "bytes": 1661007,
+      "sha256": "06fb8992ab7c893eb9e2cdf73c200d7cf87c5441f8b7bd5edbe0d58c67734c7b",
+      "git_blob": "b27e6a0f6d087e2e346c8a6be8c84bbad211bfae",
+      "remote_path": null,
+      "remote_status": "local only"
     }
   ],
-  "next_scene": "EN-043 Swimming pool",
+  "next_scene": "EN-044 Basketball court",
   "remaining": [
-    "EN-043",
     "EN-044",
     "EN-045",
     "EN-046",
@@ -138,7 +177,7 @@
     "Full independent dictionary review, physical printing and listening not yet completed."
   ],
   "checks": {
-    "prior_assets": "7/7 exact hashes",
-    "combined_preview": "geometry passed, 6/6 raster comparisons"
+    "prior_assets": "15/15 prior ZIP members identical; per-scene asset hash checks passed",
+    "combined_preview": "geometry passed, 9/9 raster comparisons"
   }
 }

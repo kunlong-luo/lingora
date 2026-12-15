@@ -1,13 +1,13 @@
 # VIS-05 — Outdoor & Leisure photo queue
 
-Use the stable numbering and official volume name from ROADMAP.md. Independent 1536 × 1024 RGB photorealistic scene, no instructional text overlays; measure 13 label and seven numbered anchors only after seeing the actual photo. Draft object lists are prospective, not claims of visibility. Preserve EN-041–042 original bytes and locked renderer.
+Use the stable numbering and official volume name from ROADMAP.md. Independent 1536 × 1024 RGB photorealistic scene, no instructional text overlays; measure 13 label and seven numbered anchors only after seeing the actual photo. Draft object lists are prospective, not claims of visibility. Preserve EN-041–043 original bytes and locked renderer.
 
 | Scene | Topic | Proposed photo brief | Status |
 |---|---|---|---|
 | EN-041 | Park | Lawn, path, pond, bench, bridge, bicycle, picnic objects | Local digital sample checked |
 | EN-042 | Gym | Bright gym with treadmill, exercise bike, bench, dumbbells, mat, water bottle, towel, lockers and visible equipment | Local digital sample checked |
-| EN-043 | Swimming pool | Indoor public pool, lane ropes, ladder, poolside bench, goggles, cap, towel, lifebuoy and sign | Next |
-| EN-044 | Basketball court | Outdoor court with hoop, backboard, ball, markings, fence, bench, trainers and sports bag | Planned |
+| EN-043 | Swimming pool | Indoor public pool, lane ropes, ladder, poolside bench, goggles, cap, towel, lifebuoy and sign | Local digital sample checked |
+| EN-044 | Basketball court | Outdoor court with hoop, backboard, ball, markings, fence, bench, trainers and sports bag | Next |
 | EN-045 | Beach | Sand, sea, waves, umbrella, towel, bucket, spade, shells, beach bag and safety sign | Planned |
 | EN-046 | Hiking trail | Marked path, trees, rocks, stream, signpost, backpack, walking poles and boots | Planned |
 | EN-047 | Countryside | Fields, farm gate, lane, hedge, barn, fence, tractor and distant livestock | Planned |
