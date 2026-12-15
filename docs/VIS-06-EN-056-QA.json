@@ -1,0 +1,115 @@
+{
+  "scene": "EN-056",
+  "photo_type": "Independent AI-generated photorealistic post office; no real address or customer identity",
+  "photo_dimensions": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "geometry": "pass at 0.15 pt",
+  "anchor_advisory": {
+    "scene": "EN-056",
+    "anchors": 20,
+    "warnings": [],
+    "scope": "geometry advisory; actual photo and raster review still required"
+  },
+  "raster_review": "Actual Poppler 144 DPI inspected; all 20 anchors visible; moved card reader label and bin marker to eliminate overlap; no apparent clipping.",
+  "extracted_fields": {
+    "passed": 77,
+    "total": 77
+  },
+  "connected_speech_matches": 3,
+  "fonts_embedded_for_teaching_text": true,
+  "dictionary_evidence": [
+    {
+      "word": "post office",
+      "uk_ipa": "/ˈpəʊst ˌɒf.ɪs/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/post-office",
+      "scope": "whole title"
+    },
+    {
+      "word": "postbox",
+      "uk_ipa": "/ˈpəʊst.bɒks/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/postbox",
+      "scope": "whole word"
+    },
+    {
+      "word": "parcel",
+      "uk_ipa": "/ˈpɑː.s ə l/",
+      "url": "https://dictionary.cambridge.org/pl/pronunciation/english/parcel",
+      "scope": "whole word"
+    },
+    {
+      "word": "padded envelope",
+      "uk_ipa": "/ˌpæd.ɪd ˈen.və.ləʊp/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/padded-envelope",
+      "scope": "whole phrase"
+    },
+    {
+      "word": "envelope",
+      "uk_ipa": "/ˈen.və.ləʊp/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/envelope",
+      "scope": "whole word"
+    },
+    {
+      "word": "stamp",
+      "uk_ipa": "/stæmp/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/stamp",
+      "scope": "lemma; plural /s/ editorial"
+    },
+    {
+      "word": "scales",
+      "uk_ipa": "/skeɪlz/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/scales",
+      "scope": "whole word"
+    }
+  ],
+  "full_independent_dictionary_review": false,
+  "physical_print": false,
+  "listening": false,
+  "remote_binary": false,
+  "prior_recovery": {
+    "archive": {
+      "bytes": 93963183,
+      "sha256": "792e7be98f2a8f528d5e5111b623de6797eaf5751f11ff255fbeade4f0c14de1",
+      "git_blob": "21feb8b7c746b8d2e0a1fe370ff7a28adbb99579"
+    },
+    "all_prior_zip_members_preserved": 33,
+    "prior_preview": {
+      "bytes": 23501194,
+      "sha256": "4dc18fa808b10b55bcb54585f6d520fba1c64f0dfe52fb27c3443b1c6fb06d50",
+      "git_blob": "3d2a58124f28efc9cf2b6c120e7fa212f9bd128c"
+    },
+    "prior_page_pixel_checks": 15
+  },
+  "assets": {
+    "photos/EN-056.png": {
+      "bytes": 2257931,
+      "sha256": "bdeceb61000c1d25327b7dc20f60c9a150dde5b81f761178992aea7c2e0d9234",
+      "git_blob": "5558d05f2dd6835ff98509b364e465258bba1d16"
+    },
+    "scenes/EN-056.json": {
+      "bytes": 4005,
+      "sha256": "94f258aa266fa123a3734211103ace4b5515a759793cd2d96088dae7dea6ee0e",
+      "git_blob": "1aaa4414e82fdf3165cae1ea1980a3e0fd8ec752"
+    },
+    "render/EN-056.pdf": {
+      "bytes": 4674368,
+      "sha256": "8fab141ab33398e5d203ed55164fda8242aea1bc6f6b64140c1913eb7d1da823",
+      "git_blob": "cf1ac6f79236d824160f85d615320f770df410b9"
+    },
+    "review/EN-056.png": {
+      "bytes": 1369018,
+      "sha256": "b1f50ca8ad8611310743576590d417af9d8e50339470364f191266841303599f",
+      "git_blob": "87db4dbf9c795b1d69443290d594393c022da4f3"
+    }
+  },
+  "preview": {
+    "name": "Lingora_Volume-06_EN-051-056_Preview_A4.pdf",
+    "bytes": 28160969,
+    "sha256": "f231aabdaa4ae5e916d26d9396e8fe0afb70784c5b52b5f6f315551a86018dcb",
+    "git_blob": "3c8b27b0855eb44ffaa7cccf9628ef28f30b2202",
+    "pages": 6
+  },
+  "single_to_merged_parity": 18
+}

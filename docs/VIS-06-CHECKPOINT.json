@@ -1,12 +1,12 @@
 {
   "task": "VIS-06",
   "status": "ACTIVE — partial",
-  "base_commit": "833bb4ab7126b4de73ce62be632133dbe132dad0",
+  "base_commit": "09d65f5621bfcd809b4c3fd7cca690136002f39d",
   "owner_scope": "VIS-05 explicitly suspended; preserve all earlier source and binary records",
   "counts": {
-    "local_photos": 5,
-    "local_single_page_pdfs": 5,
-    "remote_anchored_drafts": 5,
+    "local_photos": 6,
+    "local_single_page_pdfs": 6,
+    "remote_anchored_drafts": 6,
     "remote_canonical_scenes": 0,
     "remote_photos": 0,
     "remote_full_visual_pdf": 0
@@ -40,7 +40,7 @@
     {
       "scene": "EN-056",
       "title": "Post office",
-      "status": "planned"
+      "status": "local digitally checked sample; source draft in Git"
     },
     {
       "scene": "EN-057",
@@ -63,21 +63,21 @@
       "status": "planned"
     }
   ],
-  "next_scene": "EN-056",
+  "next_scene": "EN-057",
   "local_bundle": {
-    "name": "Lingora_VIS-06_EN-051-055_samples.zip",
-    "bytes": 93963183,
-    "sha256": "792e7be98f2a8f528d5e5111b623de6797eaf5751f11ff255fbeade4f0c14de1",
-    "git_blob": "21feb8b7c746b8d2e0a1fe370ff7a28adbb99579",
-    "members": 33,
+    "name": "Lingora_VIS-06_EN-051-056_samples.zip",
+    "bytes": 124291219,
+    "sha256": "2f0551d8a80bd1d72bbd1af49aa684e74d2a2d2af46586db64e7549bfe5de12d",
+    "git_blob": "8ca7276a494e3913282073b4369ed6f8b9bd8a60",
+    "members": 39,
     "crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-06_EN-051-055_Preview_A4.pdf",
-    "bytes": 23501194,
-    "sha256": "4dc18fa808b10b55bcb54585f6d520fba1c64f0dfe52fb27c3443b1c6fb06d50",
-    "git_blob": "3d2a58124f28efc9cf2b6c120e7fa212f9bd128c",
-    "pages": 5
+    "name": "Lingora_Volume-06_EN-051-056_Preview_A4.pdf",
+    "bytes": 28160969,
+    "sha256": "f231aabdaa4ae5e916d26d9396e8fe0afb70784c5b52b5f6f315551a86018dcb",
+    "git_blob": "3c8b27b0855eb44ffaa7cccf9628ef28f30b2202",
+    "pages": 6
   },
   "assets": [
     {
@@ -240,34 +240,63 @@
       "sha256": "591b6bfd7215761768c7f582aad009a267fa02a5aa32053c75847daec705b19b",
       "git_blob": "478be0a3c8188c711705367e65f4a76326585666",
       "remote_path": null
+    },
+    {
+      "path": "photos/EN-056.png",
+      "bytes": 2257931,
+      "sha256": "bdeceb61000c1d25327b7dc20f60c9a150dde5b81f761178992aea7c2e0d9234",
+      "git_blob": "5558d05f2dd6835ff98509b364e465258bba1d16",
+      "remote_path": null
+    },
+    {
+      "path": "scenes/EN-056.json",
+      "bytes": 4005,
+      "sha256": "94f258aa266fa123a3734211103ace4b5515a759793cd2d96088dae7dea6ee0e",
+      "git_blob": "1aaa4414e82fdf3165cae1ea1980a3e0fd8ec752",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/EN-056.json"
+    },
+    {
+      "path": "render/EN-056.pdf",
+      "bytes": 4674368,
+      "sha256": "8fab141ab33398e5d203ed55164fda8242aea1bc6f6b64140c1913eb7d1da823",
+      "git_blob": "cf1ac6f79236d824160f85d615320f770df410b9",
+      "remote_path": null
+    },
+    {
+      "path": "review/EN-056.png",
+      "bytes": 1369018,
+      "sha256": "b1f50ca8ad8611310743576590d417af9d8e50339470364f191266841303599f",
+      "git_blob": "87db4dbf9c795b1d69443290d594393c022da4f3",
+      "remote_path": null
     }
   ],
-  "qa_record": "docs/VIS-06-EN-055-QA.json",
+  "qa_record": "docs/VIS-06-EN-056-QA.json",
   "blockers": [
     "Binary transfer to GitHub remains pending; previous container network restriction and connector lacks file-reference upload. No binary transfer attempted in this batch.",
     "Whole-volume editorial, independent dictionary, physical print, applicable listening, rights/release and canonical pairing pending."
   ],
-  "next_task": "VIS-06 recover exact five-scene ZIP, preserve all 33 members, produce independent EN-056 Post office image, match visible vocabulary, render and inspect.",
+  "next_task": "VIS-06 recover exact six-scene ZIP, preserve all 39 members, produce independent EN-057 Repair shop image, match visible vocabulary, render and inspect.",
   "previous_bundle": {
-    "name": "Lingora_VIS-06_EN-051-054_samples.zip",
-    "bytes": 66536986,
-    "sha256": "dc8460c68abc4660269f158ff41530e75fd16f33c30c991dab18cde1885a8131",
-    "git_blob": "a7815817fa4541c774217ce01e7fcaa528361990",
-    "members": 27,
+    "name": "Lingora_VIS-06_EN-051-055_samples.zip",
+    "bytes": 93963183,
+    "sha256": "792e7be98f2a8f528d5e5111b623de6797eaf5751f11ff255fbeade4f0c14de1",
+    "git_blob": "21feb8b7c746b8d2e0a1fe370ff7a28adbb99579",
+    "members": 33,
     "crc": "pass"
   },
   "previous_preview": {
-    "name": "Lingora_Volume-06_EN-051-054_Preview_A4.pdf",
-    "bytes": 18270023,
-    "sha256": "286ec09d242655948362e67ab622e1ab0e03de10e075a0334e16c1428ac1a81a",
-    "git_blob": "b54f1925899676d24ec32bd84e06a837ad2a2724",
-    "pages": 4
+    "name": "Lingora_Volume-06_EN-051-055_Preview_A4.pdf",
+    "bytes": 23501194,
+    "sha256": "4dc18fa808b10b55bcb54585f6d520fba1c64f0dfe52fb27c3443b1c6fb06d50",
+    "git_blob": "3d2a58124f28efc9cf2b6c120e7fa212f9bd128c",
+    "pages": 5
   },
   "qa_records": [
     "docs/VIS-06-EN-051-QA.json",
     "docs/VIS-06-EN-052-QA.json",
     "docs/VIS-06-EN-053-QA.json",
     "docs/VIS-06-EN-054-QA.json",
-    "docs/VIS-06-EN-055-QA.json"
+    "docs/VIS-06-EN-055-QA.json",
+    "docs/VIS-06-EN-056-QA.json"
   ]
 }

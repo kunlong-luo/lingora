@@ -1,0 +1,304 @@
+{
+  "n": 56,
+  "title": "Post office",
+  "ipa": "/ˈpəʊst ˌɒfɪs/",
+  "photo": "EN-056.png",
+  "labels": [
+    [
+      "postbox",
+      "/ˈpəʊstbɒks/",
+      [
+        1028,
+        367
+      ],
+      [
+        880,
+        190
+      ]
+    ],
+    [
+      "parcel",
+      "/ˈpɑːsəl/",
+      [
+        245,
+        800
+      ],
+      [
+        80,
+        950
+      ]
+    ],
+    [
+      "padded envelope",
+      "/ˌpædɪd ˈenvələʊp/",
+      [
+        453,
+        908
+      ],
+      [
+        340,
+        770
+      ]
+    ],
+    [
+      "envelope",
+      "/ˈenvələʊp/",
+      [
+        720,
+        858
+      ],
+      [
+        650,
+        940
+      ]
+    ],
+    [
+      "stamps",
+      "/stæmps/",
+      [
+        947,
+        826
+      ],
+      [
+        860,
+        890
+      ]
+    ],
+    [
+      "tape",
+      "/teɪp/",
+      [
+        1144,
+        847
+      ],
+      [
+        1090,
+        930
+      ]
+    ],
+    [
+      "scissors",
+      "/ˈsɪzəz/",
+      [
+        1370,
+        777
+      ],
+      [
+        1310,
+        850
+      ]
+    ],
+    [
+      "scales",
+      "/skeɪlz/",
+      [
+        1110,
+        541
+      ],
+      [
+        1050,
+        440
+      ]
+    ],
+    [
+      "scanner",
+      "/ˈskænə/",
+      [
+        185,
+        501
+      ],
+      [
+        45,
+        370
+      ]
+    ],
+    [
+      "card reader",
+      "/ˈkɑːd ˌriːdə/",
+      [
+        828,
+        550
+      ],
+      [
+        670,
+        435
+      ]
+    ],
+    [
+      "form",
+      "/fɔːm/",
+      [
+        1030,
+        702
+      ],
+      [
+        890,
+        590
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        1206,
+        694
+      ],
+      [
+        1250,
+        610
+      ]
+    ],
+    [
+      "monitor",
+      "/ˈmɒnɪtə/",
+      [
+        445,
+        440
+      ],
+      [
+        320,
+        270
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/",
+      [
+        520,
+        640
+      ],
+      [
+        525,
+        730
+      ]
+    ],
+    [
+      "mouse",
+      "/maʊs/",
+      [
+        750,
+        670
+      ],
+      [
+        755,
+        595
+      ]
+    ],
+    [
+      "shelf",
+      "/ʃelf/",
+      [
+        315,
+        238
+      ],
+      [
+        190,
+        200
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1090,
+        110
+      ],
+      [
+        1165,
+        95
+      ]
+    ],
+    [
+      "door",
+      "/dɔː/",
+      [
+        779,
+        210
+      ],
+      [
+        820,
+        260
+      ]
+    ],
+    [
+      "bin",
+      "/bɪn/",
+      [
+        936,
+        424
+      ],
+      [
+        916,
+        330
+      ]
+    ],
+    [
+      "barrier",
+      "/ˈbæriə/",
+      [
+        1350,
+        402
+      ],
+      [
+        1420,
+        470
+      ]
+    ]
+  ],
+  "phrases": [
+    "send a parcel",
+    "post a letter",
+    "buy some stamps",
+    "weigh the parcel",
+    "fill in a form",
+    "write the address",
+    "check the postcode",
+    "pay for postage",
+    "ask for a receipt",
+    "track a parcel",
+    "seal the envelope",
+    "wait in the queue"
+  ],
+  "adj": [
+    "heavy - light",
+    "large - small",
+    "open - closed"
+  ],
+  "prep": [
+    "on the counter",
+    "in the envelope",
+    "next to the scales",
+    "by the window"
+  ],
+  "sent": [
+    "I'd like to send this parcel.",
+    "How much is the postage?",
+    "Could I buy some stamps, please?",
+    "Do I need to fill in this form?",
+    "The stamps are on the counter.",
+    "Can I have a receipt, please?"
+  ],
+  "cs": [
+    [
+      "How much‿is the postage?",
+      "Link much‿is."
+    ],
+    [
+      "Do I need to fill‿in this form?",
+      "Link fill‿in; to /tə/."
+    ],
+    [
+      "Can I have‿a receipt, please?",
+      "Link have‿a; a /ə/."
+    ]
+  ],
+  "q": [
+    "Where are the stamps?",
+    "What is next to the scales?",
+    "How do you send a parcel?"
+  ],
+  "challenge": "Describe the shop and post a parcel.",
+  "volume": "SOCIAL & PRACTICAL LIFE"
+}
