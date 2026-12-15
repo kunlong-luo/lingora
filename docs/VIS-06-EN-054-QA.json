@@ -1,0 +1,113 @@
+{
+  "scene": "EN-054",
+  "photo_type": "AI-generated photorealistic hotel lobby; no real brand or guest data",
+  "photo_dimensions": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "geometry": "pass at 0.15 pt",
+  "anchor_advisory": {
+    "scene": "EN-054",
+    "anchors": 20,
+    "warnings": [],
+    "scope": "geometry advisory; actual photo and raster review still required"
+  },
+  "raster_review": "Poppler 144 DPI inspected; vase anchor adjusted from flowers to bottle body; no visible clipping or overlap",
+  "extracted_fields": {
+    "passed": 77,
+    "total": 77
+  },
+  "connected_speech_matches": 3,
+  "fonts_used": [
+    "NotoSans-Bold",
+    "NotoSans-Regular"
+  ],
+  "fonts_embedded_for_teaching_text": true,
+  "dictionary_evidence": [
+    {
+      "word": "hotel",
+      "uk_ipa": "/həʊˈtel/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/hotel",
+      "scope": "indexed explicit UK IPA; non-rhotic citation normalization"
+    },
+    {
+      "word": "clipboard",
+      "uk_ipa": "/ˈklɪp.bɔːd/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/clipboard",
+      "scope": "indexed explicit UK IPA; non-rhotic citation normalization"
+    },
+    {
+      "word": "suitcase",
+      "uk_ipa": "/ˈsuːt.keɪs/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/suitcase",
+      "scope": "indexed explicit UK IPA; non-rhotic citation normalization"
+    },
+    {
+      "word": "armchair",
+      "uk_ipa": "/ˈɑːm.tʃeə r/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/armchair",
+      "scope": "indexed explicit UK IPA; non-rhotic citation normalization"
+    },
+    {
+      "word": "trolley",
+      "uk_ipa": "/ˈtrɒl.i/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/trolley",
+      "scope": "indexed explicit UK IPA; non-rhotic citation normalization"
+    },
+    {
+      "word": "cushion",
+      "uk_ipa": "/ˈkʊʃ.ə n/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/cushion",
+      "scope": "indexed explicit UK IPA; non-rhotic citation normalization"
+    }
+  ],
+  "full_independent_dictionary_review": false,
+  "physical_print": false,
+  "listening": false,
+  "remote_binary": false,
+  "prior_recovery": {
+    "archive": {
+      "bytes": 43839727,
+      "sha256": "b6cfb7977be074cb220045658b7603f54d8d42e6fb6e1b63abd411b0483a406e",
+      "git_blob": "cbddc775164f6a0e2478949e9c06568e508c1fbf"
+    },
+    "all_prior_zip_members_preserved": 21,
+    "prior_preview": {
+      "bytes": 13484272,
+      "sha256": "df86ee013d098fc6bb03d89271890ba45597e862d5d82873fbbfccb21019cc28",
+      "git_blob": "437fa3e149d7b6db3c7c8fe1d95759e8b5346169"
+    },
+    "prior_page_pixel_checks": 9
+  },
+  "assets": {
+    "photos/EN-054.png": {
+      "bytes": 2577414,
+      "sha256": "7b0ee5aea26ae0e26e5341f1eddc8155cc4086e3e614f17d645297490a6984b4",
+      "git_blob": "69526575b54b318506e08ea2878b9aee1d82b862"
+    },
+    "scenes/EN-054.json": {
+      "bytes": 4028,
+      "sha256": "1ce86f49b4b349b5730a5949a537d7a7fc752577e8cb9023d2149897be17341d",
+      "git_blob": "6824e02fadd14de1a885d357f29f76ecb83cd666"
+    },
+    "render/EN-054.pdf": {
+      "bytes": 4800344,
+      "sha256": "23abf93ebd1f4282a28c2269e6c67a324f8b899ef6e4775e8bbccc6cbe0c9657",
+      "git_blob": "5d571e605da045876b7e40029ae6ab04d93b4e97"
+    },
+    "review/EN-054.png": {
+      "bytes": 1429047,
+      "sha256": "8f6d2c3e1b8845155d99cd1550d7227fc5037dde0b187481be7e1a9f9c25ba99",
+      "git_blob": "ce1f05e8513a2185a1ace7342bbbaafe3f66b8f8"
+    }
+  },
+  "preview": {
+    "name": "Lingora_Volume-06_EN-051-054_Preview_A4.pdf",
+    "bytes": 18270023,
+    "sha256": "286ec09d242655948362e67ab622e1ab0e03de10e075a0334e16c1428ac1a81a",
+    "git_blob": "b54f1925899676d24ec32bd84e06a837ad2a2724",
+    "pages": 4
+  },
+  "single_to_merged_parity": 12
+}

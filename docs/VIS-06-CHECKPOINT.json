@@ -1,12 +1,12 @@
 {
   "task": "VIS-06",
   "status": "ACTIVE — partial",
-  "base_commit": "125b19f1598166ca71df61e69e7f1f86fff522ee",
+  "base_commit": "849c609bfb72b6429bdb0140ab3ac54269b790e5",
   "owner_scope": "VIS-05 explicitly suspended; preserve all earlier source and binary records",
   "counts": {
-    "local_photos": 3,
-    "local_single_page_pdfs": 3,
-    "remote_anchored_drafts": 3,
+    "local_photos": 4,
+    "local_single_page_pdfs": 4,
+    "remote_anchored_drafts": 4,
     "remote_canonical_scenes": 0,
     "remote_photos": 0,
     "remote_full_visual_pdf": 0
@@ -30,7 +30,7 @@
     {
       "scene": "EN-054",
       "title": "Hotel",
-      "status": "planned"
+      "status": "local digitally checked sample; source draft in Git"
     },
     {
       "scene": "EN-055",
@@ -63,21 +63,21 @@
       "status": "planned"
     }
   ],
-  "next_scene": "EN-054",
+  "next_scene": "EN-055",
   "local_bundle": {
-    "name": "Lingora_VIS-06_EN-051-053_samples.zip",
-    "bytes": 43839727,
-    "sha256": "b6cfb7977be074cb220045658b7603f54d8d42e6fb6e1b63abd411b0483a406e",
-    "git_blob": "cbddc775164f6a0e2478949e9c06568e508c1fbf",
-    "members": 21,
+    "name": "Lingora_VIS-06_EN-051-054_samples.zip",
+    "bytes": 66536986,
+    "sha256": "dc8460c68abc4660269f158ff41530e75fd16f33c30c991dab18cde1885a8131",
+    "git_blob": "a7815817fa4541c774217ce01e7fcaa528361990",
+    "members": 27,
     "crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-06_EN-051-053_Preview_A4.pdf",
-    "bytes": 13484272,
-    "sha256": "df86ee013d098fc6bb03d89271890ba45597e862d5d82873fbbfccb21019cc28",
-    "git_blob": "437fa3e149d7b6db3c7c8fe1d95759e8b5346169",
-    "pages": 3
+    "name": "Lingora_Volume-06_EN-051-054_Preview_A4.pdf",
+    "bytes": 18270023,
+    "sha256": "286ec09d242655948362e67ab622e1ab0e03de10e075a0334e16c1428ac1a81a",
+    "git_blob": "b54f1925899676d24ec32bd84e06a837ad2a2724",
+    "pages": 4
   },
   "assets": [
     {
@@ -184,32 +184,61 @@
       "sha256": "32431ed568638fb5cafb0fa52903373f12d955c8b9ff804865a525e33ebed3ce",
       "git_blob": "d4ea7ad8ecedc87723ac4b83680f26aec325b9cf",
       "remote_path": null
+    },
+    {
+      "path": "photos/EN-054.png",
+      "bytes": 2577414,
+      "sha256": "7b0ee5aea26ae0e26e5341f1eddc8155cc4086e3e614f17d645297490a6984b4",
+      "git_blob": "69526575b54b318506e08ea2878b9aee1d82b862",
+      "remote_path": null
+    },
+    {
+      "path": "scenes/EN-054.json",
+      "bytes": 4028,
+      "sha256": "1ce86f49b4b349b5730a5949a537d7a7fc752577e8cb9023d2149897be17341d",
+      "git_blob": "6824e02fadd14de1a885d357f29f76ecb83cd666",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/EN-054.json"
+    },
+    {
+      "path": "render/EN-054.pdf",
+      "bytes": 4800344,
+      "sha256": "23abf93ebd1f4282a28c2269e6c67a324f8b899ef6e4775e8bbccc6cbe0c9657",
+      "git_blob": "5d571e605da045876b7e40029ae6ab04d93b4e97",
+      "remote_path": null
+    },
+    {
+      "path": "review/EN-054.png",
+      "bytes": 1429047,
+      "sha256": "8f6d2c3e1b8845155d99cd1550d7227fc5037dde0b187481be7e1a9f9c25ba99",
+      "git_blob": "ce1f05e8513a2185a1ace7342bbbaafe3f66b8f8",
+      "remote_path": null
     }
   ],
-  "qa_record": "docs/VIS-06-EN-053-QA.json",
+  "qa_record": "docs/VIS-06-EN-054-QA.json",
   "blockers": [
     "Binary transfer to GitHub remains pending; previous container network restriction and connector lacks file-reference upload. No binary transfer attempted in this batch.",
     "Whole-volume editorial, independent dictionary, physical print, applicable listening, rights/release and canonical pairing pending."
   ],
-  "next_task": "VIS-06 recover exact three-scene ZIP, preserve all 21 members, produce independent EN-054 Hotel image, match visible vocabulary, render and inspect.",
+  "next_task": "VIS-06 recover exact four-scene ZIP, preserve all 27 members, produce independent EN-055 Barber's shop image, match visible vocabulary, render and inspect.",
   "previous_bundle": {
-    "name": "Lingora_VIS-06_EN-051-052_samples.zip",
-    "bytes": 25451248,
-    "sha256": "f087cb05010d106cfe068fb9d0343de5f371813e9e06884ff505eeec76111e4b",
-    "git_blob": "e4ad686c9609234d81aabf4854fb2ab59e26c268",
-    "members": 15,
+    "name": "Lingora_VIS-06_EN-051-053_samples.zip",
+    "bytes": 43839727,
+    "sha256": "b6cfb7977be074cb220045658b7603f54d8d42e6fb6e1b63abd411b0483a406e",
+    "git_blob": "cbddc775164f6a0e2478949e9c06568e508c1fbf",
+    "members": 21,
     "crc": "pass"
   },
   "previous_preview": {
-    "name": "Lingora_Volume-06_EN-051-052_Preview_A4.pdf",
-    "bytes": 8929421,
-    "sha256": "603fa1469ee38ba062c0c32d2f6bbafa7929630d105ef7b49d2e7eb8f037d6d4",
-    "git_blob": "2a52bba6aa0670b4a712f7cdeb45959baebf027b",
-    "pages": 2
+    "name": "Lingora_Volume-06_EN-051-053_Preview_A4.pdf",
+    "bytes": 13484272,
+    "sha256": "df86ee013d098fc6bb03d89271890ba45597e862d5d82873fbbfccb21019cc28",
+    "git_blob": "437fa3e149d7b6db3c7c8fe1d95759e8b5346169",
+    "pages": 3
   },
   "qa_records": [
     "docs/VIS-06-EN-051-QA.json",
     "docs/VIS-06-EN-052-QA.json",
-    "docs/VIS-06-EN-053-QA.json"
+    "docs/VIS-06-EN-053-QA.json",
+    "docs/VIS-06-EN-054-QA.json"
   ]
 }

@@ -1,0 +1,304 @@
+{
+  "n": 54,
+  "title": "Hotel",
+  "ipa": "/həʊˈtel/",
+  "photo": "EN-054.png",
+  "labels": [
+    [
+      "lift",
+      "/lɪft/",
+      [
+        598,
+        300
+      ],
+      [
+        530,
+        35
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        318,
+        155
+      ],
+      [
+        140,
+        35
+      ]
+    ],
+    [
+      "sofa",
+      "/ˈsəʊfə/",
+      [
+        885,
+        420
+      ],
+      [
+        770,
+        270
+      ]
+    ],
+    [
+      "armchair",
+      "/ˈɑːmtʃeə/",
+      [
+        1192,
+        406
+      ],
+      [
+        1130,
+        285
+      ]
+    ],
+    [
+      "trolley",
+      "/ˈtrɒli/",
+      [
+        1335,
+        280
+      ],
+      [
+        1340,
+        90
+      ]
+    ],
+    [
+      "suitcase",
+      "/ˈsuːtkeɪs/",
+      [
+        1190,
+        634
+      ],
+      [
+        1100,
+        500
+      ]
+    ],
+    [
+      "reception desk",
+      "/rɪˈsepʃən desk/",
+      [
+        1430,
+        927
+      ],
+      [
+        1250,
+        775
+      ]
+    ],
+    [
+      "bell",
+      "/bel/",
+      [
+        772,
+        690
+      ],
+      [
+        665,
+        580
+      ]
+    ],
+    [
+      "key card",
+      "/ˈkiː kɑːd/",
+      [
+        440,
+        858
+      ],
+      [
+        215,
+        895
+      ]
+    ],
+    [
+      "clipboard",
+      "/ˈklɪpbɔːd/",
+      [
+        658,
+        897
+      ],
+      [
+        550,
+        950
+      ]
+    ],
+    [
+      "card reader",
+      "/ˈkɑːd ˌriːdə/",
+      [
+        1010,
+        695
+      ],
+      [
+        865,
+        530
+      ]
+    ],
+    [
+      "monitor",
+      "/ˈmɒnɪtə/",
+      [
+        260,
+        530
+      ],
+      [
+        95,
+        320
+      ]
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/",
+      [
+        370,
+        743
+      ],
+      [
+        300,
+        640
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "lamp",
+      "/læmp/",
+      [
+        1015,
+        271
+      ],
+      [
+        1075,
+        200
+      ]
+    ],
+    [
+      "cushion",
+      "/ˈkʊʃən/",
+      [
+        943,
+        371
+      ],
+      [
+        986,
+        330
+      ]
+    ],
+    [
+      "rug",
+      "/rʌɡ/",
+      [
+        1035,
+        517
+      ],
+      [
+        1025,
+        455
+      ]
+    ],
+    [
+      "vase",
+      "/vɑːz/",
+      [
+        1034,
+        422
+      ],
+      [
+        1080,
+        385
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        785,
+        819
+      ],
+      [
+        885,
+        850
+      ]
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        1250,
+        193
+      ],
+      [
+        1190,
+        155
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        420,
+        340
+      ],
+      [
+        480,
+        260
+      ]
+    ]
+  ],
+  "phrases": [
+    "book a room",
+    "check in at reception",
+    "check out of the hotel",
+    "show your passport",
+    "collect your key card",
+    "ask for the Wi-Fi password",
+    "take the lift",
+    "leave your luggage",
+    "ask for a wake-up call",
+    "pay the bill",
+    "request a late check-out",
+    "ask for breakfast times"
+  ],
+  "adj": [
+    "available - occupied",
+    "quiet - noisy",
+    "clean - dirty"
+  ],
+  "prep": [
+    "on the desk",
+    "by the window",
+    "in front of the lift",
+    "next to the sofa"
+  ],
+  "sent": [
+    "I've booked a room for two nights.",
+    "Can I check in, please?",
+    "Where is the lift?",
+    "Could I have a key card, please?",
+    "The suitcase is next to the desk.",
+    "What time is breakfast?"
+  ],
+  "cs": [
+    [
+      "Can I check‿in, please?",
+      "Link check‿in; can /kən/."
+    ],
+    [
+      "Where‿is the lift?",
+      "Linking /r/ before is."
+    ],
+    [
+      "Could I have‿a key card, please?",
+      "Link have‿a; a /ə/."
+    ]
+  ],
+  "q": [
+    "Where is the lift?",
+    "What is on the desk?",
+    "How do you ask to check in?"
+  ],
+  "challenge": "Describe the lobby and check in.",
+  "volume": "SOCIAL & PRACTICAL LIFE"
+}

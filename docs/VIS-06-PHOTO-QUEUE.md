@@ -5,7 +5,7 @@ Photorealistic independent 1536 × 1024 RGB assets; no copied branding or visibl
 - [x] EN-051 Hospital — local photo and digital sample; remote binary pending
 - [x] EN-052 Pharmacy — local photo and digital sample; remote binary pending
 - [x] EN-053 Bank — local photo and digital sample; remote binary pending
-- [ ] EN-054 Hotel
+- [x] EN-054 Hotel — local photo and digital sample; remote binary pending
 - [ ] EN-055 Barber's shop
 - [ ] EN-056 Post office
 - [ ] EN-057 Repair shop
