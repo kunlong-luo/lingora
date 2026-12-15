@@ -1,0 +1,304 @@
+{
+  "n": 46,
+  "title": "Hiking trail",
+  "ipa": "/ˈhaɪkɪŋ treɪl/",
+  "photo": "EN-046.png",
+  "labels": [
+    [
+      "tree",
+      "/triː/",
+      [
+        55,
+        260
+      ],
+      [
+        15,
+        115
+      ]
+    ],
+    [
+      "cloud",
+      "/klaʊd/",
+      [
+        650,
+        58
+      ],
+      [
+        460,
+        105
+      ]
+    ],
+    [
+      "mountain",
+      "/ˈmaʊntɪn/",
+      [
+        797,
+        110
+      ],
+      [
+        850,
+        15
+      ]
+    ],
+    [
+      "footbridge",
+      "/ˈfʊtbrɪdʒ/",
+      [
+        550,
+        345
+      ],
+      [
+        410,
+        225
+      ]
+    ],
+    [
+      "stream",
+      "/striːm/",
+      [
+        625,
+        485
+      ],
+      [
+        475,
+        395
+      ]
+    ],
+    [
+      "path",
+      "/pɑːθ/",
+      [
+        1360,
+        510
+      ],
+      [
+        1280,
+        365
+      ]
+    ],
+    [
+      "rock",
+      "/rɒk/",
+      [
+        1440,
+        270
+      ],
+      [
+        1350,
+        145
+      ]
+    ],
+    [
+      "rucksack",
+      "/ˈrʌksæk/",
+      [
+        230,
+        660
+      ],
+      [
+        25,
+        475
+      ]
+    ],
+    [
+      "walking pole",
+      "/ˈwɔːkɪŋ ˌpəʊl/",
+      [
+        390,
+        602
+      ],
+      [
+        410,
+        490
+      ]
+    ],
+    [
+      "hiking boot",
+      "/ˈhaɪkɪŋ ˌbuːt/",
+      [
+        600,
+        755
+      ],
+      [
+        460,
+        885
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        814,
+        655
+      ],
+      [
+        675,
+        565
+      ]
+    ],
+    [
+      "map",
+      "/mæp/",
+      [
+        875,
+        794
+      ],
+      [
+        720,
+        925
+      ]
+    ],
+    [
+      "binoculars",
+      "/bɪˈnɒkjələz/",
+      [
+        1210,
+        755
+      ],
+      [
+        1280,
+        875
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "branch",
+      "/brɑːntʃ/",
+      [
+        350,
+        87
+      ],
+      [
+        420,
+        70
+      ]
+    ],
+    [
+      "moss",
+      "/mɒs/",
+      [
+        923,
+        384
+      ],
+      [
+        990,
+        310
+      ]
+    ],
+    [
+      "fern",
+      "/fɜːn/",
+      [
+        1290,
+        615
+      ],
+      [
+        1355,
+        650
+      ]
+    ],
+    [
+      "wildflower",
+      "/ˈwaɪldˌflaʊə/",
+      [
+        1460,
+        810
+      ],
+      [
+        1490,
+        735
+      ]
+    ],
+    [
+      "compass",
+      "/ˈkʌmpəs/",
+      [
+        993,
+        840
+      ],
+      [
+        1100,
+        880
+      ]
+    ],
+    [
+      "hat",
+      "/hæt/",
+      [
+        1005,
+        650
+      ],
+      [
+        1100,
+        590
+      ]
+    ],
+    [
+      "log",
+      "/lɒɡ/",
+      [
+        650,
+        590
+      ],
+      [
+        650,
+        530
+      ]
+    ]
+  ],
+  "phrases": [
+    "go for a hike",
+    "follow the trail",
+    "check the map",
+    "cross the stream",
+    "walk uphill",
+    "walk downhill",
+    "wear sturdy boots",
+    "carry a rucksack",
+    "take a short break",
+    "drink some water",
+    "enjoy the view",
+    "stay on the path"
+  ],
+  "adj": [
+    "steep / flat",
+    "wide / narrow",
+    "easy / difficult"
+  ],
+  "prep": [
+    "along the trail",
+    "across the bridge",
+    "by the stream",
+    "on the rock"
+  ],
+  "sent": [
+    "Let's follow the trail.",
+    "How far is it to the top?",
+    "Shall we stop for a break?",
+    "The path is quite steep.",
+    "Have you got a map?",
+    "We need to stay on the path."
+  ],
+  "cs": [
+    [
+      "How FAR‿is‿it to the TOP?",
+      "Linking r before is; is‿it"
+    ],
+    [
+      "Shall we STOP for‿a BREAK?",
+      "Weak for /fər/ before a; a /ə/"
+    ],
+    [
+      "We need to STAY‿on the PATH.",
+      "Vowel transition; weak to /tə/"
+    ]
+  ],
+  "q": [
+    "Where does the path lead?",
+    "What is next to the map?",
+    "What do you take on a hike?"
+  ],
+  "challenge": "Describe your ideal hiking trip.",
+  "volume": "OUTDOOR & LEISURE"
+}

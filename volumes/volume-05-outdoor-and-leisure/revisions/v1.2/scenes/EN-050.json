@@ -1,0 +1,304 @@
+{
+  "n": 50,
+  "title": "Campsite",
+  "ipa": "/ˈkæmpsaɪt/",
+  "photo": "EN-050.png",
+  "labels": [
+    [
+      "tree",
+      "/triː/",
+      [
+        40,
+        200
+      ],
+      [
+        20,
+        70
+      ]
+    ],
+    [
+      "tent",
+      "/tent/",
+      [
+        400,
+        190
+      ],
+      [
+        320,
+        40
+      ]
+    ],
+    [
+      "sleeping bag",
+      "/ˈsliːpɪŋ ˌbæɡ/",
+      [
+        675,
+        510
+      ],
+      [
+        495,
+        350
+      ]
+    ],
+    [
+      "sleeping mat",
+      "/ˈsliːpɪŋ mæt/",
+      [
+        575,
+        562
+      ],
+      [
+        500,
+        645
+      ]
+    ],
+    [
+      "camping chair",
+      "/ˈkæmpɪŋ tʃeə/",
+      [
+        1030,
+        350
+      ],
+      [
+        900,
+        170
+      ]
+    ],
+    [
+      "folding table",
+      "/ˈfəʊldɪŋ teɪbəl/",
+      [
+        1390,
+        599
+      ],
+      [
+        1340,
+        740
+      ]
+    ],
+    [
+      "lantern",
+      "/ˈlæntən/",
+      [
+        1115,
+        470
+      ],
+      [
+        1130,
+        335
+      ]
+    ],
+    [
+      "camping stove",
+      "/ˈkæmpɪŋ ˌstəʊv/",
+      [
+        1240,
+        525
+      ],
+      [
+        1170,
+        635
+      ]
+    ],
+    [
+      "saucepan",
+      "/ˈsɔːspən/",
+      [
+        1260,
+        466
+      ],
+      [
+        1200,
+        240
+      ]
+    ],
+    [
+      "water container",
+      "/ˈwɔːtə kənˌteɪnə/",
+      [
+        1120,
+        780
+      ],
+      [
+        1080,
+        905
+      ]
+    ],
+    [
+      "cool box",
+      "/ˈkuːl ˌbɒks/",
+      [
+        915,
+        745
+      ],
+      [
+        785,
+        895
+      ]
+    ],
+    [
+      "rucksack",
+      "/ˈrʌksæk/",
+      [
+        200,
+        610
+      ],
+      [
+        40,
+        320
+      ]
+    ],
+    [
+      "log",
+      "/lɒɡ/",
+      [
+        380,
+        925
+      ],
+      [
+        20,
+        890
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "torch",
+      "/tɔːtʃ/",
+      [
+        1085,
+        537
+      ],
+      [
+        1010,
+        580
+      ]
+    ],
+    [
+      "mug",
+      "/mʌɡ/",
+      [
+        1445,
+        522
+      ],
+      [
+        1490,
+        460
+      ]
+    ],
+    [
+      "plate",
+      "/pleɪt/",
+      [
+        1360,
+        565
+      ],
+      [
+        1440,
+        630
+      ]
+    ],
+    [
+      "tent peg",
+      "/ˈtent ˌpeɡ/",
+      [
+        510,
+        832
+      ],
+      [
+        560,
+        860
+      ]
+    ],
+    [
+      "guy rope",
+      "/ˈɡaɪ ˌrəʊp/",
+      [
+        365,
+        543
+      ],
+      [
+        355,
+        440
+      ]
+    ],
+    [
+      "zip",
+      "/zɪp/",
+      [
+        436,
+        608
+      ],
+      [
+        450,
+        555
+      ]
+    ],
+    [
+      "groundsheet",
+      "/ˈɡraʊndʃiːt/",
+      [
+        755,
+        650
+      ],
+      [
+        730,
+        730
+      ]
+    ]
+  ],
+  "phrases": [
+    "go camping",
+    "put up a tent",
+    "find a flat spot",
+    "unroll a sleeping bag",
+    "sit outside the tent",
+    "pack a rucksack",
+    "make a cup of tea",
+    "prepare a meal",
+    "turn on the lantern",
+    "keep the campsite tidy",
+    "take down the tent",
+    "leave no litter"
+  ],
+  "adj": [
+    "warm / cold",
+    "dry / wet",
+    "light / heavy"
+  ],
+  "prep": [
+    "inside the tent",
+    "on the groundsheet",
+    "beside the table",
+    "under the tree"
+  ],
+  "sent": [
+    "Let's put up the tent.",
+    "Have you got a torch?",
+    "It's getting cold outside.",
+    "Shall we make a cup of tea?",
+    "Where is my sleeping bag?",
+    "Let's leave the campsite tidy."
+  ],
+  "cs": [
+    [
+      "Let's put‿up the TENT.",
+      "Linking: put‿up; weak the /ðə/"
+    ],
+    [
+      "Have you got‿a TORCH?",
+      "Linking: got‿a; weak a /ə/"
+    ],
+    [
+      "Shall we make‿a cup‿of TEA?",
+      "Linking: make‿a, cup‿of; of /əv/"
+    ]
+  ],
+  "q": [
+    "What is inside the tent?",
+    "Where is the lantern?",
+    "What do you take camping?"
+  ],
+  "challenge": "Describe your ideal camping trip.",
+  "volume": "OUTDOOR & LEISURE"
+}

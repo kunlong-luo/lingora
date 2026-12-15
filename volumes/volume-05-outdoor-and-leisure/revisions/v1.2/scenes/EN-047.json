@@ -1,0 +1,304 @@
+{
+  "n": 47,
+  "title": "Countryside",
+  "ipa": "/ˈkʌntrisaɪd/",
+  "photo": "EN-047.png",
+  "labels": [
+    [
+      "tree",
+      "/triː/",
+      [
+        35,
+        220
+      ],
+      [
+        100,
+        70
+      ]
+    ],
+    [
+      "farmhouse",
+      "/ˈfɑːmhaʊs/",
+      [
+        490,
+        280
+      ],
+      [
+        320,
+        110
+      ]
+    ],
+    [
+      "barn",
+      "/bɑːn/",
+      [
+        1450,
+        360
+      ],
+      [
+        1320,
+        220
+      ]
+    ],
+    [
+      "tractor",
+      "/ˈtræktə/",
+      [
+        1140,
+        410
+      ],
+      [
+        1030,
+        290
+      ]
+    ],
+    [
+      "horse",
+      "/hɔːs/",
+      [
+        735,
+        420
+      ],
+      [
+        610,
+        290
+      ]
+    ],
+    [
+      "cow",
+      "/kaʊ/",
+      [
+        950,
+        475
+      ],
+      [
+        810,
+        350
+      ]
+    ],
+    [
+      "sheep",
+      "/ʃiːp/",
+      [
+        650,
+        550
+      ],
+      [
+        520,
+        455
+      ]
+    ],
+    [
+      "scarecrow",
+      "/ˈskeəkrəʊ/",
+      [
+        450,
+        510
+      ],
+      [
+        330,
+        315
+      ]
+    ],
+    [
+      "well",
+      "/wel/",
+      [
+        240,
+        700
+      ],
+      [
+        25,
+        505
+      ]
+    ],
+    [
+      "wheelbarrow",
+      "/ˈwiːlˌbærəʊ/",
+      [
+        525,
+        785
+      ],
+      [
+        330,
+        930
+      ]
+    ],
+    [
+      "gate",
+      "/ɡeɪt/",
+      [
+        1000,
+        738
+      ],
+      [
+        800,
+        865
+      ]
+    ],
+    [
+      "pond",
+      "/pɒnd/",
+      [
+        1380,
+        568
+      ],
+      [
+        1310,
+        480
+      ]
+    ],
+    [
+      "lane",
+      "/leɪn/",
+      [
+        1350,
+        940
+      ],
+      [
+        1300,
+        850
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "field",
+      "/fiːld/",
+      [
+        1070,
+        270
+      ],
+      [
+        1000,
+        235
+      ]
+    ],
+    [
+      "fence",
+      "/fens/",
+      [
+        580,
+        690
+      ],
+      [
+        570,
+        650
+      ]
+    ],
+    [
+      "hedge",
+      "/hedʒ/",
+      [
+        185,
+        364
+      ],
+      [
+        115,
+        310
+      ]
+    ],
+    [
+      "hay bale",
+      "/ˈheɪ beɪl/",
+      [
+        1400,
+        420
+      ],
+      [
+        1470,
+        450
+      ]
+    ],
+    [
+      "hill",
+      "/hɪl/",
+      [
+        1170,
+        150
+      ],
+      [
+        1100,
+        115
+      ]
+    ],
+    [
+      "grass",
+      "/ɡrɑːs/",
+      [
+        810,
+        585
+      ],
+      [
+        840,
+        580
+      ]
+    ],
+    [
+      "cloud",
+      "/klaʊd/",
+      [
+        1280,
+        80
+      ],
+      [
+        1350,
+        70
+      ]
+    ]
+  ],
+  "phrases": [
+    "visit a farm",
+    "walk down the lane",
+    "look at the animals",
+    "close the gate",
+    "stay on the path",
+    "enjoy the fresh air",
+    "watch the sheep",
+    "see the countryside",
+    "take some photos",
+    "walk through the fields",
+    "listen to the birds",
+    "take a day trip"
+  ],
+  "adj": [
+    "quiet / noisy",
+    "rural / urban",
+    "green / brown"
+  ],
+  "prep": [
+    "in the field",
+    "behind the barn",
+    "by the gate",
+    "along the lane"
+  ],
+  "sent": [
+    "It's so quiet here.",
+    "Look at those sheep!",
+    "Shall we walk down this lane?",
+    "Please close the gate.",
+    "I'd love to live in the countryside.",
+    "We can see the hills from here."
+  ],
+  "cs": [
+    [
+      "Look‿at those SHEEP!",
+      "Linking: look‿at; weak at /ət/"
+    ],
+    [
+      "I'd LOVE to live‿in the COUNTRYSIDE.",
+      "Weak to /tə/; linking: live‿in"
+    ],
+    [
+      "We can SEE the HILLS from HERE.",
+      "Weak can /kən/; from /frəm/"
+    ]
+  ],
+  "q": [
+    "What animals can you see?",
+    "Where is the tractor?",
+    "Would you like to live here?"
+  ],
+  "challenge": "Describe a day in the countryside.",
+  "volume": "OUTDOOR & LEISURE"
+}

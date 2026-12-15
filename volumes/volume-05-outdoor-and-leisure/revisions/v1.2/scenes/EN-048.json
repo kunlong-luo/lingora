@@ -1,0 +1,304 @@
+{
+  "n": 48,
+  "title": "Cinema",
+  "ipa": "/ˈsɪnəmə/",
+  "photo": "EN-048.png",
+  "labels": [
+    [
+      "screen",
+      "/skriːn/",
+      [
+        650,
+        260
+      ],
+      [
+        470,
+        110
+      ]
+    ],
+    [
+      "curtain",
+      "/ˈkɜːtən/",
+      [
+        200,
+        240
+      ],
+      [
+        260,
+        165
+      ]
+    ],
+    [
+      "exit sign",
+      "/ˈeɡzɪt saɪn/",
+      [
+        90,
+        290
+      ],
+      [
+        10,
+        180
+      ]
+    ],
+    [
+      "door",
+      "/dɔː/",
+      [
+        75,
+        390
+      ],
+      [
+        175,
+        350
+      ]
+    ],
+    [
+      "speaker",
+      "/ˈspiːkə/",
+      [
+        1435,
+        167
+      ],
+      [
+        1310,
+        50
+      ]
+    ],
+    [
+      "wall light",
+      "/ˈwɔːl laɪt/",
+      [
+        1192,
+        280
+      ],
+      [
+        1070,
+        160
+      ]
+    ],
+    [
+      "seat",
+      "/siːt/",
+      [
+        760,
+        650
+      ],
+      [
+        740,
+        500
+      ]
+    ],
+    [
+      "aisle",
+      "/aɪl/",
+      [
+        262,
+        770
+      ],
+      [
+        170,
+        510
+      ]
+    ],
+    [
+      "cup holder",
+      "/ˈkʌp ˌhəʊldə/",
+      [
+        650,
+        810
+      ],
+      [
+        420,
+        870
+      ]
+    ],
+    [
+      "popcorn",
+      "/ˈpɒpkɔːn/",
+      [
+        1050,
+        635
+      ],
+      [
+        890,
+        510
+      ]
+    ],
+    [
+      "cup",
+      "/kʌp/",
+      [
+        1300,
+        660
+      ],
+      [
+        1370,
+        535
+      ]
+    ],
+    [
+      "ticket",
+      "/ˈtɪkɪt/",
+      [
+        920,
+        951
+      ],
+      [
+        750,
+        850
+      ]
+    ],
+    [
+      "phone",
+      "/fəʊn/",
+      [
+        1190,
+        952
+      ],
+      [
+        1300,
+        935
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "row",
+      "/rəʊ/",
+      [
+        1140,
+        508
+      ],
+      [
+        1090,
+        450
+      ]
+    ],
+    [
+      "armrest",
+      "/ˈɑːmrest/",
+      [
+        576,
+        730
+      ],
+      [
+        535,
+        695
+      ]
+    ],
+    [
+      "straw",
+      "/strɔː/",
+      [
+        1292,
+        491
+      ],
+      [
+        1350,
+        440
+      ]
+    ],
+    [
+      "step",
+      "/step/",
+      [
+        222,
+        883
+      ],
+      [
+        190,
+        820
+      ]
+    ],
+    [
+      "handrail",
+      "/ˈhændreɪl/",
+      [
+        75,
+        494
+      ],
+      [
+        105,
+        570
+      ]
+    ],
+    [
+      "carpet",
+      "/ˈkɑːpɪt/",
+      [
+        300,
+        964
+      ],
+      [
+        315,
+        925
+      ]
+    ],
+    [
+      "ceiling",
+      "/ˈsiːlɪŋ/",
+      [
+        845,
+        47
+      ],
+      [
+        945,
+        55
+      ]
+    ]
+  ],
+  "phrases": [
+    "go to the cinema",
+    "book a ticket",
+    "choose a seat",
+    "buy some popcorn",
+    "get a drink",
+    "find your seat",
+    "sit in the middle",
+    "watch a film",
+    "turn off your phone",
+    "keep your voice down",
+    "enjoy the film",
+    "leave the cinema"
+  ],
+  "adj": [
+    "dark / bright",
+    "quiet / loud",
+    "early / late"
+  ],
+  "prep": [
+    "in the front row",
+    "next to the aisle",
+    "on the screen",
+    "by the door"
+  ],
+  "sent": [
+    "What time does the film start?",
+    "I'd like two tickets, please.",
+    "Where are our seats?",
+    "Shall we get some popcorn?",
+    "Please turn off your phone.",
+    "Did you enjoy the film?"
+  ],
+  "cs": [
+    [
+      "What TIME does the FILM START?",
+      "Weak does /dəz/; the /ðə/"
+    ],
+    [
+      "I'd LIKE two TICKETS, please.",
+      "I'd = I would; suggested stress"
+    ],
+    [
+      "Please turn‿off your PHONE.",
+      "Linking: turn‿off; weak your /jə/"
+    ]
+  ],
+  "q": [
+    "Where is the screen?",
+    "What is in the cup holder?",
+    "What films do you like?"
+  ],
+  "challenge": "Describe a visit to the cinema.",
+  "volume": "OUTDOOR & LEISURE"
+}
