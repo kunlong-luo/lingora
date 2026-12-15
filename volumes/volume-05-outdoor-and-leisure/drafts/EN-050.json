@@ -1,0 +1,161 @@
+{
+  "n": 50,
+  "title": "Campsite",
+  "ipa": "/ˈkæmpsaɪt/",
+  "volume": "OUTDOOR & LEISURE",
+  "status": "prospective teaching draft; no photo or anchors verified",
+  "vocabulary": [
+    [
+      "tent",
+      "/tent/"
+    ],
+    [
+      "sleeping bag",
+      "/ˈsliːpɪŋ ˌbæɡ/"
+    ],
+    [
+      "sleeping mat",
+      "/ˈsliːpɪŋ mæt/"
+    ],
+    [
+      "camping chair",
+      "/ˈkæmpɪŋ tʃeə/"
+    ],
+    [
+      "folding table",
+      "/ˈfəʊldɪŋ teɪbəl/"
+    ],
+    [
+      "lantern",
+      "/ˈlæntən/"
+    ],
+    [
+      "torch",
+      "/tɔːtʃ/"
+    ],
+    [
+      "camping stove",
+      "/ˈkæmpɪŋ ˌstəʊv/"
+    ],
+    [
+      "saucepan",
+      "/ˈsɔːspən/"
+    ],
+    [
+      "mug",
+      "/mʌɡ/"
+    ],
+    [
+      "plate",
+      "/pleɪt/"
+    ],
+    [
+      "water container",
+      "/ˈwɔːtə kənˌteɪnə/"
+    ],
+    [
+      "cool box",
+      "/ˈkuːl bɒks/"
+    ],
+    [
+      "rucksack",
+      "/ˈrʌksæk/"
+    ],
+    [
+      "tent peg",
+      "/ˈtent peɡ/"
+    ],
+    [
+      "guy rope",
+      "/ˈɡaɪ rəʊp/"
+    ],
+    [
+      "zip",
+      "/zɪp/"
+    ],
+    [
+      "groundsheet",
+      "/ˈɡraʊndʃiːt/"
+    ],
+    [
+      "tree",
+      "/triː/"
+    ],
+    [
+      "log",
+      "/lɒɡ/"
+    ]
+  ],
+  "phrases": [
+    "go camping",
+    "put up a tent",
+    "find a flat spot",
+    "unroll a sleeping bag",
+    "sit outside the tent",
+    "pack a rucksack",
+    "make a cup of tea",
+    "prepare a meal",
+    "turn on the lantern",
+    "keep the campsite tidy",
+    "take down the tent",
+    "leave no litter"
+  ],
+  "adj": [
+    "warm / cold",
+    "dry / wet",
+    "light / heavy"
+  ],
+  "prep": [
+    "inside the tent",
+    "on the groundsheet",
+    "beside the table",
+    "under the tree"
+  ],
+  "sent": [
+    "Let's put up the tent.",
+    "Have you got a torch?",
+    "It's getting cold outside.",
+    "Shall we make a cup of tea?",
+    "Where is my sleeping bag?",
+    "Let's leave the campsite tidy."
+  ],
+  "cs": [
+    [
+      "Let's put‿up the TENT.",
+      "Linking: put‿up; weak the /ðə/"
+    ],
+    [
+      "Have you got‿a TORCH?",
+      "Linking: got‿a; weak a /ə/"
+    ],
+    [
+      "Shall we make‿a cup‿of TEA?",
+      "Linking: make‿a, cup‿of; of /əv/"
+    ]
+  ],
+  "q": [
+    "What is inside the tent?",
+    "Where is the lantern?",
+    "What do you take camping?"
+  ],
+  "challenge": "Describe your ideal camping trip.",
+  "photo_brief": "Single natural daytime woodland campsite photograph with open tent revealing sleeping gear; camping chair, table and clearly separated equipment. Stove switched off, no fire or unsafe setup. Clearly show tent peg, guy rope and groundsheet; no instructional overlays.",
+  "alternatives": [
+    [
+      "blanket",
+      "/ˈblæŋkɪt/"
+    ],
+    [
+      "pillow",
+      "/ˈpɪləʊ/"
+    ],
+    [
+      "bottle",
+      "/ˈbɒtəl/"
+    ],
+    [
+      "picnic basket",
+      "/ˈpɪknɪk ˌbɑːskɪt/"
+    ]
+  ]
+}

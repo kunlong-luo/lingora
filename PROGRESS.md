@@ -49,11 +49,11 @@ Reported visual production: 30/60; generated companion PDF coverage: 30/60 (Volu
 | EN-043 | Swimming pool | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-044 | Basketball court | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-045 | Beach | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
-| EN-046 | Hiking trail | Planned | Planned | Pending | Not started |
-| EN-047 | Countryside | Planned | Planned | Pending | Not started |
-| EN-048 | Cinema | Planned | Planned | Pending | Not started |
-| EN-049 | Zoo | Planned | Planned | Pending | Not started |
-| EN-050 | Campsite | Planned | Planned | Pending | Not started |
+| EN-046 | Hiking trail | Planned; teaching draft ready | Planned | Pending | Prospective vocabulary/teaching JSON in Git; photo/anchors/render pending |
+| EN-047 | Countryside | Planned; teaching draft ready | Planned | Pending | Prospective vocabulary/teaching JSON in Git; photo/anchors/render pending |
+| EN-048 | Cinema | Planned; teaching draft ready | Planned | Pending | Prospective vocabulary/teaching JSON in Git; photo/anchors/render pending |
+| EN-049 | Zoo | Planned; teaching draft ready | Planned | Pending | Prospective vocabulary/teaching JSON in Git; photo/anchors/render pending |
+| EN-050 | Campsite | Planned; teaching draft ready | Planned | Pending | Prospective vocabulary/teaching JSON in Git; photo/anchors/render pending |
 | EN-051 | Hospital | Planned | Planned | Pending | Not started |
 | EN-052 | Pharmacy | Planned | Planned | Pending | Not started |
 | EN-053 | Bank | Planned | Planned | Pending | Not started |
@@ -169,3 +169,8 @@ VIS-05 is active (partial): four locally rendered and digitally checked pages EN
 VIS-05 is active (partial): five locally rendered and digitally checked pages EN-041–045 (Park, Gym, Swimming pool, Basketball court, Beach), 100 vocabulary anchors, 60 phrases, 30 sentences and five matching anchored drafts in Git. EN-045 uses an independent generated 1536×1024 RGB photo; cloud anchor refined and sunglasses IPA adjusted to Cambridge UK /ŋ/ after review. Prior 27-member ZIP SHA-256 verified, all extracted members matched before assembly, and all prior asset hashes matched. New bundle preserves 26 non-preview members and replaces the combined preview. 0.15 pt geometry, teaching text, embedded fonts and 15 raster comparisons passed. Selected UK IPA for beach ball, sun cream, sunglasses, deckchair and beach verified. Complete independent dictionary/listening/physical review and remote binary delivery pending. Resume EN-046 Hiking trail; five scenes remain. VIS-04 remains BLOCKED; no change to remote canonical/photo/PDF counts or audio acceptance.
 
 [Checkpoint](docs/VIS-05-CHECKPOINT.json) · [Photo queue](docs/VIS-05-PHOTO-QUEUE.md) · [Handoff](docs/handoffs/VIS-05.md).
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 active (partial): five actual digitally checked local pages EN-041–045; ten teaching drafts in Git (five measured/anchored, five prospective). Two EN-046 raw-image generation requests returned RPC errors, so no new photo, anchor set or page accepted. Prepared EN-046–050 English-only prospective drafts with 100 candidate words, 60 phrases, 30 sentences, 15 connected-speech examples and 20 alternative words; counts, unique words and all 15 sentence matches passed. Six selected UK IPA entries evidenced; no full dictionary or new layout acceptance. Existing 33-member bundle SHA-256/CRC and existing five-page PDF SHA-256/exact 0.15 pt geometry revalidated. Original files unchanged. Resume EN-046 photo, adapt prospective vocabulary to actual visible objects, then render. VIS-04 stays BLOCKED; no change to remote canonical, binary or audio counts.
+
+[Checkpoint](docs/VIS-05-CHECKPOINT.json) · [Draft QA](docs/VIS-05-DRAFT-QA.json) · [Photo queue](docs/VIS-05-PHOTO-QUEUE.md) · [Handoff](docs/handoffs/VIS-05.md).

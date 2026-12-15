@@ -1,0 +1,178 @@
+{
+  "scope": "VIS-05 EN-046–050 prospective teaching draft preparation; not rendered scenes",
+  "date": "2026-12-14",
+  "base_commit": "6632d5e4a264b165ca3d452183bfbfd0c4030a9b",
+  "reason": "Two EN-046 image generation requests returned RPC errors; no image obtained. Continued within same VIS-05 task by preparing remaining teaching drafts.",
+  "checks": {
+    "drafts": 5,
+    "vocabulary": 100,
+    "alternatives": 20,
+    "phrases": 60,
+    "sentences": 30,
+    "adjective_pairs": 15,
+    "prepositions": 20,
+    "connected_speech_examples": 15,
+    "source_sentence_matches": 15,
+    "questions": 15,
+    "challenges": 5,
+    "selected_dictionary_evidence": 6,
+    "existing_bundle_sha256": "e6e06fec165f7000830612fb499e05b9adeb626d3092fa656a893129c5ae28ab",
+    "existing_bundle_crc": "33/33 members pass",
+    "existing_preview_sha256": "4812cce17c75698f073fe2a62ddf6fc7c34f131877f3b8abeac970ea50a56f43",
+    "existing_preview_geometry": "5 pages, exact checker 0.15 pt pass"
+  },
+  "drafts": [
+    {
+      "scene": "EN-046",
+      "title": "Hiking trail",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-046.json",
+      "git_blob": "a8e49fddcd4b144861b914c69ad4f65777fbdc3c",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3,
+        "alternatives": 4
+      },
+      "connected_speech_source_matches": 3,
+      "anchor_status": "not measured",
+      "photo_status": "not generated",
+      "render_status": "not attempted",
+      "dictionary_evidence": [
+        {
+          "scene": 46,
+          "word": "walking pole",
+          "uk_ipa": "/ˈwɔː.kɪŋ ˌpəʊl/",
+          "url": "https://dictionary.cambridge.org/dictionary/english/walking-pole?topic=walking-and-walkers"
+        }
+      ],
+      "language": "editorial draft; only explicitly listed IPA evidence verified, not full dictionary acceptance"
+    },
+    {
+      "scene": "EN-047",
+      "title": "Countryside",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-047.json",
+      "git_blob": "dd700b20482f05f9f0036e52497691d3a4c1d14c",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3,
+        "alternatives": 4
+      },
+      "connected_speech_source_matches": 3,
+      "anchor_status": "not measured",
+      "photo_status": "not generated",
+      "render_status": "not attempted",
+      "dictionary_evidence": [
+        {
+          "scene": 47,
+          "word": "countryside",
+          "uk_ipa": "/ˈkʌn.tri.saɪd/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/countryside"
+        }
+      ],
+      "language": "editorial draft; only explicitly listed IPA evidence verified, not full dictionary acceptance"
+    },
+    {
+      "scene": "EN-048",
+      "title": "Cinema",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-048.json",
+      "git_blob": "5080100eb8cc7773dc979eb576d30719b93b7da1",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3,
+        "alternatives": 4
+      },
+      "connected_speech_source_matches": 3,
+      "anchor_status": "not measured",
+      "photo_status": "not generated",
+      "render_status": "not attempted",
+      "dictionary_evidence": [
+        {
+          "scene": 48,
+          "word": "popcorn",
+          "uk_ipa": "/ˈpɒp.kɔːn/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/popcorn"
+        }
+      ],
+      "language": "editorial draft; only explicitly listed IPA evidence verified, not full dictionary acceptance"
+    },
+    {
+      "scene": "EN-049",
+      "title": "Zoo",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-049.json",
+      "git_blob": "cd8b6143374ea1c388ac62776f051e0574aaf38d",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3,
+        "alternatives": 4
+      },
+      "connected_speech_source_matches": 3,
+      "anchor_status": "not measured",
+      "photo_status": "not generated",
+      "render_status": "not attempted",
+      "dictionary_evidence": [
+        {
+          "scene": 49,
+          "word": "enclosure",
+          "uk_ipa": "/ɪnˈkləʊ.ʒə r/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/enclosure"
+        }
+      ],
+      "language": "editorial draft; only explicitly listed IPA evidence verified, not full dictionary acceptance"
+    },
+    {
+      "scene": "EN-050",
+      "title": "Campsite",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-050.json",
+      "git_blob": "0a03ed45fe73d2fc995c86ba64f89edba0e875a3",
+      "counts": {
+        "vocabulary": 20,
+        "phrases": 12,
+        "adj": 3,
+        "prep": 4,
+        "sent": 6,
+        "cs": 3,
+        "q": 3,
+        "alternatives": 4
+      },
+      "connected_speech_source_matches": 3,
+      "anchor_status": "not measured",
+      "photo_status": "not generated",
+      "render_status": "not attempted",
+      "dictionary_evidence": [
+        {
+          "scene": 50,
+          "word": "campsite",
+          "uk_ipa": "/ˈkæmp.saɪt/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/campsite"
+        },
+        {
+          "scene": 50,
+          "word": "camping stove",
+          "uk_ipa": "/ˈkæm.pɪŋ ˌstəʊv/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/camping-stove"
+        }
+      ],
+      "language": "editorial draft; only explicitly listed IPA evidence verified, not full dictionary acceptance"
+    }
+  ],
+  "limitations": "All objects prospective; only final photo can establish visibility. Width/geometry for new draft fields not tested. No new image, measured anchor, rendered page, binary delivery, physical print or listening QA."
+}

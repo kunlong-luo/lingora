@@ -1,6 +1,6 @@
 # VIS-05 — Outdoor & Leisure photo queue
 
-Use the stable numbering and official volume name from ROADMAP.md. Independent 1536 × 1024 RGB photorealistic scene, no instructional text overlays; measure 13 label and seven numbered anchors only after seeing the actual photo. Draft object lists are prospective, not claims of visibility. Preserve EN-041–045 original bytes and locked renderer.
+Use the stable numbering and official volume name from ROADMAP.md. Independent 1536 × 1024 RGB photorealistic scene, no instructional text overlays; measure 13 label and seven numbered anchors only after seeing the actual photo. Draft object lists are prospective, not claims of visibility. EN-046–050 now have structured teaching drafts and alternatives in the volume drafts directory; do not invent anchors. See [draft QA](VIS-05-DRAFT-QA.json). Preserve EN-041–045 original bytes and locked renderer.
 
 | Scene | Topic | Proposed photo brief | Status |
 |---|---|---|---|
@@ -9,10 +9,10 @@ Use the stable numbering and official volume name from ROADMAP.md. Independent 1
 | EN-043 | Swimming pool | Indoor public pool, lane ropes, ladder, poolside bench, goggles, cap, towel, lifebuoy and sign | Local digital sample checked |
 | EN-044 | Basketball court | Outdoor court with hoop, backboard, ball, markings, fence, bench, trainers and sports bag | Local digital sample checked |
 | EN-045 | Beach | Sand, sea, waves, umbrella, towel, bucket, spade, shells, beach bag and safety sign | Local digital sample checked |
-| EN-046 | Hiking trail | Marked path, trees, rocks, stream, signpost, backpack, walking poles and boots | Next |
-| EN-047 | Countryside | Fields, farm gate, lane, hedge, barn, fence, tractor and distant livestock | Planned |
-| EN-048 | Cinema | Lobby or auditorium with clearly visible seats, screen, ticket, popcorn, drink and signage | Planned |
-| EN-049 | Zoo | Safe visitor viewpoint, enclosure, animals, information board, railings, path, bench and visitor items | Planned |
-| EN-050 | Campsite | Tent, sleeping bag, camping chair, lantern, table, rucksack, stove (off) and water container | Planned |
+| EN-046 | Hiking trail | Marked path, trees, rocks, stream, signpost, backpack, walking poles and boots | Draft ready; next photo (two RPC errors) |
+| EN-047 | Countryside | Fields, farm gate, lane, hedge, barn, fence, tractor and distant livestock | Teaching draft ready; photo pending |
+| EN-048 | Cinema | Lobby or auditorium with clearly visible seats, screen, ticket, popcorn, drink and signage | Teaching draft ready; photo pending |
+| EN-049 | Zoo | Safe visitor viewpoint, enclosure, animals, information board, railings, path, bench and visitor items | Teaching draft ready; photo pending |
+| EN-050 | Campsite | Tent, sleeping bag, camping chair, lantern, table, rucksack, stove (off) and water container | Teaching draft ready; photo pending |
 
 Adapt vocabulary to actual visible objects; keep 20 distinct entries and required teaching counts. Reuse the exact renderer/checker and visually inspect actual page output. English only, UK IPA, selected dictionary evidence per scene then bounded volume review. No fictional QA or remote asset status.

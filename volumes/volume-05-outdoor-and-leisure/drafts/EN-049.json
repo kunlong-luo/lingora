@@ -1,0 +1,161 @@
+{
+  "n": 49,
+  "title": "Zoo",
+  "ipa": "/zuː/",
+  "volume": "OUTDOOR & LEISURE",
+  "status": "prospective teaching draft; no photo or anchors verified",
+  "vocabulary": [
+    [
+      "giraffe",
+      "/dʒɪˈrɑːf/"
+    ],
+    [
+      "zebra",
+      "/ˈzebrə/"
+    ],
+    [
+      "enclosure",
+      "/ɪnˈkləʊʒə/"
+    ],
+    [
+      "fence",
+      "/fens/"
+    ],
+    [
+      "gate",
+      "/ɡeɪt/"
+    ],
+    [
+      "sign",
+      "/saɪn/"
+    ],
+    [
+      "path",
+      "/pɑːθ/"
+    ],
+    [
+      "bench",
+      "/bentʃ/"
+    ],
+    [
+      "tree",
+      "/triː/"
+    ],
+    [
+      "rock",
+      "/rɒk/"
+    ],
+    [
+      "grass",
+      "/ɡrɑːs/"
+    ],
+    [
+      "pond",
+      "/pɒnd/"
+    ],
+    [
+      "shelter",
+      "/ˈʃeltə/"
+    ],
+    [
+      "feeder",
+      "/ˈfiːdə/"
+    ],
+    [
+      "hay",
+      "/heɪ/"
+    ],
+    [
+      "binoculars",
+      "/bɪˈnɒkjələz/"
+    ],
+    [
+      "camera",
+      "/ˈkæmərə/"
+    ],
+    [
+      "map",
+      "/mæp/"
+    ],
+    [
+      "backpack",
+      "/ˈbækpæk/"
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/"
+    ]
+  ],
+  "phrases": [
+    "visit the zoo",
+    "look at the animals",
+    "read the sign",
+    "follow the path",
+    "check the map",
+    "take a photo",
+    "watch the giraffes",
+    "stay behind the fence",
+    "keep your distance",
+    "find a bench",
+    "have a snack",
+    "visit another enclosure"
+  ],
+  "adj": [
+    "tall / short",
+    "big / small",
+    "active / still"
+  ],
+  "prep": [
+    "behind the fence",
+    "in the enclosure",
+    "by the path",
+    "under the tree"
+  ],
+  "sent": [
+    "Let's go to the zoo.",
+    "Look at that giraffe!",
+    "Where are the zebras?",
+    "Can we take a photo?",
+    "Please stay behind the fence.",
+    "Which animals do you like best?"
+  ],
+  "cs": [
+    [
+      "Let's GO to the ZOO.",
+      "Weak to /tə/; weak the /ðə/"
+    ],
+    [
+      "Look‿at that GIRAFFE!",
+      "Linking: look‿at; weak at /ət/"
+    ],
+    [
+      "Where‿are the ZEBRAS?",
+      "Linking r before are"
+    ]
+  ],
+  "q": [
+    "What animals can you see?",
+    "Where is the sign?",
+    "Which animal would you like to see?"
+  ],
+  "challenge": "Describe your favourite zoo animal.",
+  "photo_brief": "A realistic zoo savanna exhibit seen from a safe public viewing path, giraffe and zebra in a plausible fenced habitat. Clearly separate foreground visitor equipment, map, binoculars and water bottle. No touching or feeding animals; no instructional overlays.",
+  "alternatives": [
+    [
+      "railing",
+      "/ˈreɪlɪŋ/"
+    ],
+    [
+      "litter bin",
+      "/ˈlɪtə ˌbɪn/"
+    ],
+    [
+      "shade",
+      "/ʃeɪd/"
+    ],
+    [
+      "information board",
+      "/ˌɪnfəˈmeɪʃən bɔːd/"
+    ]
+  ]
+}
