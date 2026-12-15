@@ -2,88 +2,249 @@
   "n": 49,
   "title": "Zoo",
   "ipa": "/zuː/",
-  "volume": "OUTDOOR & LEISURE",
-  "status": "prospective teaching draft; no photo or anchors verified",
-  "vocabulary": [
-    [
-      "giraffe",
-      "/dʒɪˈrɑːf/"
-    ],
-    [
-      "zebra",
-      "/ˈzebrə/"
-    ],
-    [
-      "enclosure",
-      "/ɪnˈkləʊʒə/"
-    ],
-    [
-      "fence",
-      "/fens/"
-    ],
-    [
-      "gate",
-      "/ɡeɪt/"
-    ],
-    [
-      "sign",
-      "/saɪn/"
-    ],
-    [
-      "path",
-      "/pɑːθ/"
-    ],
-    [
-      "bench",
-      "/bentʃ/"
-    ],
+  "photo": "EN-049.png",
+  "labels": [
     [
       "tree",
-      "/triː/"
-    ],
-    [
-      "rock",
-      "/rɒk/"
-    ],
-    [
-      "grass",
-      "/ɡrɑːs/"
-    ],
-    [
-      "pond",
-      "/pɒnd/"
-    ],
-    [
-      "shelter",
-      "/ˈʃeltə/"
+      "/triː/",
+      [
+        45,
+        215
+      ],
+      [
+        15,
+        10
+      ]
     ],
     [
       "feeder",
-      "/ˈfiːdə/"
+      "/ˈfiːdə/",
+      [
+        219,
+        306
+      ],
+      [
+        100,
+        225
+      ]
     ],
     [
       "hay",
-      "/heɪ/"
+      "/heɪ/",
+      [
+        320,
+        315
+      ],
+      [
+        365,
+        95
+      ]
     ],
     [
-      "binoculars",
-      "/bɪˈnɒkjələz/"
+      "giraffe",
+      "/dʒɪˈrɑːf/",
+      [
+        518,
+        355
+      ],
+      [
+        515,
+        175
+      ]
     ],
     [
-      "camera",
-      "/ˈkæmərə/"
+      "shelter",
+      "/ˈʃeltə/",
+      [
+        906,
+        290
+      ],
+      [
+        740,
+        120
+      ]
     ],
     [
-      "map",
-      "/mæp/"
+      "zebra",
+      "/ˈzebrə/",
+      [
+        1090,
+        385
+      ],
+      [
+        1070,
+        245
+      ]
+    ],
+    [
+      "pond",
+      "/pɒnd/",
+      [
+        1090,
+        502
+      ],
+      [
+        950,
+        410
+      ]
+    ],
+    [
+      "sign",
+      "/saɪn/",
+      [
+        1410,
+        523
+      ],
+      [
+        1330,
+        370
+      ]
+    ],
+    [
+      "gate",
+      "/ɡeɪt/",
+      [
+        160,
+        455
+      ],
+      [
+        15,
+        330
+      ]
     ],
     [
       "backpack",
-      "/ˈbækpæk/"
+      "/ˈbækpæk/",
+      [
+        270,
+        780
+      ],
+      [
+        15,
+        850
+      ]
     ],
     [
       "water bottle",
-      "/ˈwɔːtə ˌbɒtəl/"
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        471,
+        760
+      ],
+      [
+        310,
+        535
+      ]
+    ],
+    [
+      "camera",
+      "/ˈkæmərə/",
+      [
+        811,
+        800
+      ],
+      [
+        690,
+        650
+      ]
+    ],
+    [
+      "binoculars",
+      "/bɪˈnɒkjələz/",
+      [
+        611,
+        882
+      ],
+      [
+        455,
+        960
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "enclosure",
+      "/ɪnˈkləʊʒə/",
+      [
+        815,
+        406
+      ],
+      [
+        800,
+        235
+      ]
+    ],
+    [
+      "fence",
+      "/fens/",
+      [
+        1160,
+        610
+      ],
+      [
+        1200,
+        570
+      ]
+    ],
+    [
+      "path",
+      "/pɑːθ/",
+      [
+        1330,
+        895
+      ],
+      [
+        1430,
+        865
+      ]
+    ],
+    [
+      "bench",
+      "/bentʃ/",
+      [
+        550,
+        698
+      ],
+      [
+        590,
+        620
+      ]
+    ],
+    [
+      "rock",
+      "/rɒk/",
+      [
+        1450,
+        285
+      ],
+      [
+        1490,
+        225
+      ]
+    ],
+    [
+      "grass",
+      "/ɡrɑːs/",
+      [
+        740,
+        464
+      ],
+      [
+        780,
+        440
+      ]
+    ],
+    [
+      "map",
+      "/mæp/",
+      [
+        894,
+        905
+      ],
+      [
+        1000,
+        975
+      ]
     ]
   ],
   "phrases": [
@@ -136,26 +297,8 @@
   "q": [
     "What animals can you see?",
     "Where is the sign?",
-    "Which animal would you like to see?"
+    "Which animal do you like best?"
   ],
-  "challenge": "Describe your favourite zoo animal.",
-  "photo_brief": "A realistic zoo savanna exhibit seen from a safe public viewing path, giraffe and zebra in a plausible fenced habitat. Clearly separate foreground visitor equipment, map, binoculars and water bottle. No touching or feeding animals; no instructional overlays.",
-  "alternatives": [
-    [
-      "railing",
-      "/ˈreɪlɪŋ/"
-    ],
-    [
-      "litter bin",
-      "/ˈlɪtə ˌbɪn/"
-    ],
-    [
-      "shade",
-      "/ʃeɪd/"
-    ],
-    [
-      "information board",
-      "/ˌɪnfəˈmeɪʃən bɔːd/"
-    ]
-  ]
+  "challenge": "Describe your favourite animal.",
+  "volume": "OUTDOOR & LEISURE"
 }

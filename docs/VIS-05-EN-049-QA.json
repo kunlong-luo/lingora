@@ -1,0 +1,86 @@
+{
+  "scene": "EN-049",
+  "status": "local digital sample; whole volume and remote binary pending",
+  "photo_provenance": "independent AI-generated photorealistic zoo scene, not an actual named zoo",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found on all nine pages; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 21872
+    }
+  ],
+  "visual_review": "Actual Poppler 144 DPI inspected. Giraffe label moved away from head, enclosure anchor refined to habitat ground. All 20 anchors identifiable; enclosure denotes area rather than single object. No visible label overlap or clipping.",
+  "language": "All 20 prospective vocabulary items, phrases, sentences and connected-speech examples retained. Third question and challenge shortened to fit; selected Cambridge UK evidence; remaining independent review pending.",
+  "dictionary_evidence": [
+    {
+      "word": "giraffe",
+      "uk_ipa": "/dʒɪˈrɑːf/",
+      "url": "https://dictionary.cambridge.org/us/pronunciation/english/giraffe"
+    },
+    {
+      "word": "zebra",
+      "uk_ipa": "/ˈzeb.rə/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/zebra"
+    },
+    {
+      "word": "enclosure",
+      "uk_ipa": "/ɪnˈkləʊ.ʒə r/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/enclosure"
+    }
+  ],
+  "prior_assets": "52/52 prior ZIP members byte-identical before assembly; 51 non-preview members preserved",
+  "combined_preview": "9 pages; geometry passed; 27/27 raster comparisons at 1.7x, 2x, 3x",
+  "anchor_advisory": "20 anchors; zero warnings",
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-049.png": {
+      "bytes": 3752128,
+      "sha256": "29a43419c6f0e4938ddc2a66982ed69c120a787a00a5a840d1314c41d471816b",
+      "git_blob": "55a0deb4e09baf3638724a3022af6dc488356391"
+    },
+    "scenes/EN-049.json": {
+      "bytes": 3903,
+      "sha256": "e62719bc306c4a634f1bfed42571570968eb826007d46a208057640838fe1b14",
+      "git_blob": "f6af70a3def7ecc5894762fe7e057d490b66acb5"
+    },
+    "render/EN-049.pdf": {
+      "bytes": 5573592,
+      "sha256": "94107fe6fc5197029393007589faebd66c6e4910b29234ceafb31f5c3610b571",
+      "git_blob": "fac31b069f2523a4f06cde835314e09d9fc0b943"
+    },
+    "render/EN-049.png": {
+      "bytes": 2232479,
+      "sha256": "045ba37671003c416ad75771449ccb78db369692ca0e00759519c3da689dd2dd",
+      "git_blob": "05de2b511458ede1c24da3d1a90b2bde0531453d"
+    },
+    "render/EN-049-poppler.png": {
+      "bytes": 1880026,
+      "sha256": "5a872cda2067a1c7860e73b6623bf555cf1991150ec340e6490efa4dfdfdce0d",
+      "git_blob": "94830f1efef71fbc6dc02edb43c28a7cb832c80f"
+    }
+  }
+}
