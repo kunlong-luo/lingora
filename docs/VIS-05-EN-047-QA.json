@@ -1,0 +1,86 @@
+{
+  "scene": "EN-047",
+  "status": "local digital sample; whole volume and remote binary pending",
+  "photo_provenance": "independent AI-generated photorealistic countryside farm",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found on all seven pages; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 21552
+    }
+  ],
+  "visual_review": "Final Poppler 144 DPI reviewed; all 20 anchors visible. Farmhouse anchor adjusted away from scarecrow label; question shortened to fit fixed panel. Wheelbarrow secondary stress added and re-rendered. No visible clipping/overlap.",
+  "language": "All 20 prospective vocabulary items visible and retained; all phrases, sentences, connected speech retained; shortened one question; selected dictionary evidence; independent whole-volume review pending.",
+  "dictionary_evidence": [
+    {
+      "word": "farmhouse",
+      "uk_ipa": "/ˈfɑːm.haʊs/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/farmhouse"
+    },
+    {
+      "word": "scarecrow",
+      "uk_ipa": "/ˈskeə.krəʊ/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/scarecrow"
+    },
+    {
+      "word": "wheelbarrow",
+      "uk_ipa": "/ˈwiːlˌbær.əʊ/",
+      "url": "https://dictionary.cambridge.org/us/pronunciation/english/wheelbarrow"
+    }
+  ],
+  "prior_assets": "40/40 prior ZIP members byte-identical before assembly; 39 non-preview members preserved",
+  "combined_preview": "7 pages; geometry passed; 21/21 raster comparisons at 1.7x, 2x, 3x",
+  "anchor_advisory": "20 anchors; zero warnings",
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-047.png": {
+      "bytes": 3519947,
+      "sha256": "0b7864040c03fe2859834abb73cec3df686fe704c806bc762c85d5b227c9bf03",
+      "git_blob": "dd4cea041857c359e393abb60c716205bc608305"
+    },
+    "scenes/EN-047.json": {
+      "bytes": 3966,
+      "sha256": "a1c6d344d281c42e8d57d187255161c694b6edbcd503d493e91ba1d15e346d98",
+      "git_blob": "3d84726264afb6f77306ca018d28d56c903f286a"
+    },
+    "render/EN-047.pdf": {
+      "bytes": 5548196,
+      "sha256": "50749ec274378cdb40b2cdc0c2b7e611987e947746d84a6e009ecd9716b6a062",
+      "git_blob": "0426623b24f4fccd4ddec36a79c57f38604c05c1"
+    },
+    "render/EN-047.png": {
+      "bytes": 2233206,
+      "sha256": "50faed2d27db9695af681074d7ca1beb936cc9d0ea25ab63db762280baf8be55",
+      "git_blob": "cd5e10cc5cf5ea768733745ed46744d58c0e3998"
+    },
+    "render/EN-047-poppler.png": {
+      "bytes": 1934624,
+      "sha256": "9113ae0aa062129f39d2fa8991a7740c24edfc0f472b2bc1ab8f6d167fa769d0",
+      "git_blob": "85dba64ba9b6a2e6a589ce435f2f35d12e3634c7"
+    }
+  }
+}

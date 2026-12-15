@@ -2,88 +2,249 @@
   "n": 47,
   "title": "Countryside",
   "ipa": "/ˈkʌntrisaɪd/",
-  "volume": "OUTDOOR & LEISURE",
-  "status": "prospective teaching draft; no photo or anchors verified",
-  "vocabulary": [
+  "photo": "EN-047.png",
+  "labels": [
     [
-      "field",
-      "/fiːld/"
+      "tree",
+      "/triː/",
+      [
+        35,
+        220
+      ],
+      [
+        100,
+        70
+      ]
     ],
     [
       "farmhouse",
-      "/ˈfɑːmhaʊs/"
+      "/ˈfɑːmhaʊs/",
+      [
+        490,
+        280
+      ],
+      [
+        320,
+        110
+      ]
     ],
     [
       "barn",
-      "/bɑːn/"
-    ],
-    [
-      "gate",
-      "/ɡeɪt/"
-    ],
-    [
-      "fence",
-      "/fens/"
-    ],
-    [
-      "hedge",
-      "/hedʒ/"
-    ],
-    [
-      "lane",
-      "/leɪn/"
+      "/bɑːn/",
+      [
+        1450,
+        360
+      ],
+      [
+        1320,
+        220
+      ]
     ],
     [
       "tractor",
-      "/ˈtræktə/"
-    ],
-    [
-      "cow",
-      "/kaʊ/"
-    ],
-    [
-      "sheep",
-      "/ʃiːp/"
+      "/ˈtræktə/",
+      [
+        1140,
+        410
+      ],
+      [
+        1030,
+        290
+      ]
     ],
     [
       "horse",
-      "/hɔːs/"
+      "/hɔːs/",
+      [
+        735,
+        420
+      ],
+      [
+        610,
+        290
+      ]
     ],
     [
-      "hay bale",
-      "/ˈheɪ beɪl/"
+      "cow",
+      "/kaʊ/",
+      [
+        950,
+        475
+      ],
+      [
+        810,
+        350
+      ]
     ],
     [
-      "pond",
-      "/pɒnd/"
-    ],
-    [
-      "hill",
-      "/hɪl/"
-    ],
-    [
-      "tree",
-      "/triː/"
-    ],
-    [
-      "grass",
-      "/ɡrɑːs/"
-    ],
-    [
-      "cloud",
-      "/klaʊd/"
-    ],
-    [
-      "wheelbarrow",
-      "/ˈwiːlbærəʊ/"
-    ],
-    [
-      "well",
-      "/wel/"
+      "sheep",
+      "/ʃiːp/",
+      [
+        650,
+        550
+      ],
+      [
+        520,
+        455
+      ]
     ],
     [
       "scarecrow",
-      "/ˈskeəkrəʊ/"
+      "/ˈskeəkrəʊ/",
+      [
+        450,
+        510
+      ],
+      [
+        330,
+        315
+      ]
+    ],
+    [
+      "well",
+      "/wel/",
+      [
+        240,
+        700
+      ],
+      [
+        25,
+        505
+      ]
+    ],
+    [
+      "wheelbarrow",
+      "/ˈwiːlˌbærəʊ/",
+      [
+        525,
+        785
+      ],
+      [
+        330,
+        930
+      ]
+    ],
+    [
+      "gate",
+      "/ɡeɪt/",
+      [
+        1000,
+        738
+      ],
+      [
+        800,
+        865
+      ]
+    ],
+    [
+      "pond",
+      "/pɒnd/",
+      [
+        1380,
+        568
+      ],
+      [
+        1310,
+        480
+      ]
+    ],
+    [
+      "lane",
+      "/leɪn/",
+      [
+        1350,
+        940
+      ],
+      [
+        1300,
+        850
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "field",
+      "/fiːld/",
+      [
+        1070,
+        270
+      ],
+      [
+        1000,
+        235
+      ]
+    ],
+    [
+      "fence",
+      "/fens/",
+      [
+        580,
+        690
+      ],
+      [
+        570,
+        650
+      ]
+    ],
+    [
+      "hedge",
+      "/hedʒ/",
+      [
+        185,
+        364
+      ],
+      [
+        115,
+        310
+      ]
+    ],
+    [
+      "hay bale",
+      "/ˈheɪ beɪl/",
+      [
+        1400,
+        420
+      ],
+      [
+        1470,
+        450
+      ]
+    ],
+    [
+      "hill",
+      "/hɪl/",
+      [
+        1170,
+        150
+      ],
+      [
+        1100,
+        115
+      ]
+    ],
+    [
+      "grass",
+      "/ɡrɑːs/",
+      [
+        810,
+        585
+      ],
+      [
+        840,
+        580
+      ]
+    ],
+    [
+      "cloud",
+      "/klaʊd/",
+      [
+        1280,
+        80
+      ],
+      [
+        1350,
+        70
+      ]
     ]
   ],
   "phrases": [
@@ -136,26 +297,8 @@
   "q": [
     "What animals can you see?",
     "Where is the tractor?",
-    "Would you like to live in the countryside?"
+    "Would you like to live here?"
   ],
   "challenge": "Describe a day in the countryside.",
-  "photo_brief": "Single rural farm view from a public lane, with a farmhouse and barn, fenced fields, sheep/cows, a tractor, gate, hay bale and foreground farm objects. Keep animals behind fences and only label clearly visible items.",
-  "alternatives": [
-    [
-      "chimney",
-      "/ˈtʃɪmni/"
-    ],
-    [
-      "roof",
-      "/ruːf/"
-    ],
-    [
-      "sign",
-      "/saɪn/"
-    ],
-    [
-      "post",
-      "/pəʊst/"
-    ]
-  ]
+  "volume": "OUTDOOR & LEISURE"
 }
