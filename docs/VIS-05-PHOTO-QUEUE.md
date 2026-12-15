@@ -17,7 +17,6 @@ Use the stable numbering and official volume name from ROADMAP.md. Independent 1
 
 Adapt vocabulary to actual visible objects; keep 20 distinct entries and required teaching counts. Reuse the exact renderer/checker and visually inspect actual page output. English only, UK IPA, selected dictionary evidence per scene then bounded volume review. No fictional QA or remote asset status.
 
-## VIS-05 current execution — 2026-12-14
-VIS-05 remains 5/10 actual local pages and 10/10 teaching drafts. EN-046 image service returned two more RPC errors; no new photo/page. Added advisory anchor geometry checker (scripts/check_anchors.py), using exact v1 font metrics and photo coordinates; scanned 100 anchors on EN-041–045. Four conservative near-label warnings (locker, swimming pool, water bottle, centre circle) reviewed on actual raster crops; all four dots visible. Six synthetic/negative tests passed. Original preview and bundle SHA-256 unchanged. Do not treat this tool as object-identity or full leader-crossing detection; actual photo/raster inspection and locked renderer/checker remain mandatory. Resume EN-046 photo when service is available. VIS-04 remains BLOCKED; no new delivery or physical/listening acceptance.
+## Current state
 
-[Anchor QA](VIS-05-ANCHOR-QA.json) · [Checkpoint](VIS-05-CHECKPOINT.json).
+EN-041–046 digitally checked locally; EN-047–050 prospective drafts ready. EN-046 image service recovered and the page passed rendering and anchor review. The EN-046 photo uses branch rather than signpost. Next: EN-047 Countryside. See [current checkpoint](VIS-05-CHECKPOINT.json) and [handoff](handoffs/VIS-05.md). Earlier image-service errors and five-page advisory results remain documented in Git history and [anchor QA](VIS-05-ANCHOR-QA.json).
