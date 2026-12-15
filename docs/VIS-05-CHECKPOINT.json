@@ -457,7 +457,7 @@
   "blockers": [
     "Original and revised PDF/photos not delivered to GitHub; verified binary transfer channel needed.",
     "Physical print, applicable independent listening and rights/release evidence pending.",
-    "43 pairs lack whole-entry evidence; 9 have explicit lemma/component support. Seven queued stress proposals not applied/rendered."
+    "Bounded language evidence reviewed: 15 component-only rows disclosed; six approved stress changes await actual render; one candidate retained."
   ],
   "checks": {
     "prior_assets": "58/58 prior ZIP members identical before assembly; 57 non-preview members preserved",
@@ -527,10 +527,18 @@
       "title_whole_entry_records": 8,
       "title_component_records": 2,
       "pending_revision_words": 7
+    },
+    "language_evidence_batch_4": {
+      "record": "VIS-05-DICTIONARY-REVIEW.json",
+      "full": 144,
+      "component_only": 15,
+      "no_evidence": 0,
+      "source_preconditions_verified": 7,
+      "approved_not_applied": 6
     }
   },
   "prospective_drafts": [],
-  "next_task": "VIS-05 continue 43 remaining whole-entry evidence rows (9 component-supported), adjudicate seven queued stress candidates and consolidate one versioned render. No repeated segment screen. External acceptance/delivery gates pending.",
+  "next_task": "VIS-05 build a separate consolidated v1.2 candidate with six approved IPA changes only after exact v1.1 photo and rendering inputs are available. Verify original hashes, geometry, visual/text parity; then actual delivery/print/listening/rights gates. Do not restart dictionary review without new evidence.",
   "revision_candidates": [
     {
       "version": "v1.1",
