@@ -1,0 +1,91 @@
+{
+  "scene": "EN-046",
+  "status": "local digital sample; whole volume and remote binary pending",
+  "photo_provenance": "independent AI-generated photorealistic hiking trail",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found on all six pages; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 22140
+    }
+  ],
+  "visual_review": "Final Poppler 144 DPI inspected; all 20 anchors reviewed. Initial log number collision resolved; branch anchor refined onto branch. No visible overlap or clipping.",
+  "language": "Converted prior prospective draft; replaced signpost with branch, changed one photo-dependent question; retained all phrases, sentences and connected speech. Explicit Cambridge UK evidence for footbridge, rucksack and binoculars; other dictionary review pending.",
+  "dictionary_evidence": [
+    {
+      "word": "footbridge",
+      "uk_ipa": "/ˈfʊt.brɪdʒ/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/footbridge"
+    },
+    {
+      "word": "rucksack",
+      "uk_ipa": "/ˈrʌk.sæk/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/rucksack"
+    },
+    {
+      "word": "binoculars",
+      "uk_ipa": "/bɪˈnɒk.jə.ləz/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/binoculars"
+    }
+  ],
+  "prior_assets": "33/33 prior ZIP members byte-identical before assembly; 32 non-preview members retained; per-scene asset hashes matched",
+  "combined_preview": "6 pages; geometry passed; 18/18 raster comparisons at 1.7x, 2x, 3x",
+  "anchor_advisory": "20 anchors, zero warnings",
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-046.png": {
+      "bytes": 3888554,
+      "sha256": "12b7f7fd460d9dace03cb97770a2c4c938f6d190035097d370b98d47a13953fb",
+      "git_blob": "3381e1a2d9c209add2ae98e5e5bda106e480eb0e"
+    },
+    "scenes/EN-046.json": {
+      "bytes": 4000,
+      "sha256": "e55ce98376f303a58384651e79ed0621d41be88c856f63d16a5e8ec22ddfdf16",
+      "git_blob": "c39190f179e9ee3b1d13d81cc0a8b94860fe60bf"
+    },
+    "render/EN-046.pdf": {
+      "bytes": 5598360,
+      "sha256": "a88af325fdf3cb3e1f899b45dfe3aa45e0ec6a5098c2b44d51cd3d859c164d2d",
+      "git_blob": "5478b0f7ee8b52617c76fcc41e126eb4f564f05d"
+    },
+    "render/EN-046.png": {
+      "bytes": 2229300,
+      "sha256": "9aea7672a2c917fb36f0af9ee499fd44808bfae2bda230bfc2755afab169f37c",
+      "git_blob": "3dd0a8e1b5b87ddc6707503a8c199f317d1a513a"
+    },
+    "render/EN-046-poppler.png": {
+      "bytes": 1928347,
+      "sha256": "e519f7c5463ade3e044585f5f0be27cc75abb5187309494cf5a50b6e01428ee4",
+      "git_blob": "b5d03cfd520ae18a9e204c82fa7d7dabd3af48cd"
+    },
+    "scripts/check_anchors.py": {
+      "bytes": 4042,
+      "sha256": "cdbb8b74f7693ec7dd561a8cd833c379191fee23c8b6771f85fdb7a932072d58",
+      "git_blob": "8f62268a40b6f8fa49127182fab41f6ab74af0d6"
+    }
+  }
+}

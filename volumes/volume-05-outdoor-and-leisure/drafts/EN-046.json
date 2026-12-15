@@ -2,88 +2,249 @@
   "n": 46,
   "title": "Hiking trail",
   "ipa": "/ˈhaɪkɪŋ treɪl/",
-  "volume": "OUTDOOR & LEISURE",
-  "status": "prospective teaching draft; no photo or anchors verified",
-  "vocabulary": [
-    [
-      "path",
-      "/pɑːθ/"
-    ],
-    [
-      "signpost",
-      "/ˈsaɪnpəʊst/"
-    ],
-    [
-      "stream",
-      "/striːm/"
-    ],
-    [
-      "footbridge",
-      "/ˈfʊtbrɪdʒ/"
-    ],
-    [
-      "mountain",
-      "/ˈmaʊntɪn/"
-    ],
+  "photo": "EN-046.png",
+  "labels": [
     [
       "tree",
-      "/triː/"
-    ],
-    [
-      "rock",
-      "/rɒk/"
-    ],
-    [
-      "moss",
-      "/mɒs/"
-    ],
-    [
-      "fern",
-      "/fɜːn/"
-    ],
-    [
-      "wildflower",
-      "/ˈwaɪldflaʊə/"
+      "/triː/",
+      [
+        55,
+        260
+      ],
+      [
+        15,
+        115
+      ]
     ],
     [
       "cloud",
-      "/klaʊd/"
+      "/klaʊd/",
+      [
+        650,
+        58
+      ],
+      [
+        460,
+        105
+      ]
+    ],
+    [
+      "mountain",
+      "/ˈmaʊntɪn/",
+      [
+        797,
+        110
+      ],
+      [
+        850,
+        15
+      ]
+    ],
+    [
+      "footbridge",
+      "/ˈfʊtbrɪdʒ/",
+      [
+        550,
+        345
+      ],
+      [
+        410,
+        225
+      ]
+    ],
+    [
+      "stream",
+      "/striːm/",
+      [
+        625,
+        485
+      ],
+      [
+        475,
+        395
+      ]
+    ],
+    [
+      "path",
+      "/pɑːθ/",
+      [
+        1360,
+        510
+      ],
+      [
+        1280,
+        365
+      ]
+    ],
+    [
+      "rock",
+      "/rɒk/",
+      [
+        1440,
+        270
+      ],
+      [
+        1350,
+        145
+      ]
     ],
     [
       "rucksack",
-      "/ˈrʌksæk/"
+      "/ˈrʌksæk/",
+      [
+        230,
+        660
+      ],
+      [
+        25,
+        475
+      ]
     ],
     [
       "walking pole",
-      "/ˈwɔːkɪŋ ˌpəʊl/"
+      "/ˈwɔːkɪŋ ˌpəʊl/",
+      [
+        390,
+        602
+      ],
+      [
+        410,
+        490
+      ]
     ],
     [
       "hiking boot",
-      "/ˈhaɪkɪŋ buːt/"
+      "/ˈhaɪkɪŋ buːt/",
+      [
+        600,
+        755
+      ],
+      [
+        460,
+        885
+      ]
     ],
     [
       "water bottle",
-      "/ˈwɔːtə ˌbɒtəl/"
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        814,
+        655
+      ],
+      [
+        675,
+        565
+      ]
     ],
     [
       "map",
-      "/mæp/"
-    ],
-    [
-      "compass",
-      "/ˈkʌmpəs/"
-    ],
-    [
-      "hat",
-      "/hæt/"
+      "/mæp/",
+      [
+        875,
+        794
+      ],
+      [
+        720,
+        925
+      ]
     ],
     [
       "binoculars",
-      "/bɪˈnɒkjələz/"
+      "/bɪˈnɒkjələz/",
+      [
+        1210,
+        755
+      ],
+      [
+        1280,
+        875
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "branch",
+      "/brɑːntʃ/",
+      [
+        350,
+        87
+      ],
+      [
+        420,
+        70
+      ]
+    ],
+    [
+      "moss",
+      "/mɒs/",
+      [
+        923,
+        384
+      ],
+      [
+        990,
+        310
+      ]
+    ],
+    [
+      "fern",
+      "/fɜːn/",
+      [
+        1290,
+        615
+      ],
+      [
+        1355,
+        650
+      ]
+    ],
+    [
+      "wildflower",
+      "/ˈwaɪldflaʊə/",
+      [
+        1460,
+        810
+      ],
+      [
+        1490,
+        735
+      ]
+    ],
+    [
+      "compass",
+      "/ˈkʌmpəs/",
+      [
+        993,
+        840
+      ],
+      [
+        1100,
+        880
+      ]
+    ],
+    [
+      "hat",
+      "/hæt/",
+      [
+        1005,
+        650
+      ],
+      [
+        1100,
+        590
+      ]
     ],
     [
       "log",
-      "/lɒɡ/"
+      "/lɒɡ/",
+      [
+        650,
+        590
+      ],
+      [
+        650,
+        530
+      ]
     ]
   ],
   "phrases": [
@@ -135,27 +296,9 @@
   ],
   "q": [
     "Where does the path lead?",
-    "What is in your rucksack?",
+    "What is next to the map?",
     "What do you take on a hike?"
   ],
   "challenge": "Describe your ideal hiking trip.",
-  "photo_brief": "One photorealistic mountain woodland trail with a footbridge across a stream, clear distant mountain, and foreground hiking equipment on a dry resting area. Keep all objects separate; no educational overlays.",
-  "alternatives": [
-    [
-      "waterfall",
-      "/ˈwɔːtəfɔːl/"
-    ],
-    [
-      "hill",
-      "/hɪl/"
-    ],
-    [
-      "branch",
-      "/brɑːntʃ/"
-    ],
-    [
-      "jacket",
-      "/ˈdʒækɪt/"
-    ]
-  ]
+  "volume": "OUTDOOR & LEISURE"
 }

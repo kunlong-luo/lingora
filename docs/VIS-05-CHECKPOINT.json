@@ -1,30 +1,30 @@
 {
   "scope": "VIS-05 Volume 05 Outdoor & Leisure — partial local sample",
-  "base_commit": "a98e8cb09587f203108def4680bec67ef9cb7ae4",
+  "base_commit": "66872c9fd4335740e19f24adcdada61092f77e77",
   "counts": {
-    "local_photos": 5,
-    "local_single_page_pdfs": 5,
-    "remote_anchored_drafts": 5,
+    "local_photos": 6,
+    "local_single_page_pdfs": 6,
+    "remote_anchored_drafts": 6,
     "remote_canonical_scenes": 0,
     "remote_photos": 0,
     "remote_full_visual_pdf": 0,
-    "remote_prospective_drafts": 5,
+    "remote_prospective_drafts": 4,
     "remote_total_teaching_drafts": 10
   },
   "local_bundle": {
-    "name": "Lingora_VIS-05_EN-041-045_samples.zip",
-    "bytes": 78222375,
-    "sha256": "e6e06fec165f7000830612fb499e05b9adeb626d3092fa656a893129c5ae28ab",
-    "git_blob": "b58b38fcf3045739e2d410edf996e55ae6f5f1c7",
-    "members": 33,
+    "name": "Lingora_VIS-05_EN-041-046_samples.zip",
+    "bytes": 95270524,
+    "sha256": "fca8df090aa395b4b37aefb59f5e35839c587b67ba4fd3b9fa43482fa670e07b",
+    "git_blob": "6ad9659184e12ae5062bca51269955619aabdeeb",
+    "members": 40,
     "zip_crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-05_EN-041-045_Preview_A4.pdf",
-    "bytes": 26291354,
-    "sha256": "4812cce17c75698f073fe2a62ddf6fc7c34f131877f3b8abeac970ea50a56f43",
-    "git_blob": "0a9542005ce315599b372bfffaad5d5bf16a892b",
-    "pages": 5
+    "name": "Lingora_Volume-05_EN-041-046_Preview_A4.pdf",
+    "bytes": 31875121,
+    "sha256": "4be607c5baab931c291718c7a7f848aa6737c90ecca025740eb7a0815d50b00e",
+    "git_blob": "26498b5f2205f71a129d2b98aec14c8af4ddfa1a",
+    "pages": 6
   },
   "assets": [
     {
@@ -217,7 +217,7 @@
       "sha256": "c8c4087e8914dd1d1b03e75c8806a5c3dc0ee38ac2c542de9882d52c39bd7471",
       "git_blob": "6e3cd10a3e180fd80bbf09282fcaec714d4750a1",
       "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-045.json",
-      "remote_status": "draft blob created; verify main after commit"
+      "remote_status": "verified draft in prior main"
     },
     {
       "path": "render/EN-045.pdf",
@@ -242,11 +242,58 @@
       "git_blob": "4ba278f62a1649f11e1cf1441049541365e8810b",
       "remote_path": null,
       "remote_status": "local only"
+    },
+    {
+      "path": "photos/EN-046.png",
+      "bytes": 3888554,
+      "sha256": "12b7f7fd460d9dace03cb97770a2c4c938f6d190035097d370b98d47a13953fb",
+      "git_blob": "3381e1a2d9c209add2ae98e5e5bda106e480eb0e",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "scenes/EN-046.json",
+      "bytes": 4000,
+      "sha256": "e55ce98376f303a58384651e79ed0621d41be88c856f63d16a5e8ec22ddfdf16",
+      "git_blob": "c39190f179e9ee3b1d13d81cc0a8b94860fe60bf",
+      "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-046.json",
+      "remote_status": "draft blob created; verify main after commit"
+    },
+    {
+      "path": "render/EN-046.pdf",
+      "bytes": 5598360,
+      "sha256": "a88af325fdf3cb3e1f899b45dfe3aa45e0ec6a5098c2b44d51cd3d859c164d2d",
+      "git_blob": "5478b0f7ee8b52617c76fcc41e126eb4f564f05d",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-046.png",
+      "bytes": 2229300,
+      "sha256": "9aea7672a2c917fb36f0af9ee499fd44808bfae2bda230bfc2755afab169f37c",
+      "git_blob": "3dd0a8e1b5b87ddc6707503a8c199f317d1a513a",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-046-poppler.png",
+      "bytes": 1928347,
+      "sha256": "e519f7c5463ade3e044585f5f0be27cc75abb5187309494cf5a50b6e01428ee4",
+      "git_blob": "b5d03cfd520ae18a9e204c82fa7d7dabd3af48cd",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "scripts/check_anchors.py",
+      "bytes": 4042,
+      "sha256": "cdbb8b74f7693ec7dd561a8cd833c379191fee23c8b6771f85fdb7a932072d58",
+      "git_blob": "8f62268a40b6f8fa49127182fab41f6ab74af0d6",
+      "remote_path": "scripts/check_anchors.py",
+      "remote_status": "existing exact repo script"
     }
   ],
-  "next_scene": "EN-046 Hiking trail",
+  "next_scene": "EN-047 Countryside",
   "remaining": [
-    "EN-046",
     "EN-047",
     "EN-048",
     "EN-049",
@@ -254,12 +301,11 @@
   ],
   "blockers": [
     "No verified local-file-to-GitHub binary transfer channel from previous VIS-04 attempts; no new binary transfer claimed.",
-    "Full independent dictionary review, physical printing and listening not yet completed.",
-    "EN-046 image generation returned RPC errors twice in each of two successive sessions; no photo accepted. Resume once image service works; do not repeat unchanged quality audits."
+    "Full independent dictionary review, physical printing and listening not yet completed."
   ],
   "checks": {
-    "prior_assets": "27/27 prior ZIP members identical before assembly; all 26 non-preview members preserved; prior asset hashes and original archive SHA-256 matched",
-    "combined_preview": "geometry passed, 15/15 raster comparisons",
+    "prior_assets": "33/33 prior ZIP members identical before assembly; 32 non-preview members preserved; prior asset hashes matched",
+    "combined_preview": "geometry passed, 18/18 raster comparisons",
     "draft_preparation": {
       "record": "VIS-05-DRAFT-QA.json",
       "new_drafts": 5,
@@ -270,7 +316,7 @@
       "selected_dictionary_evidence": 6,
       "new_pages": 0
     },
-    "latest_revalidation": "Existing 33-member archive CRC and SHA-256 verified; existing five-page PDF SHA-256 and exact geometry passed. No archive member changed.",
+    "latest_revalidation": "EN-046 image generation recovered; six actual pages passed",
     "anchor_visibility": {
       "record": "VIS-05-ANCHOR-QA.json",
       "script": {
@@ -284,16 +330,14 @@
       "visually_reviewed": 4,
       "synthetic_tests_passed": 6,
       "original_assets_unchanged": true
+    },
+    "latest_anchor_visibility": {
+      "scene": "EN-046",
+      "anchors": 20,
+      "warnings": 0
     }
   },
   "prospective_drafts": [
-    {
-      "scene": "EN-046",
-      "title": "Hiking trail",
-      "git_blob": "a8e49fddcd4b144861b914c69ad4f65777fbdc3c",
-      "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-046.json",
-      "status": "prospective; photo, anchors and render pending"
-    },
     {
       "scene": "EN-047",
       "title": "Countryside",

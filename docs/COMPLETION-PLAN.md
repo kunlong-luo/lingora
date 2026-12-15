@@ -16,7 +16,7 @@ Status: READY, BLOCKED, or DONE for the specific scope. Dates below are planning
 | EDU-02 | EDU | EN-013–020 companion drafts | Existing text | DONE | 8 drafts, original sentences matched |
 | EDU-03 | EDU | Review EN-001–020 including 6 existing drafts | EDU-01, EDU-02 | DONE | Dictionary/proofreading, 2 ten-page companion PDFs rendered and inspected |
 | VIS-04 | VIS | EN-031–040 | Locked renderer | BLOCKED (local v1.1 digital/editorial complete; delivery/physical evidence pending) | 10 photos, canonical JSON, label/linguistic QA, 10-page PDF |
-| VIS-05 | VIS | EN-041–050 | Locked renderer | READY (partial; 5/10 local digitally checked, 10/10 teaching drafts; photo generation temporarily blocked) | Same |
+| VIS-05 | VIS | EN-041–050 | Locked renderer | READY (partial; 6/10 local digitally checked, 10/10 teaching drafts) | Same |
 | VIS-06 | VIS | EN-051–060 | Locked renderer | READY | Same |
 | EDU-04 | EDU | EN-031–040 companions | VIS-04 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
 | EDU-05 | EDU | EN-041–050 companions | VIS-05 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
@@ -121,3 +121,8 @@ VIS-05 active (partial): five actual digitally checked local pages EN-041–045;
 VIS-05 remains 5/10 actual local pages and 10/10 teaching drafts. EN-046 image service returned two more RPC errors; no new photo/page. Added advisory anchor geometry checker (scripts/check_anchors.py), using exact v1 font metrics and photo coordinates; scanned 100 anchors on EN-041–045. Four conservative near-label warnings (locker, swimming pool, water bottle, centre circle) reviewed on actual raster crops; all four dots visible. Six synthetic/negative tests passed. Original preview and bundle SHA-256 unchanged. Do not treat this tool as object-identity or full leader-crossing detection; actual photo/raster inspection and locked renderer/checker remain mandatory. Resume EN-046 photo when service is available. VIS-04 remains BLOCKED; no new delivery or physical/listening acceptance.
 
 [Anchor QA](VIS-05-ANCHOR-QA.json) · [Checkpoint](VIS-05-CHECKPOINT.json).
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 active (partial): six actual locally rendered and digitally checked pages EN-041–046; ten teaching drafts in Git (six anchored, four prospective), 120 measured vocabulary anchors, 72 phrases, 36 sentences. EN-046 raw image generation recovered after prior RPC failures. Replaced absent signpost with visible branch; adapted one image-dependent question; retained all phrases, sentences and connected-speech examples. Corrected initial log marker collision and branch anchor, 20 anchors passed advisory with zero warnings; actual Poppler 144 DPI visually inspected. Exact 0.15 pt geometry, extracted teaching text, embedded fonts, 18 raster comparisons and prior 33-member ZIP checks passed; 32 original non-preview members preserved and existing check_anchors.py added. Selected UK dictionary evidence for footbridge, rucksack and binoculars recorded. Resume EN-047 Countryside using existing prospective draft. Whole-volume dictionary/listening/physical acceptance and binary delivery remain pending. VIS-04 remains BLOCKED; remote canonical and audio counts unchanged.
+
+[Checkpoint](VIS-05-CHECKPOINT.json) · [EN-046 QA](VIS-05-EN-046-QA.json) · [Photo queue](VIS-05-PHOTO-QUEUE.md) · [Handoff](handoffs/VIS-05.md).

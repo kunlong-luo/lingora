@@ -138,3 +138,8 @@ python scripts/check_anchors.py scenes/EN-041.json
 ```
 
 Review any warning on the actual rendered page. This tool rejects prospective drafts and coordinates outside the photo; it is not a replacement for check_layout.py or visual QA. The six synthetic/negative tests exercised a covered anchor, marker overlap, photo edge, coincident anchors, prospective input, and invalid coordinate.
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 active (partial): six actual locally rendered and digitally checked pages EN-041–046; ten teaching drafts in Git (six anchored, four prospective), 120 measured vocabulary anchors, 72 phrases, 36 sentences. EN-046 raw image generation recovered after prior RPC failures. Replaced absent signpost with visible branch; adapted one image-dependent question; retained all phrases, sentences and connected-speech examples. Corrected initial log marker collision and branch anchor, 20 anchors passed advisory with zero warnings; actual Poppler 144 DPI visually inspected. Exact 0.15 pt geometry, extracted teaching text, embedded fonts, 18 raster comparisons and prior 33-member ZIP checks passed; 32 original non-preview members preserved and existing check_anchors.py added. Selected UK dictionary evidence for footbridge, rucksack and binoculars recorded. Resume EN-047 Countryside using existing prospective draft. Whole-volume dictionary/listening/physical acceptance and binary delivery remain pending. VIS-04 remains BLOCKED; remote canonical and audio counts unchanged.
+
+[Checkpoint](VIS-05-CHECKPOINT.json) · [EN-046 QA](VIS-05-EN-046-QA.json) · [Photo queue](VIS-05-PHOTO-QUEUE.md) · [Handoff](handoffs/VIS-05.md).
