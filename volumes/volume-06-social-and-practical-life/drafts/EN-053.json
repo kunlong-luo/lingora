@@ -1,0 +1,304 @@
+{
+  "n": 53,
+  "title": "Bank",
+  "ipa": "/bæŋk/",
+  "photo": "EN-053.png",
+  "labels": [
+    [
+      "ATM",
+      "/ˌeɪ tiː ˈem/",
+      [
+        1320,
+        270
+      ],
+      [
+        1210,
+        38
+      ]
+    ],
+    [
+      "monitor",
+      "/ˈmɒnɪtə/",
+      [
+        510,
+        510
+      ],
+      [
+        360,
+        315
+      ]
+    ],
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/",
+      [
+        590,
+        712
+      ],
+      [
+        455,
+        595
+      ]
+    ],
+    [
+      "mouse",
+      "/maʊs/",
+      [
+        830,
+        695
+      ],
+      [
+        750,
+        585
+      ]
+    ],
+    [
+      "card reader",
+      "/ˈkɑːd ˌriːdə/",
+      [
+        972,
+        579
+      ],
+      [
+        870,
+        445
+      ]
+    ],
+    [
+      "cash tray",
+      "/ˈkæʃ treɪ/",
+      [
+        1281,
+        777
+      ],
+      [
+        1320,
+        845
+      ]
+    ],
+    [
+      "banknote",
+      "/ˈbæŋknəʊt/",
+      [
+        1104,
+        737
+      ],
+      [
+        1020,
+        850
+      ]
+    ],
+    [
+      "coins",
+      "/kɔɪnz/",
+      [
+        1206,
+        737
+      ],
+      [
+        1180,
+        630
+      ]
+    ],
+    [
+      "form",
+      "/fɔːm/",
+      [
+        765,
+        807
+      ],
+      [
+        625,
+        910
+      ]
+    ],
+    [
+      "pen",
+      "/pen/",
+      [
+        912,
+        782
+      ],
+      [
+        880,
+        900
+      ]
+    ],
+    [
+      "notebook",
+      "/ˈnəʊtbʊk/",
+      [
+        355,
+        804
+      ],
+      [
+        220,
+        875
+      ]
+    ],
+    [
+      "brochure",
+      "/ˈbrəʊʃə/",
+      [
+        150,
+        620
+      ],
+      [
+        10,
+        330
+      ]
+    ],
+    [
+      "lamp",
+      "/læmp/",
+      [
+        300,
+        340
+      ],
+      [
+        210,
+        150
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "clock",
+      "/klɒk/",
+      [
+        780,
+        129
+      ],
+      [
+        870,
+        100
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        939,
+        402
+      ],
+      [
+        1000,
+        360
+      ]
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        1120,
+        180
+      ],
+      [
+        1040,
+        112
+      ]
+    ],
+    [
+      "door",
+      "/dɔː/",
+      [
+        570,
+        210
+      ],
+      [
+        620,
+        130
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        1380,
+        590
+      ],
+      [
+        1460,
+        645
+      ]
+    ],
+    [
+      "bin",
+      "/bɪn/",
+      [
+        1470,
+        474
+      ],
+      [
+        1490,
+        360
+      ]
+    ],
+    [
+      "barrier",
+      "/ˈbæriə/",
+      [
+        1217,
+        420
+      ],
+      [
+        1165,
+        340
+      ]
+    ]
+  ],
+  "phrases": [
+    "open a bank account",
+    "withdraw cash",
+    "deposit money",
+    "check your balance",
+    "fill in a form",
+    "sign your name",
+    "show your ID",
+    "use the cash machine",
+    "wait in the queue",
+    "speak to a member of staff",
+    "ask for a receipt",
+    "transfer money"
+  ],
+  "adj": [
+    "open - closed",
+    "busy - quiet",
+    "full - empty"
+  ],
+  "prep": [
+    "on the counter",
+    "in the tray",
+    "by the window",
+    "next to the ATM"
+  ],
+  "sent": [
+    "I'd like to open an account.",
+    "Can I withdraw some cash?",
+    "Where is the cash machine?",
+    "Could you help me with this form?",
+    "The coins are in the tray.",
+    "Do I need to show my ID?"
+  ],
+  "cs": [
+    [
+      "I'd like to open‿an account.",
+      "Link open‿an; an /ən/."
+    ],
+    [
+      "Where‿is the cash machine?",
+      "Linking /r/ before is."
+    ],
+    [
+      "The coins‿are‿in the tray.",
+      "Link coins‿are; weak are /ər/ before in."
+    ]
+  ],
+  "q": [
+    "Where is the ATM?",
+    "What is in the tray?",
+    "How do you ask for help?"
+  ],
+  "challenge": "Describe the bank and ask for cash.",
+  "volume": "SOCIAL & PRACTICAL LIFE"
+}

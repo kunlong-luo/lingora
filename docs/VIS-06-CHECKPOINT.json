@@ -1,12 +1,12 @@
 {
   "task": "VIS-06",
   "status": "ACTIVE — partial",
-  "base_commit": "9e4c386039859f4b96db6bfeb299c50df738063a",
+  "base_commit": "125b19f1598166ca71df61e69e7f1f86fff522ee",
   "owner_scope": "VIS-05 explicitly suspended; preserve all earlier source and binary records",
   "counts": {
-    "local_photos": 2,
-    "local_single_page_pdfs": 2,
-    "remote_anchored_drafts": 2,
+    "local_photos": 3,
+    "local_single_page_pdfs": 3,
+    "remote_anchored_drafts": 3,
     "remote_canonical_scenes": 0,
     "remote_photos": 0,
     "remote_full_visual_pdf": 0
@@ -25,7 +25,7 @@
     {
       "scene": "EN-053",
       "title": "Bank",
-      "status": "planned"
+      "status": "local digitally checked sample; source draft in Git"
     },
     {
       "scene": "EN-054",
@@ -63,21 +63,21 @@
       "status": "planned"
     }
   ],
-  "next_scene": "EN-053",
+  "next_scene": "EN-054",
   "local_bundle": {
-    "name": "Lingora_VIS-06_EN-051-052_samples.zip",
-    "bytes": 25451248,
-    "sha256": "f087cb05010d106cfe068fb9d0343de5f371813e9e06884ff505eeec76111e4b",
-    "git_blob": "e4ad686c9609234d81aabf4854fb2ab59e26c268",
-    "members": 15,
+    "name": "Lingora_VIS-06_EN-051-053_samples.zip",
+    "bytes": 43839727,
+    "sha256": "b6cfb7977be074cb220045658b7603f54d8d42e6fb6e1b63abd411b0483a406e",
+    "git_blob": "cbddc775164f6a0e2478949e9c06568e508c1fbf",
+    "members": 21,
     "crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-06_EN-051-052_Preview_A4.pdf",
-    "bytes": 8929421,
-    "sha256": "603fa1469ee38ba062c0c32d2f6bbafa7929630d105ef7b49d2e7eb8f037d6d4",
-    "git_blob": "2a52bba6aa0670b4a712f7cdeb45959baebf027b",
-    "pages": 2
+    "name": "Lingora_Volume-06_EN-051-053_Preview_A4.pdf",
+    "bytes": 13484272,
+    "sha256": "df86ee013d098fc6bb03d89271890ba45597e862d5d82873fbbfccb21019cc28",
+    "git_blob": "437fa3e149d7b6db3c7c8fe1d95759e8b5346169",
+    "pages": 3
   },
   "assets": [
     {
@@ -156,31 +156,60 @@
       "sha256": "99a232d1448cb30cffd7209999c7cc15fb290546155984c252861fc92d6f7b3a",
       "git_blob": "97b973ec87f97fed46aa3707a17fd98d4dc2d3fc",
       "remote_path": null
+    },
+    {
+      "path": "photos/EN-053.png",
+      "bytes": 2435239,
+      "sha256": "a052d7384c8507419df5910d56c4be38c2e972a58ae5f1744f35564e77662ded",
+      "git_blob": "b0005f61d81a5a3804e22221176eab518a451a79",
+      "remote_path": null
+    },
+    {
+      "path": "scenes/EN-053.json",
+      "bytes": 3981,
+      "sha256": "db4ca537c6b06d25f107d7cb336b8e6ceeecfcd2894c625988e4a96a4338f172",
+      "git_blob": "b1b409c117303f182361fa4ba22d931e231d5d26",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/EN-053.json"
+    },
+    {
+      "path": "render/EN-053.pdf",
+      "bytes": 4569443,
+      "sha256": "db257afda889b2729c438a6732720aa05655b669fa84c31c8398da64faf6786b",
+      "git_blob": "851decd845b7c656f161cadc18547bdffe457910",
+      "remote_path": null
+    },
+    {
+      "path": "review/EN-053.png",
+      "bytes": 1356899,
+      "sha256": "32431ed568638fb5cafb0fa52903373f12d955c8b9ff804865a525e33ebed3ce",
+      "git_blob": "d4ea7ad8ecedc87723ac4b83680f26aec325b9cf",
+      "remote_path": null
     }
   ],
-  "qa_record": "docs/VIS-06-EN-052-QA.json",
+  "qa_record": "docs/VIS-06-EN-053-QA.json",
   "blockers": [
-    "Exact binary transfer to GitHub not available in this run: container cannot resolve github.com; connector accepts base64 text but not exported file references. No binary upload claimed.",
+    "Binary transfer to GitHub remains pending; previous container network restriction and connector lacks file-reference upload. No binary transfer attempted in this batch.",
     "Whole-volume editorial, independent dictionary, physical print, applicable listening, rights/release and canonical pairing pending."
   ],
-  "next_task": "VIS-06 recover exact two-scene ZIP, preserve all members, produce independent EN-053 Bank photograph, adapt visible vocabulary, render and check.",
+  "next_task": "VIS-06 recover exact three-scene ZIP, preserve all 21 members, produce independent EN-054 Hotel image, match visible vocabulary, render and inspect.",
   "previous_bundle": {
-    "name": "Lingora_VIS-06_EN-051_sample.zip",
-    "bytes": 10911198,
-    "sha256": "36f9dd769237b4822c39cf9e9eb7a103077c4c45927adba3110b55f40463bb82",
-    "git_blob": "4941f99fb916f725b1b4702ecd5c7c4951bea1cd",
-    "members": 9,
+    "name": "Lingora_VIS-06_EN-051-052_samples.zip",
+    "bytes": 25451248,
+    "sha256": "f087cb05010d106cfe068fb9d0343de5f371813e9e06884ff505eeec76111e4b",
+    "git_blob": "e4ad686c9609234d81aabf4854fb2ab59e26c268",
+    "members": 15,
     "crc": "pass"
   },
   "previous_preview": {
-    "name": "Lingora_Volume-06_EN-051_Preview_A4.pdf",
-    "bytes": 4417657,
-    "sha256": "0dc41b39336bd46ed7628b7037cf67e4c2520eac9cd99f19140a485cd10be596",
-    "git_blob": "27ab63591a12e0317c2cb29fd77eec5399a2e91b",
-    "pages": 1
+    "name": "Lingora_Volume-06_EN-051-052_Preview_A4.pdf",
+    "bytes": 8929421,
+    "sha256": "603fa1469ee38ba062c0c32d2f6bbafa7929630d105ef7b49d2e7eb8f037d6d4",
+    "git_blob": "2a52bba6aa0670b4a712f7cdeb45959baebf027b",
+    "pages": 2
   },
   "qa_records": [
     "docs/VIS-06-EN-051-QA.json",
-    "docs/VIS-06-EN-052-QA.json"
+    "docs/VIS-06-EN-052-QA.json",
+    "docs/VIS-06-EN-053-QA.json"
   ]
 }
