@@ -1,0 +1,89 @@
+{
+  "scope": "Advisory anchor visibility geometry check for existing VIS-05 EN-041–045",
+  "date": "2026-12-14",
+  "base_commit": "a98e8cb09587f203108def4680bec67ef9cb7ae4",
+  "script": {
+    "path": "scripts/check_anchors.py",
+    "sha256": "cdbb8b74f7693ec7dd561a8cd833c379191fee23c8b6771f85fdb7a932072d58",
+    "git_blob": "8f62268a40b6f8fa49127182fab41f6ab74af0d6"
+  },
+  "locked_renderer_git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+  "method": "Reproduce renderer font metrics, clamped label rectangles, anchor dot radii and numbered marker radii in PDF point coordinates. Conservative bounding rectangles, not exact rounded outlines; warnings require actual raster review.",
+  "results": [
+    {
+      "scene": "EN-041",
+      "anchors": 20,
+      "warnings": []
+    },
+    {
+      "scene": "EN-042",
+      "anchors": 20,
+      "warnings": [
+        {
+          "kind": "anchor_touches_label",
+          "word": "locker",
+          "other": "locker"
+        }
+      ]
+    },
+    {
+      "scene": "EN-043",
+      "anchors": 20,
+      "warnings": [
+        {
+          "kind": "anchor_touches_label",
+          "word": "swimming pool",
+          "other": "swimming pool"
+        },
+        {
+          "kind": "anchor_touches_label",
+          "word": "water bottle",
+          "other": "water bottle"
+        }
+      ]
+    },
+    {
+      "scene": "EN-044",
+      "anchors": 20,
+      "warnings": [
+        {
+          "kind": "anchor_touches_label",
+          "word": "centre circle",
+          "other": "litter bin"
+        }
+      ]
+    },
+    {
+      "scene": "EN-045",
+      "anchors": 20,
+      "warnings": []
+    }
+  ],
+  "summary": {
+    "scenes": 5,
+    "anchors": 100,
+    "warnings": 4,
+    "anchor_centres_inside_labels": 0,
+    "actual_crop_review": "All four dots remain visible in 144 DPI Poppler output enlarged for inspection. EN-044 centre circle dot is close to litter bin box, but its leader to centre circle is visible. Retain original pages; aim for more clearance on new pages.",
+    "tests_passed": 6
+  },
+  "synthetic_tests": [
+    "covered_by_another_label",
+    "marker_overlap",
+    "edge",
+    "same_anchor",
+    "prospective_rejected",
+    "invalid_coord_rejected"
+  ],
+  "source_json_git_blobs": [
+    "383f5c9fb2d7c7e2c4f93ed61a0649a08a01ad95",
+    "3482e0d77cb58c518e9bdc49ce9a1b56d148dc74",
+    "ee024f3c4a3716fa8dcef0f8525f362dc311e626",
+    "bffada5c42a03a7027976e6e4064d0c36f9a0aa0",
+    "6e3cd10a3e180fd80bbf09282fcaec714d4750a1"
+  ],
+  "original_bundle_sha256": "e6e06fec165f7000830612fb499e05b9adeb626d3092fa656a893129c5ae28ab",
+  "original_preview_sha256": "4812cce17c75698f073fe2a62ddf6fc7c34f131877f3b8abeac970ea50a56f43",
+  "image_service": "Two EN-046 requests returned RPC errors again; no new photo",
+  "limitations": "Geometry advisory only. Does not establish object identity, detect every leader-line crossing, replace locked renderer collision checks, or prove physical print quality. No source or PDF modification, new page, binary transfer, listening or physical acceptance."
+}

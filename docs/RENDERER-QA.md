@@ -125,3 +125,16 @@ VIS-05 is active (partial): five locally rendered and digitally checked pages EN
 VIS-05 active (partial): five actual digitally checked local pages EN-041–045; ten teaching drafts in Git (five measured/anchored, five prospective). Two EN-046 raw-image generation requests returned RPC errors, so no new photo, anchor set or page accepted. Prepared EN-046–050 English-only prospective drafts with 100 candidate words, 60 phrases, 30 sentences, 15 connected-speech examples and 20 alternative words; counts, unique words and all 15 sentence matches passed. Six selected UK IPA entries evidenced; no full dictionary or new layout acceptance. Existing 33-member bundle SHA-256/CRC and existing five-page PDF SHA-256/exact 0.15 pt geometry revalidated. Original files unchanged. Resume EN-046 photo, adapt prospective vocabulary to actual visible objects, then render. VIS-04 stays BLOCKED; no change to remote canonical, binary or audio counts.
 
 [Checkpoint](VIS-05-CHECKPOINT.json) · [Draft QA](VIS-05-DRAFT-QA.json) · [Photo queue](VIS-05-PHOTO-QUEUE.md) · [Handoff](handoffs/VIS-05.md).
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 remains 5/10 actual local pages and 10/10 teaching drafts. EN-046 image service returned two more RPC errors; no new photo/page. Added advisory anchor geometry checker (scripts/check_anchors.py), using exact v1 font metrics and photo coordinates; scanned 100 anchors on EN-041–045. Four conservative near-label warnings (locker, swimming pool, water bottle, centre circle) reviewed on actual raster crops; all four dots visible. Six synthetic/negative tests passed. Original preview and bundle SHA-256 unchanged. Do not treat this tool as object-identity or full leader-crossing detection; actual photo/raster inspection and locked renderer/checker remain mandatory. Resume EN-046 photo when service is available. VIS-04 remains BLOCKED; no new delivery or physical/listening acceptance.
+
+[Anchor QA](VIS-05-ANCHOR-QA.json) · [Checkpoint](VIS-05-CHECKPOINT.json).
+
+Run the optional pre-render geometry advisory alongside the unchanged locked scripts:
+
+```sh
+python scripts/check_anchors.py scenes/EN-041.json
+```
+
+Review any warning on the actual rendered page. This tool rejects prospective drafts and coordinates outside the photo; it is not a replacement for check_layout.py or visual QA. The six synthetic/negative tests exercised a covered anchor, marker overlap, photo edge, coincident anchors, prospective input, and invalid coordinate.

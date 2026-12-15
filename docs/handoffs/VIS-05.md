@@ -1,6 +1,6 @@
 # VIS-05 — partial, 2026-12-14
 
-Base main: `6632d5e4a264b165ca3d452183bfbfd0c4030a9b`. Scope only VIS-05. VIS-04 remains BLOCKED; EDU-04 awaits canonical handoff.
+Base main: `a98e8cb09587f203108def4680bec67ef9cb7ae4`. Scope only VIS-05. VIS-04 remains BLOCKED; EDU-04 awaits canonical handoff.
 
 ## Current state — resume EN-046 Hiking trail raw photo
 
@@ -23,5 +23,10 @@ VIS-05 active (partial): five actual digitally checked local pages EN-041–045;
 
 1. Recover exact EN-041–045 files from the 33-member bundle; verify checkpoint hashes, preserve originals.
 2. Generate EN-046 as one independent raw hiking trail photograph when the image service is available. Inspect actual objects; convert the prospective draft into 13 direct labels and seven numbered anchors. Adapt vocabulary and photo-dependent prompts where necessary; never invent coordinates. Follow [photo queue](../VIS-05-PHOTO-QUEUE.md).
-3. Use exact renderer/checker and visually inspect actual page; compile ordered six-page preview and verify earlier assets unchanged.
+3. Run advisory `python scripts/check_anchors.py scenes/EN-046.json`; review warnings. Use exact renderer/checker and visually inspect actual page; compile ordered six-page preview and verify earlier assets unchanged.
 4. Continue same VIS-05 task ID until ten scenes and applicable QA/delivery gates pass. No new EDU/AUD task. Do not repeat blocked VIS-04 staging. Claim actual remote binary transfer only when verified.
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 remains 5/10 actual local pages and 10/10 teaching drafts. EN-046 image service returned two more RPC errors; no new photo/page. Added advisory anchor geometry checker (scripts/check_anchors.py), using exact v1 font metrics and photo coordinates; scanned 100 anchors on EN-041–045. Four conservative near-label warnings (locker, swimming pool, water bottle, centre circle) reviewed on actual raster crops; all four dots visible. Six synthetic/negative tests passed. Original preview and bundle SHA-256 unchanged. Do not treat this tool as object-identity or full leader-crossing detection; actual photo/raster inspection and locked renderer/checker remain mandatory. Resume EN-046 photo when service is available. VIS-04 remains BLOCKED; no new delivery or physical/listening acceptance.
+
+[Anchor QA](../VIS-05-ANCHOR-QA.json) · [Checkpoint](../VIS-05-CHECKPOINT.json).

@@ -1,6 +1,6 @@
 {
   "scope": "VIS-05 Volume 05 Outdoor & Leisure — partial local sample",
-  "base_commit": "6632d5e4a264b165ca3d452183bfbfd0c4030a9b",
+  "base_commit": "a98e8cb09587f203108def4680bec67ef9cb7ae4",
   "counts": {
     "local_photos": 5,
     "local_single_page_pdfs": 5,
@@ -255,7 +255,7 @@
   "blockers": [
     "No verified local-file-to-GitHub binary transfer channel from previous VIS-04 attempts; no new binary transfer claimed.",
     "Full independent dictionary review, physical printing and listening not yet completed.",
-    "EN-046 image generation returned RPC errors twice in this session; no image accepted. Retry a fresh raw-photo request when available."
+    "EN-046 image generation returned RPC errors twice in each of two successive sessions; no photo accepted. Resume once image service works; do not repeat unchanged quality audits."
   ],
   "checks": {
     "prior_assets": "27/27 prior ZIP members identical before assembly; all 26 non-preview members preserved; prior asset hashes and original archive SHA-256 matched",
@@ -270,7 +270,21 @@
       "selected_dictionary_evidence": 6,
       "new_pages": 0
     },
-    "latest_revalidation": "Existing 33-member archive CRC and SHA-256 verified; existing five-page PDF SHA-256 and exact geometry passed. No archive member changed."
+    "latest_revalidation": "Existing 33-member archive CRC and SHA-256 verified; existing five-page PDF SHA-256 and exact geometry passed. No archive member changed.",
+    "anchor_visibility": {
+      "record": "VIS-05-ANCHOR-QA.json",
+      "script": {
+        "path": "scripts/check_anchors.py",
+        "sha256": "cdbb8b74f7693ec7dd561a8cd833c379191fee23c8b6771f85fdb7a932072d58",
+        "git_blob": "8f62268a40b6f8fa49127182fab41f6ab74af0d6"
+      },
+      "scenes": 5,
+      "anchors": 100,
+      "warnings": 4,
+      "visually_reviewed": 4,
+      "synthetic_tests_passed": 6,
+      "original_assets_unchanged": true
+    }
   },
   "prospective_drafts": [
     {
