@@ -245,5 +245,11 @@
     "listening": false,
     "remote_binary": false,
     "rights_release": false
+  },
+  "builder": {
+    "path": "scripts/build_vis05_v12.py",
+    "local_tested_git_blob": "19463cbb165fab5e097e1e264cd77509718ac876",
+    "local_tested_sha256": "36260dcabd562371f0975e8f77bb9b6a1a1a30767f42f287af394cd2bd698a5a",
+    "tests": "syntax and five isolated helper assertions only; real PDF build unexecuted"
   }
 }

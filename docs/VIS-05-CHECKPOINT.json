@@ -455,9 +455,9 @@
   "next_scene": null,
   "remaining": [],
   "blockers": [
-    "Original and revised PDF/photos not delivered to GitHub; verified binary transfer channel needed.",
-    "Physical print, applicable independent listening and rights/release evidence pending.",
-    "Bounded language evidence reviewed: 15 component-only rows disclosed; six approved stress changes await actual render; one candidate retained."
+    "Exact original/v1.1 binary bytes not accessible: Library metadata located, raw materialization refused; no verified VIS-05 remote photo/PDF.",
+    "Actual v1.2 digital render, regression/visual review, and binary delivery pending.",
+    "Physical print, applicable independent listening, rights/release and canonical pairing pending."
   ],
   "checks": {
     "prior_assets": "58/58 prior ZIP members identical before assembly; 57 non-preview members preserved",
@@ -538,7 +538,7 @@
     }
   },
   "prospective_drafts": [],
-  "next_task": "VIS-05 build a separate consolidated v1.2 candidate with six approved IPA changes only after exact v1.1 photo and rendering inputs are available. Verify original hashes, geometry, visual/text parity; then actual delivery/print/listening/rights gates. Do not restart dictionary review without new evidence.",
+  "next_task": "VIS-05 resume when exact v1.1 ZIP becomes readable; execute build_vis05_v12.py against staged v1.2 sources, inspect and verify real PDF, deliver binaries. Do not repeat dictionary review or source preparation.",
   "revision_candidates": [
     {
       "version": "v1.1",
@@ -562,5 +562,13 @@
       "canonical_promotion": false,
       "remote_binary": false
     }
-  ]
+  ],
+  "source_only_revision": {
+    "version": "v1.2",
+    "record": "VIS-05-REVISION-v1.2-SOURCE.json",
+    "sources": 10,
+    "approved_edits_applied": 6,
+    "affected_scenes": 3,
+    "actual_pdf": false
+  }
 }

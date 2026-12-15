@@ -1,16 +1,20 @@
-# VIS-05 — bounded language review closed, render pending
+# VIS-05 — v1.2 source-only candidate; render blocked
 
-Base main: `840b4d0a554061389162dc206df9b4525f4285a7`. VIS-04 remains BLOCKED; no canonical promotion.
+Source snapshot commit: `8a4739319de9cec7a01d2359b84c9ad503200a6a`.
 
 
-## VIS-05 bounded final reference review and stress adjudication — 2026-12-14
+## VIS-05 v1.2 source preparation and recovery checkpoint
 
-All 43 previously outstanding vocabulary pairs reviewed: 28 newly recorded complete-entry UK IPA matches (37 occurrences), 7 new component-only records, 8 prior lemma/component records retained. Cumulative 144/159 whole-entry records (184/200 occurrences), 15 component/lemma-only, zero without either. These are evidence coverage counts, not exact stress-match or independent listener certification. Nine of ten title whole-expression references (eight dictionary plus Pearson teaching-publisher word list verified in PDF screenshot, basketball court; secondary stress editorial), hiking trail component-only. Seven stress candidates adjudicated: adopt six Cambridge-supported forms (foam roller, exercise ball, centre circle, halfway line, hiking boot, wildflower), retain beach umbrella current form because the alternative is not mandatory and its explicit IPA was not re-established in this batch. All seven preconditions verified against exact v1.1 Git blobs and word/IPA pairs. No source, photo or PDF changed; no v1.2 yet. Bounded editorial evidence review closed; do not repeat broad dictionary searches. Next: obtain exact original inputs, apply only six approved changes in a separately versioned render with regression QA, then actual binary delivery, physical print, applicable listening, rights/release and canonical pairing. VIS-04 remains BLOCKED; no new visual/audio counts.
+Prepared ten separate v1.2 scene JSON snapshots, verified all ten base Git blob IDs, and applied exactly six approved IPA substitutions on EN-042, EN-044 and EN-046; seven unchanged source files byte-identical. Beach umbrella and all other teaching text, anchors and photo references preserved. Library metadata located the exact-size original and v1.1 archives/PDFs, but raw-byte materialization was refused; GitHub has no VIS-05 release or listed artifact, and the sampled EN-041 photo blob returned 404. No original binary SHA-256 revalidation, render, visual QA or binary upload occurred. Added a fail-closed reproducible builder with local syntax and five isolated helper assertions; full real-input execution pending. See docs/VIS-05-REVISION-v1.2-SOURCE.json and scripts/build_vis05_v12.py. VIS-05 remains BLOCKED on exact original bytes and release gates; no new dictionary review or generated replacement images. VIS-04 unchanged.
 
-## Resume
+## Resume only with new binary access
 
-1. Obtain exact original/v1.1 photo and renderer inputs; validate against [checkpoint](../VIS-05-CHECKPOINT.json) and [revision manifest](../VIS-05-REVISION-v1.1.json).
-2. Apply the six approved changes in [proposal register](../VIS-05-IPA-PROPOSALS.json) to a separate v1.2 source candidate. Preserve v1.0/v1.1. Render and inspect actual PDF; compare all unaffected pages and extracted teaching text, geometry and hashes.
-3. Actual transfer, paper print, applicable listening, rights/release and canonical pairing remain open. Do not mark VIS-05 DONE or start another task automatically. Component-only evidence is a disclosed editorial limitation, not a reason for endless dictionary searches.
+The exact v1.1 ZIP is listed in the English Library as `Lingora_VIS-05_EN-041-050_v1.1_source.zip` (118477770 bytes); expected SHA-256 `a76524f214cce49e5324c6f99cda4aa4c435574feee7f3a1770d3a4f647bf9a2`. If raw access is restored, recover that file unchanged (or an explicit original attachment). Do not regenerate photos or repeat failed metadata queries without a changed access condition.
 
-Full history remains in Git and [progress](../../PROGRESS.md).
+Run from the repository root:
+
+```bash
+python scripts/build_vis05_v12.py /path/to/Lingora_VIS-05_EN-041-050_v1.1_source.zip /path/to/new-v1.2-output
+```
+
+The builder refuses mismatched archive/member/script identities, unexpected JSON edits or failed digital checks. It stages before publishing its local output directory. Inspect the three actual before/after page renders and review fonts and anchor visibility; create the final ZIP, calculate identities, deliver exact bytes and verify remote paths. Physical print, applicable listening, rights/release and canonical pairing remain separate. No dictionary re-review unless genuinely new evidence.
