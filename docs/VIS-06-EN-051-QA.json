@@ -1,0 +1,85 @@
+{
+  "scene": "EN-051",
+  "photo_type": "AI-generated photorealistic illustration; not a named real hospital",
+  "photo_dimensions": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "geometry": "pass at 0.15 pt",
+  "raster_review": "Poppler 144 DPI: all 20 anchors visible and correspond to objects; no visible text clipping; replaced unsupported opposite arrow with hyphen",
+  "anchor_advisory": {
+    "scene": "EN-051",
+    "anchors": 20,
+    "warnings": [],
+    "scope": "geometry advisory; actual photo and raster review still required"
+  },
+  "extracted_fields": {
+    "passed": 77,
+    "total": 77
+  },
+  "connected_speech_matches": 3,
+  "fonts_used": [
+    "NotoSans-Bold",
+    "NotoSans-Regular"
+  ],
+  "fonts_embedded": true,
+  "merged_parity_scales": [
+    1.7,
+    2,
+    3
+  ],
+  "dictionary_evidence": {
+    "Hospital": "https://dictionary.cambridge.org/pronunciation/english/hospital",
+    "stethoscope": "https://dictionary.cambridge.org/pronunciation/english/stethoscope",
+    "blood pressure monitor": "https://dictionary.cambridge.org/pronunciation/english/blood-pressure-monitor",
+    "thermometer": "https://dictionary.cambridge.org/pronunciation/english/thermometer",
+    "wheelchair": "https://dictionary.cambridge.org/bn/pronunciation/english/wheelchair"
+  },
+  "full_independent_dictionary_review": false,
+  "physical_print": false,
+  "listening": false,
+  "remote_binary": false,
+  "assets": {
+    "photos/EN-051.png": {
+      "bytes": 2444853,
+      "sha256": "3f704530d76982e0c6a623dcc56f70eaa706cdc734ec8909d036027dd572fa1b",
+      "git_blob": "4ec54dcd400bad86d1a114cbb20130f21cac58d1"
+    },
+    "scenes/EN-051.json": {
+      "bytes": 4089,
+      "sha256": "e8e9d0c99dec880988575475de4181e91af8b6cd09ef3d58682bbe2b8cf05590",
+      "git_blob": "7724ed3a6dd9000e8848f6d0857c092d45d9ad0c"
+    },
+    "render/EN-051.pdf": {
+      "bytes": 4418342,
+      "sha256": "cc416e80ab3c571c17cd61075e8e642e1e54b05f22a83b2a398ee706f6348734",
+      "git_blob": "5cc026a4fe108472a07e2cc4547889c34d2d71da"
+    },
+    "scripts/render_scene.py": {
+      "bytes": 6050,
+      "sha256": "fb42f7364b34cd4e3f591a9e2da68ad8b8c2dbd32179e40e9643d76651db7bca",
+      "git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b"
+    },
+    "scripts/check_layout.py": {
+      "bytes": 3447,
+      "sha256": "c37aeb2fa03d241a8eafca8ea2c6df711a02344a9b4d5d021afd5728273648cf",
+      "git_blob": "c71bf59c06b77580440e9b085855263752737d44"
+    },
+    "scripts/check_anchors.py": {
+      "bytes": 4042,
+      "sha256": "cdbb8b74f7693ec7dd561a8cd833c379191fee23c8b6771f85fdb7a932072d58",
+      "git_blob": "8f62268a40b6f8fa49127182fab41f6ab74af0d6"
+    },
+    "review/EN-051.png": {
+      "bytes": 1347974,
+      "sha256": "5283fbbda43d07bc0b5dcf599b0fa490ada6802d71b56ace679b714c1df8da0c",
+      "git_blob": "ef34c5bb10642ba149de0ed335c99731d517859c"
+    }
+  },
+  "preview": {
+    "bytes": 4417657,
+    "sha256": "0dc41b39336bd46ed7628b7037cf67e4c2520eac9cd99f19140a485cd10be596",
+    "git_blob": "27ab63591a12e0317c2cb29fd77eec5399a2e91b"
+  }
+}

@@ -16,8 +16,8 @@ Status: READY, BLOCKED, or DONE for the specific scope. Dates below are planning
 | EDU-02 | EDU | EN-013–020 companion drafts | Existing text | DONE | 8 drafts, original sentences matched |
 | EDU-03 | EDU | Review EN-001–020 including 6 existing drafts | EDU-01, EDU-02 | DONE | Dictionary/proofreading, 2 ten-page companion PDFs rendered and inspected |
 | VIS-04 | VIS | EN-031–040 | Locked renderer | BLOCKED (local v1.1 digital/editorial complete; delivery/physical evidence pending) | 10 photos, canonical JSON, label/linguistic QA, 10-page PDF |
-| VIS-05 | VIS | EN-041–050 | Locked renderer | READY (v1.1 local digital complete; 88/159 whole-entry references; seven stress candidates; release pending) | Same |
-| VIS-06 | VIS | EN-051–060 | Locked renderer | READY | Same |
+| VIS-05 | VIS | EN-041–050 | Locked renderer | SUSPENDED/BLOCKED by owner (v1.2 sources complete; exact original binaries unavailable; render/release pending) | Same |
+| VIS-06 | VIS | EN-051–060 | Locked renderer | ACTIVE (EN-051 local digital sample; 1/10; remote binaries pending) | Same |
 | EDU-04 | EDU | EN-031–040 companions | VIS-04 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
 | EDU-05 | EDU | EN-041–050 companions | VIS-05 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
 | EDU-06 | EDU | EN-051–060 companions | VIS-06 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
@@ -176,3 +176,8 @@ All 43 previously outstanding vocabulary pairs reviewed: 28 newly recorded compl
 ## VIS-05 v1.2 source preparation and recovery checkpoint
 
 Prepared ten separate v1.2 scene JSON snapshots, verified all ten base Git blob IDs, and applied exactly six approved IPA substitutions on EN-042, EN-044 and EN-046; seven unchanged source files byte-identical. Beach umbrella and all other teaching text, anchors and photo references preserved. Library metadata located the exact-size original and v1.1 archives/PDFs, but raw-byte materialization was refused; GitHub has no VIS-05 release or listed artifact, and the sampled EN-041 photo blob returned 404. No original binary SHA-256 revalidation, render, visual QA or binary upload occurred. Added a fail-closed reproducible builder with local syntax and five isolated helper assertions; full real-input execution pending. See docs/VIS-05-REVISION-v1.2-SOURCE.json and scripts/build_vis05_v12.py. VIS-05 remains BLOCKED on exact original bytes and release gates; no new dictionary review or generated replacement images. VIS-04 unchanged.
+
+
+## VIS-06 active — owner-authorised switch, 2026-12-14
+
+VIS-05 explicitly SUSPENDED/BLOCKED by owner; retain its exact v1.0/v1.1 metadata, ten v1.2 source snapshots, six applied IPA changes and recovery builder. No repeat of dictionary review or speculative binary work. VIS-04 unchanged. VIS-06 EN-051 Hospital now has one independent AI-generated photorealistic RGB 1536×1024 image, twenty measured anchors, twelve phrases, six sentences, three connected-speech examples, and an actual one-page A4 PDF using the byte-identical locked renderer/checkers. Corrected unsupported adjective-pair arrow glyph to hyphen. Actual Poppler 144 DPI inspected; 0 anchor advisories, 77/77 extracted fields, three source-sentence matches, embedded Noto fonts used by text, 0.15 pt geometry and 3/3 single-to-merged pixel parity. Five selected UK IPA references (title plus four terms); not full independent review. Source JSON in Git; local 9-member ZIP CRC passed, preview 4417657 bytes. Binary photo/PDF not uploaded (container network resolution failed; connector has no file-reference upload); no canonical or release promotion, audio or physical acceptance. Next EN-052 Pharmacy within VIS-06. See docs/VIS-06-CHECKPOINT.json and docs/handoffs/VIS-06.md.

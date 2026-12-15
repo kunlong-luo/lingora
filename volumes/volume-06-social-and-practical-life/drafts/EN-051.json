@@ -1,0 +1,304 @@
+{
+  "n": 51,
+  "title": "Hospital",
+  "ipa": "/ˈhɒspɪtəl/",
+  "photo": "EN-051.png",
+  "labels": [
+    [
+      "exam couch",
+      "/ɪɡˈzæm kaʊtʃ/",
+      [
+        902,
+        485
+      ],
+      [
+        827,
+        630
+      ]
+    ],
+    [
+      "pillow",
+      "/ˈpɪləʊ/",
+      [
+        704,
+        358
+      ],
+      [
+        598,
+        234
+      ]
+    ],
+    [
+      "sheet",
+      "/ʃiːt/",
+      [
+        993,
+        467
+      ],
+      [
+        951,
+        350
+      ]
+    ],
+    [
+      "stethoscope",
+      "/ˈsteθəskəʊp/",
+      [
+        345,
+        850
+      ],
+      [
+        15,
+        897
+      ]
+    ],
+    [
+      "blood pressure monitor",
+      "/ˈblʌd ˌpreʃə ˌmɒnɪtə/",
+      [
+        249,
+        734
+      ],
+      [
+        26,
+        766
+      ]
+    ],
+    [
+      "thermometer",
+      "/θəˈmɒmɪtə/",
+      [
+        592,
+        817
+      ],
+      [
+        540,
+        900
+      ]
+    ],
+    [
+      "wheelchair",
+      "/ˈwiːltʃeə/",
+      [
+        1410,
+        505
+      ],
+      [
+        1220,
+        705
+      ]
+    ],
+    [
+      "drip stand",
+      "/ˈdrɪp stænd/",
+      [
+        1111,
+        306
+      ],
+      [
+        1005,
+        85
+      ]
+    ],
+    [
+      "sink",
+      "/sɪŋk/",
+      [
+        166,
+        497
+      ],
+      [
+        155,
+        395
+      ]
+    ],
+    [
+      "gloves",
+      "/ɡlʌvz/",
+      [
+        286,
+        625
+      ],
+      [
+        230,
+        530
+      ]
+    ],
+    [
+      "tissue box",
+      "/ˈtɪʃuː bɒks/",
+      [
+        100,
+        681
+      ],
+      [
+        16,
+        530
+      ]
+    ],
+    [
+      "bin",
+      "/bɪn/",
+      [
+        1250,
+        502
+      ],
+      [
+        1178,
+        601
+      ]
+    ],
+    [
+      "lamp",
+      "/læmp/",
+      [
+        724,
+        157
+      ],
+      [
+        562,
+        35
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "clock",
+      "/klɒk/",
+      [
+        420,
+        100
+      ],
+      [
+        323,
+        78
+      ]
+    ],
+    [
+      "curtain",
+      "/ˈkɜːtən/",
+      [
+        1190,
+        275
+      ],
+      [
+        1215,
+        100
+      ]
+    ],
+    [
+      "cupboard",
+      "/ˈkʌbəd/",
+      [
+        938,
+        236
+      ],
+      [
+        1000,
+        204
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        428,
+        493
+      ],
+      [
+        380,
+        377
+      ]
+    ],
+    [
+      "stool",
+      "/stuːl/",
+      [
+        715,
+        588
+      ],
+      [
+        616,
+        652
+      ]
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        1375,
+        198
+      ],
+      [
+        1450,
+        155
+      ]
+    ],
+    [
+      "tap",
+      "/tæp/",
+      [
+        105,
+        370
+      ],
+      [
+        143,
+        322
+      ]
+    ]
+  ],
+  "phrases": [
+    "book an appointment",
+    "see a doctor",
+    "wait in the waiting room",
+    "have a check-up",
+    "take your temperature",
+    "check your blood pressure",
+    "listen to your chest",
+    "sit on the chair",
+    "lie on the couch",
+    "open your mouth",
+    "take a deep breath",
+    "feel better"
+  ],
+  "adj": [
+    "clean - dirty",
+    "comfortable - uncomfortable",
+    "well - unwell"
+  ],
+  "prep": [
+    "on the couch",
+    "by the window",
+    "next to the couch",
+    "under the lamp"
+  ],
+  "sent": [
+    "I've got an appointment.",
+    "I don't feel very well.",
+    "Could I see a doctor, please?",
+    "Please sit on the chair.",
+    "The pillow is on the couch.",
+    "There's a wheelchair by the window."
+  ],
+  "cs": [
+    [
+      "I've got‿an appointment.",
+      "Link got‿an; an /ən/."
+    ],
+    [
+      "Could I see‿a doctor, please?",
+      "Link see‿a with an optional /j/ glide."
+    ],
+    [
+      "Please sit‿on the chair.",
+      "Link sit‿on; the /ðə/."
+    ]
+  ],
+  "q": [
+    "Where is the wheelchair?",
+    "What is on the couch?",
+    "How do you ask to see a doctor?"
+  ],
+  "challenge": "Describe the room and ask for help.",
+  "volume": "SOCIAL & PRACTICAL LIFE"
+}

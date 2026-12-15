@@ -18,3 +18,7 @@ python scripts/build_vis05_v12.py /path/to/Lingora_VIS-05_EN-041-050_v1.1_source
 ```
 
 The builder refuses mismatched archive/member/script identities, unexpected JSON edits or failed digital checks. It stages before publishing its local output directory. Inspect the three actual before/after page renders and review fonts and anchor visibility; create the final ZIP, calculate identities, deliver exact bytes and verify remote paths. Physical print, applicable listening, rights/release and canonical pairing remain separate. No dictionary re-review unless genuinely new evidence.
+
+## Owner-authorised suspension
+
+VIS-05 is suspended; retain every original, v1.1/v1.2 source and blocker. VIS-06 is the active independent task. Resume VIS-05 only on verified raw archive access and owner reprioritisation. No dictionary re-review.

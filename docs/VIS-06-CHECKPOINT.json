@@ -1,0 +1,139 @@
+{
+  "task": "VIS-06",
+  "status": "ACTIVE — partial",
+  "base_commit": "dc024df079e573e20117e3ea45b9a1acc15723ce",
+  "owner_scope": "VIS-05 explicitly suspended; preserve all earlier source and binary records",
+  "counts": {
+    "local_photos": 1,
+    "local_single_page_pdfs": 1,
+    "remote_anchored_drafts": 1,
+    "remote_canonical_scenes": 0,
+    "remote_photos": 0,
+    "remote_full_visual_pdf": 0
+  },
+  "scenes": [
+    {
+      "scene": "EN-51",
+      "title": "Hospital",
+      "status": "local digitally checked sample; source draft in Git"
+    },
+    {
+      "scene": "EN-52",
+      "title": "Pharmacy",
+      "status": "planned"
+    },
+    {
+      "scene": "EN-53",
+      "title": "Bank",
+      "status": "planned"
+    },
+    {
+      "scene": "EN-54",
+      "title": "Hotel",
+      "status": "planned"
+    },
+    {
+      "scene": "EN-55",
+      "title": "Barber's shop",
+      "status": "planned"
+    },
+    {
+      "scene": "EN-56",
+      "title": "Post office",
+      "status": "planned"
+    },
+    {
+      "scene": "EN-57",
+      "title": "Repair shop",
+      "status": "planned"
+    },
+    {
+      "scene": "EN-58",
+      "title": "Mobile phone shop",
+      "status": "planned"
+    },
+    {
+      "scene": "EN-59",
+      "title": "Birthday party",
+      "status": "planned"
+    },
+    {
+      "scene": "EN-60",
+      "title": "Dinner with friends",
+      "status": "planned"
+    }
+  ],
+  "next_scene": "EN-052",
+  "local_bundle": {
+    "name": "Lingora_VIS-06_EN-051_sample.zip",
+    "bytes": 10911198,
+    "sha256": "36f9dd769237b4822c39cf9e9eb7a103077c4c45927adba3110b55f40463bb82",
+    "git_blob": "4941f99fb916f725b1b4702ecd5c7c4951bea1cd",
+    "members": 9,
+    "crc": "pass"
+  },
+  "local_preview": {
+    "name": "Lingora_Volume-06_EN-051_Preview_A4.pdf",
+    "bytes": 4417657,
+    "sha256": "0dc41b39336bd46ed7628b7037cf67e4c2520eac9cd99f19140a485cd10be596",
+    "git_blob": "27ab63591a12e0317c2cb29fd77eec5399a2e91b",
+    "pages": 1
+  },
+  "assets": [
+    {
+      "path": "photos/EN-051.png",
+      "bytes": 2444853,
+      "sha256": "3f704530d76982e0c6a623dcc56f70eaa706cdc734ec8909d036027dd572fa1b",
+      "git_blob": "4ec54dcd400bad86d1a114cbb20130f21cac58d1",
+      "remote_path": null
+    },
+    {
+      "path": "scenes/EN-051.json",
+      "bytes": 4089,
+      "sha256": "e8e9d0c99dec880988575475de4181e91af8b6cd09ef3d58682bbe2b8cf05590",
+      "git_blob": "7724ed3a6dd9000e8848f6d0857c092d45d9ad0c",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/EN-051.json"
+    },
+    {
+      "path": "render/EN-051.pdf",
+      "bytes": 4418342,
+      "sha256": "cc416e80ab3c571c17cd61075e8e642e1e54b05f22a83b2a398ee706f6348734",
+      "git_blob": "5cc026a4fe108472a07e2cc4547889c34d2d71da",
+      "remote_path": null
+    },
+    {
+      "path": "scripts/render_scene.py",
+      "bytes": 6050,
+      "sha256": "fb42f7364b34cd4e3f591a9e2da68ad8b8c2dbd32179e40e9643d76651db7bca",
+      "git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b",
+      "remote_path": "scripts/render_scene.py"
+    },
+    {
+      "path": "scripts/check_layout.py",
+      "bytes": 3447,
+      "sha256": "c37aeb2fa03d241a8eafca8ea2c6df711a02344a9b4d5d021afd5728273648cf",
+      "git_blob": "c71bf59c06b77580440e9b085855263752737d44",
+      "remote_path": "scripts/check_layout.py"
+    },
+    {
+      "path": "scripts/check_anchors.py",
+      "bytes": 4042,
+      "sha256": "cdbb8b74f7693ec7dd561a8cd833c379191fee23c8b6771f85fdb7a932072d58",
+      "git_blob": "8f62268a40b6f8fa49127182fab41f6ab74af0d6",
+      "remote_path": "scripts/check_anchors.py"
+    },
+    {
+      "path": "review/EN-051.png",
+      "bytes": 1347974,
+      "sha256": "5283fbbda43d07bc0b5dcf599b0fa490ada6802d71b56ace679b714c1df8da0c",
+      "git_blob": "ef34c5bb10642ba149de0ed335c99731d517859c",
+      "remote_path": null
+    }
+  ],
+  "qa_record": "docs/VIS-06-EN-051-QA.json",
+  "blockers": [
+    "Exact binary transfer to GitHub not available in this run: container cannot resolve github.com; connector accepts base64 text but not exported file references. No binary upload claimed.",
+    "Whole-volume editorial, independent dictionary, physical print, applicable listening, rights/release and canonical pairing pending."
+  ],
+  "next_task": "VIS-06 recover verified EN-051 ZIP before extending combined PDF, produce independent EN-052 Pharmacy image, adapt visible vocabulary, render and check. Preserve the EN-051 exact bytes."
+}
