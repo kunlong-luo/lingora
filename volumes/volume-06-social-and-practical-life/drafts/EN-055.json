@@ -1,0 +1,304 @@
+{
+  "n": 55,
+  "title": "Barber's shop",
+  "ipa": "/ˈbɑːbəz ʃɒp/",
+  "photo": "EN-055.png",
+  "labels": [
+    [
+      "cape",
+      "/keɪp/",
+      [
+        90,
+        360
+      ],
+      [
+        5,
+        75
+      ]
+    ],
+    [
+      "mirror",
+      "/ˈmɪrə/",
+      [
+        475,
+        190
+      ],
+      [
+        400,
+        90
+      ]
+    ],
+    [
+      "barber's chair",
+      "/ˈbɑːbəz tʃeə/",
+      [
+        770,
+        395
+      ],
+      [
+        640,
+        220
+      ]
+    ],
+    [
+      "sink",
+      "/sɪŋk/",
+      [
+        360,
+        414
+      ],
+      [
+        260,
+        270
+      ]
+    ],
+    [
+      "spray bottle",
+      "/ˈspreɪ bɒtəl/",
+      [
+        217,
+        680
+      ],
+      [
+        0,
+        540
+      ]
+    ],
+    [
+      "pump bottle",
+      "/ˈpʌmp bɒtəl/",
+      [
+        375,
+        625
+      ],
+      [
+        310,
+        465
+      ]
+    ],
+    [
+      "shaving brush",
+      "/ˈʃeɪvɪŋ brʌʃ/",
+      [
+        496,
+        648
+      ],
+      [
+        425,
+        540
+      ]
+    ],
+    [
+      "bowl",
+      "/bəʊl/",
+      [
+        600,
+        720
+      ],
+      [
+        570,
+        620
+      ]
+    ],
+    [
+      "razor",
+      "/ˈreɪzə/",
+      [
+        351,
+        862
+      ],
+      [
+        250,
+        935
+      ]
+    ],
+    [
+      "comb",
+      "/kəʊm/",
+      [
+        498,
+        865
+      ],
+      [
+        435,
+        750
+      ]
+    ],
+    [
+      "scissors",
+      "/ˈsɪzəz/",
+      [
+        683,
+        859
+      ],
+      [
+        610,
+        940
+      ]
+    ],
+    [
+      "clippers",
+      "/ˈklɪpəz/",
+      [
+        966,
+        850
+      ],
+      [
+        890,
+        925
+      ]
+    ],
+    [
+      "hairdryer",
+      "/ˈheəˌdraɪə/",
+      [
+        1370,
+        760
+      ],
+      [
+        1260,
+        605
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "towel",
+      "/ˈtaʊəl/",
+      [
+        100,
+        840
+      ],
+      [
+        115,
+        925
+      ]
+    ],
+    [
+      "hairbrush",
+      "/ˈheəbrʌʃ/",
+      [
+        1150,
+        850
+      ],
+      [
+        1150,
+        960
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1160,
+        110
+      ],
+      [
+        1240,
+        180
+      ]
+    ],
+    [
+      "shelf",
+      "/ʃelf/",
+      [
+        950,
+        287
+      ],
+      [
+        1055,
+        250
+      ]
+    ],
+    [
+      "bin",
+      "/bɪn/",
+      [
+        1080,
+        540
+      ],
+      [
+        1145,
+        535
+      ]
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        1440,
+        270
+      ],
+      [
+        1460,
+        165
+      ]
+    ],
+    [
+      "plant",
+      "/plɑːnt/",
+      [
+        1470,
+        420
+      ],
+      [
+        1430,
+        350
+      ]
+    ]
+  ],
+  "phrases": [
+    "book a haircut",
+    "have a haircut",
+    "sit in the chair",
+    "put on a cape",
+    "wash your hair",
+    "trim the sides",
+    "leave the top longer",
+    "take a little off",
+    "tidy up the back",
+    "look in the mirror",
+    "dry your hair",
+    "pay for the haircut"
+  ],
+  "adj": [
+    "long - short",
+    "wet - dry",
+    "neat - messy"
+  ],
+  "prep": [
+    "on the counter",
+    "in front of the mirror",
+    "next to the comb",
+    "by the window"
+  ],
+  "sent": [
+    "I'd like a haircut, please.",
+    "Could you trim the sides?",
+    "Leave the top a bit longer, please.",
+    "Can you take a little off the back?",
+    "The scissors are on the counter.",
+    "How much is a haircut?"
+  ],
+  "cs": [
+    [
+      "I'd like‿a haircut, please.",
+      "Link like‿a; a /ə/."
+    ],
+    [
+      "Leave the top‿a bit longer, please.",
+      "Link top‿a; a /ə/."
+    ],
+    [
+      "How much‿is‿a haircut?",
+      "Link much‿is‿a; a /ə/."
+    ]
+  ],
+  "q": [
+    "Where are the scissors?",
+    "What is next to the comb?",
+    "How do you ask for a haircut?"
+  ],
+  "challenge": "Describe the shop and ask for a trim.",
+  "volume": "SOCIAL & PRACTICAL LIFE"
+}

@@ -1,0 +1,119 @@
+{
+  "scene": "EN-055",
+  "photo_type": "AI-generated photorealistic barber shop, no people or brand",
+  "photo_dimensions": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "geometry": "pass at 0.15 pt",
+  "anchor_advisory": {
+    "scene": "EN-055",
+    "anchors": 20,
+    "warnings": [],
+    "scope": "geometry advisory; actual photo and raster review still required"
+  },
+  "raster_review": "Actual Poppler 144 DPI inspected: all 20 objects matched; bowl label adjusted to avoid overlap with shaving brush; no visible clipping or overlap",
+  "extracted_fields": {
+    "passed": 77,
+    "total": 77
+  },
+  "connected_speech_matches": 3,
+  "fonts_used": [
+    "NotoSans-Bold",
+    "NotoSans-Regular"
+  ],
+  "fonts_embedded_for_teaching_text": true,
+  "dictionary_evidence": [
+    {
+      "word": "barber",
+      "uk_ipa": "/ˈbɑː.bə r/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/barber",
+      "scope": "title component; possessive and phrase stress editorial"
+    },
+    {
+      "word": "hairdryer",
+      "uk_ipa": "/ˈheəˌdraɪ.ə r/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/hairdryer",
+      "scope": "whole word"
+    },
+    {
+      "word": "clippers",
+      "uk_ipa": "/ˈklɪp.əz/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/clippers",
+      "scope": "whole word"
+    },
+    {
+      "word": "scissors",
+      "uk_ipa": "/ˈsɪz.əz/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/scissors",
+      "scope": "whole word"
+    },
+    {
+      "word": "razor",
+      "uk_ipa": "/ˈreɪ.zə r/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/razor",
+      "scope": "whole word"
+    },
+    {
+      "word": "comb",
+      "uk_ipa": "/kəʊm/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/comb",
+      "scope": "whole word"
+    },
+    {
+      "word": "hairbrush",
+      "uk_ipa": "/ˈheə.brʌʃ/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/hairbrush",
+      "scope": "whole word"
+    }
+  ],
+  "full_independent_dictionary_review": false,
+  "physical_print": false,
+  "listening": false,
+  "remote_binary": false,
+  "prior_recovery": {
+    "archive": {
+      "bytes": 66536986,
+      "sha256": "dc8460c68abc4660269f158ff41530e75fd16f33c30c991dab18cde1885a8131",
+      "git_blob": "a7815817fa4541c774217ce01e7fcaa528361990"
+    },
+    "all_prior_zip_members_preserved": 27,
+    "prior_preview": {
+      "bytes": 18270023,
+      "sha256": "286ec09d242655948362e67ab622e1ab0e03de10e075a0334e16c1428ac1a81a",
+      "git_blob": "b54f1925899676d24ec32bd84e06a837ad2a2724"
+    },
+    "prior_page_pixel_checks": 12
+  },
+  "assets": {
+    "photos/EN-055.png": {
+      "bytes": 2538762,
+      "sha256": "6aa1bcda71c999728597ad042515ee652daed89d8ba20574ec51c942098ce45e",
+      "git_blob": "74143400dede137133c3af0d42c374b647edd5d8"
+    },
+    "scenes/EN-055.json": {
+      "bytes": 4044,
+      "sha256": "89bba6cc91291fe2d94759e2915771f1738181de5b024846e48eb846d927042c",
+      "git_blob": "962551e3eb19b41cbd98ff6ea2879a2a26da9bfc"
+    },
+    "render/EN-055.pdf": {
+      "bytes": 5245764,
+      "sha256": "aff1cbb15a34308d98091bc3ab6a7ed8439c1bd6f5db413bf3599e233df8b188",
+      "git_blob": "bd1d5d290e72a52ecdc57c0745398c982c1ea298"
+    },
+    "review/EN-055.png": {
+      "bytes": 1511742,
+      "sha256": "591b6bfd7215761768c7f582aad009a267fa02a5aa32053c75847daec705b19b",
+      "git_blob": "478be0a3c8188c711705367e65f4a76326585666"
+    }
+  },
+  "preview": {
+    "name": "Lingora_Volume-06_EN-051-055_Preview_A4.pdf",
+    "bytes": 23501194,
+    "sha256": "4dc18fa808b10b55bcb54585f6d520fba1c64f0dfe52fb27c3443b1c6fb06d50",
+    "git_blob": "3d2a58124f28efc9cf2b6c120e7fa212f9bd128c",
+    "pages": 5
+  },
+  "single_to_merged_parity": 15
+}
