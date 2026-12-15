@@ -1,0 +1,90 @@
+{
+  "scene": "EN-044",
+  "status": "local digital sample; whole volume and remote binary pending",
+  "photo_provenance": "independent AI-generated photorealistic outdoor basketball court",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found on all four pages; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 21972
+    }
+  ],
+  "visual_review": "Final Poppler 144 DPI reviewed. All 20 visible anchors inspected; no visible label overlap or clipping. Actual centre circle and halfway line used; indistinct additional court markings not labelled.",
+  "language": "All fields editorially reviewed; connected-speech examples source-matched. Explicit UK IPA for backboard, hoop, basketball and court; title compound stress is editorial. Remaining independent dictionary review pending.",
+  "dictionary_evidence": [
+    {
+      "word": "backboard",
+      "uk_ipa": "/ˈbæk.bɔːd/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/backboard"
+    },
+    {
+      "word": "hoop",
+      "uk_ipa": "/huːp/",
+      "url": "https://dictionary.cambridge.org/uk/pronunciation/english/hoop"
+    },
+    {
+      "word": "basketball",
+      "uk_ipa": "/ˈbɑː.skɪt.bɔːl/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/basketball"
+    },
+    {
+      "word": "court",
+      "uk_ipa": "/kɔːt/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/court"
+    }
+  ],
+  "prior_assets": "21/21 prior ZIP members byte-identical before assembly; prior per-scene asset SHA-256 and Git blob checks passed",
+  "combined_preview": "4 pages; geometry passed; 12/12 raster comparisons at 1.7x, 2x, 3x",
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-044.png": {
+      "bytes": 3476490,
+      "sha256": "f17ce95a632579a14afca48499dce30c11585fe36c96f38c132ed9a6757e1fbc",
+      "git_blob": "8184ee02c88c54e59b6496724e0453f9b4d3e0e1"
+    },
+    "scenes/EN-044.json": {
+      "bytes": 3977,
+      "sha256": "9ee7d8dbd880cd262684855ad108d9eff6c4989ecd96c5be66c59d12fcf41289",
+      "git_blob": "bffada5c42a03a7027976e6e4064d0c36f9a0aa0"
+    },
+    "render/EN-044.pdf": {
+      "bytes": 5330630,
+      "sha256": "d3c76564ca5338788f81a023cbcb046053d668b41c514be6038ddf524c45a738",
+      "git_blob": "b7e4046f89424519bb7eb10d9e9a6f0d290d4dec"
+    },
+    "render/EN-044.png": {
+      "bytes": 2147587,
+      "sha256": "895ecf9c18edc3092cb253a0ee35c947b2a36fa09da2465b4dbb6847d8ec98a2",
+      "git_blob": "c1215a1eeca735a11c8f89d5723aae7adb62f510"
+    },
+    "render/EN-044-poppler.png": {
+      "bytes": 1772559,
+      "sha256": "478b2473e23374b054a9fdc4883b749d2d73310cfdea5e7e680372e3488e926e",
+      "git_blob": "a29019472db232a259128f6d1cd1759063aba4db"
+    }
+  }
+}
