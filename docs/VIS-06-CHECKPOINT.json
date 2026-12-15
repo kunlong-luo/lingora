@@ -1,83 +1,83 @@
 {
   "task": "VIS-06",
   "status": "ACTIVE — partial",
-  "base_commit": "dc024df079e573e20117e3ea45b9a1acc15723ce",
+  "base_commit": "9e4c386039859f4b96db6bfeb299c50df738063a",
   "owner_scope": "VIS-05 explicitly suspended; preserve all earlier source and binary records",
   "counts": {
-    "local_photos": 1,
-    "local_single_page_pdfs": 1,
-    "remote_anchored_drafts": 1,
+    "local_photos": 2,
+    "local_single_page_pdfs": 2,
+    "remote_anchored_drafts": 2,
     "remote_canonical_scenes": 0,
     "remote_photos": 0,
     "remote_full_visual_pdf": 0
   },
   "scenes": [
     {
-      "scene": "EN-51",
+      "scene": "EN-051",
       "title": "Hospital",
       "status": "local digitally checked sample; source draft in Git"
     },
     {
-      "scene": "EN-52",
+      "scene": "EN-052",
       "title": "Pharmacy",
-      "status": "planned"
+      "status": "local digitally checked sample; source draft in Git"
     },
     {
-      "scene": "EN-53",
+      "scene": "EN-053",
       "title": "Bank",
       "status": "planned"
     },
     {
-      "scene": "EN-54",
+      "scene": "EN-054",
       "title": "Hotel",
       "status": "planned"
     },
     {
-      "scene": "EN-55",
+      "scene": "EN-055",
       "title": "Barber's shop",
       "status": "planned"
     },
     {
-      "scene": "EN-56",
+      "scene": "EN-056",
       "title": "Post office",
       "status": "planned"
     },
     {
-      "scene": "EN-57",
+      "scene": "EN-057",
       "title": "Repair shop",
       "status": "planned"
     },
     {
-      "scene": "EN-58",
+      "scene": "EN-058",
       "title": "Mobile phone shop",
       "status": "planned"
     },
     {
-      "scene": "EN-59",
+      "scene": "EN-059",
       "title": "Birthday party",
       "status": "planned"
     },
     {
-      "scene": "EN-60",
+      "scene": "EN-060",
       "title": "Dinner with friends",
       "status": "planned"
     }
   ],
-  "next_scene": "EN-052",
+  "next_scene": "EN-053",
   "local_bundle": {
-    "name": "Lingora_VIS-06_EN-051_sample.zip",
-    "bytes": 10911198,
-    "sha256": "36f9dd769237b4822c39cf9e9eb7a103077c4c45927adba3110b55f40463bb82",
-    "git_blob": "4941f99fb916f725b1b4702ecd5c7c4951bea1cd",
-    "members": 9,
+    "name": "Lingora_VIS-06_EN-051-052_samples.zip",
+    "bytes": 25451248,
+    "sha256": "f087cb05010d106cfe068fb9d0343de5f371813e9e06884ff505eeec76111e4b",
+    "git_blob": "e4ad686c9609234d81aabf4854fb2ab59e26c268",
+    "members": 15,
     "crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-06_EN-051_Preview_A4.pdf",
-    "bytes": 4417657,
-    "sha256": "0dc41b39336bd46ed7628b7037cf67e4c2520eac9cd99f19140a485cd10be596",
-    "git_blob": "27ab63591a12e0317c2cb29fd77eec5399a2e91b",
-    "pages": 1
+    "name": "Lingora_Volume-06_EN-051-052_Preview_A4.pdf",
+    "bytes": 8929421,
+    "sha256": "603fa1469ee38ba062c0c32d2f6bbafa7929630d105ef7b49d2e7eb8f037d6d4",
+    "git_blob": "2a52bba6aa0670b4a712f7cdeb45959baebf027b",
+    "pages": 2
   },
   "assets": [
     {
@@ -128,12 +128,59 @@
       "sha256": "5283fbbda43d07bc0b5dcf599b0fa490ada6802d71b56ace679b714c1df8da0c",
       "git_blob": "ef34c5bb10642ba149de0ed335c99731d517859c",
       "remote_path": null
+    },
+    {
+      "path": "photos/EN-052.png",
+      "bytes": 2337722,
+      "sha256": "f13dc8e632c828bd4aa0f1fe4d185fa252304cc71be807fd7815e1869e75c21b",
+      "git_blob": "9086617f4b9662ddb9ac5c8a908b03426576a514",
+      "remote_path": null
+    },
+    {
+      "path": "scenes/EN-052.json",
+      "bytes": 4023,
+      "sha256": "3487a21ead90277fafc037235123e12887ccec8020c6d355cd672fda29429ef4",
+      "git_blob": "6710834eae545c4ccee840d4bdd7ffd740b69848",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/EN-052.json"
+    },
+    {
+      "path": "render/EN-052.pdf",
+      "bytes": 4526357,
+      "sha256": "929d33453afbb60f00cdaf3602c3de90bbcdb9ecba191020a64753c75c01c727",
+      "git_blob": "6a9870be9d1a64976072248e575bb5b06bb4ace0",
+      "remote_path": null
+    },
+    {
+      "path": "review/EN-052.png",
+      "bytes": 1336693,
+      "sha256": "99a232d1448cb30cffd7209999c7cc15fb290546155984c252861fc92d6f7b3a",
+      "git_blob": "97b973ec87f97fed46aa3707a17fd98d4dc2d3fc",
+      "remote_path": null
     }
   ],
-  "qa_record": "docs/VIS-06-EN-051-QA.json",
+  "qa_record": "docs/VIS-06-EN-052-QA.json",
   "blockers": [
     "Exact binary transfer to GitHub not available in this run: container cannot resolve github.com; connector accepts base64 text but not exported file references. No binary upload claimed.",
     "Whole-volume editorial, independent dictionary, physical print, applicable listening, rights/release and canonical pairing pending."
   ],
-  "next_task": "VIS-06 recover verified EN-051 ZIP before extending combined PDF, produce independent EN-052 Pharmacy image, adapt visible vocabulary, render and check. Preserve the EN-051 exact bytes."
+  "next_task": "VIS-06 recover exact two-scene ZIP, preserve all members, produce independent EN-053 Bank photograph, adapt visible vocabulary, render and check.",
+  "previous_bundle": {
+    "name": "Lingora_VIS-06_EN-051_sample.zip",
+    "bytes": 10911198,
+    "sha256": "36f9dd769237b4822c39cf9e9eb7a103077c4c45927adba3110b55f40463bb82",
+    "git_blob": "4941f99fb916f725b1b4702ecd5c7c4951bea1cd",
+    "members": 9,
+    "crc": "pass"
+  },
+  "previous_preview": {
+    "name": "Lingora_Volume-06_EN-051_Preview_A4.pdf",
+    "bytes": 4417657,
+    "sha256": "0dc41b39336bd46ed7628b7037cf67e4c2520eac9cd99f19140a485cd10be596",
+    "git_blob": "27ab63591a12e0317c2cb29fd77eec5399a2e91b",
+    "pages": 1
+  },
+  "qa_records": [
+    "docs/VIS-06-EN-051-QA.json",
+    "docs/VIS-06-EN-052-QA.json"
+  ]
 }

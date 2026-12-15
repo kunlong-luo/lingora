@@ -2,13 +2,13 @@
 
 Photorealistic independent 1536 × 1024 RGB assets; no copied branding or visible personal data. Match vocabulary to actual generated pixels. Preserve the locked renderer. No placeholder images.
 
-- [x] EN-51 Hospital — local photo and digital sample; remote binary pending
-- [ ] EN-52 Pharmacy
-- [ ] EN-53 Bank
-- [ ] EN-54 Hotel
-- [ ] EN-55 Barber's shop
-- [ ] EN-56 Post office
-- [ ] EN-57 Repair shop
-- [ ] EN-58 Mobile phone shop
-- [ ] EN-59 Birthday party
-- [ ] EN-60 Dinner with friends
+- [x] EN-051 Hospital — local photo and digital sample; remote binary pending
+- [x] EN-052 Pharmacy — local photo and digital sample; remote binary pending
+- [ ] EN-053 Bank
+- [ ] EN-054 Hotel
+- [ ] EN-055 Barber's shop
+- [ ] EN-056 Post office
+- [ ] EN-057 Repair shop
+- [ ] EN-058 Mobile phone shop
+- [ ] EN-059 Birthday party
+- [ ] EN-060 Dinner with friends

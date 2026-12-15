@@ -1,0 +1,146 @@
+{
+  "scene": "EN-052",
+  "photo_type": "independent AI-generated photorealistic pharmacy; not an actual named business",
+  "photo_dimensions": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "geometry": "pass at 0.15 pt",
+  "anchor_advisory": {
+    "scene": "EN-052",
+    "anchors": 20,
+    "warnings": [],
+    "scope": "geometry advisory; actual photo and raster review still required"
+  },
+  "raster_review": "Poppler 144 DPI: all 20 anchors reviewed; corrected initial paper bag label overlap; no visible clipping or overlap",
+  "extracted_fields": {
+    "passed": 77,
+    "total": 77
+  },
+  "connected_speech_matches": 3,
+  "fonts_used": [
+    "NotoSans-Bold",
+    "NotoSans-Regular"
+  ],
+  "fonts_embedded_for_teaching_text": true,
+  "dictionary_evidence": [
+    {
+      "word": "pharmacy",
+      "uk_ipa": "/ˈfɑː.mə.si/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/pharmacy",
+      "scope": "title"
+    },
+    {
+      "word": "hand sanitiser",
+      "uk_ipa": "/ˈhænd ˌsæn.ɪ.taɪ.zə r/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/hand-sanitiser",
+      "scope": "whole expression"
+    },
+    {
+      "word": "tablet",
+      "uk_ipa": "/ˈtæb.lət/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/tablet",
+      "scope": "lemma; plural /s/ editorial"
+    },
+    {
+      "word": "bandage",
+      "uk_ipa": "/ˈbæn.dɪdʒ/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/bandage",
+      "scope": "whole word"
+    },
+    {
+      "word": "thermometer",
+      "uk_ipa": "/θəˈmɒm.ɪ.tə r/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/thermometer",
+      "scope": "whole word"
+    },
+    {
+      "word": "scanner",
+      "uk_ipa": "/ˈskæn.ə r/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/scanner",
+      "scope": "whole word"
+    },
+    {
+      "word": "pharmacist",
+      "uk_ipa": "/ˈfɑː.mə.sɪst/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/pharmacist",
+      "scope": "phrase vocabulary"
+    }
+  ],
+  "full_independent_dictionary_review": false,
+  "physical_print": false,
+  "listening": false,
+  "remote_binary": false,
+  "prior_recovery": {
+    "archive": {
+      "bytes": 10911198,
+      "sha256": "36f9dd769237b4822c39cf9e9eb7a103077c4c45927adba3110b55f40463bb82",
+      "git_blob": "4941f99fb916f725b1b4702ecd5c7c4951bea1cd"
+    },
+    "core_assets_verified": 7,
+    "all_prior_zip_members_preserved": 9,
+    "historical_preview_expected": {
+      "bytes": 4417657,
+      "sha256": "0dc41b39336bd46ed7628b7037cf67e4c2520eac9cd99f19140a485cd10be596",
+      "git_blob": "27ab63591a12e0317c2cb29fd77eec5399a2e91b"
+    },
+    "comparison": {
+      "archive_member": {
+        "identity": {
+          "bytes": 4417657,
+          "sha256": "0dc41b39336bd46ed7628b7037cf67e4c2520eac9cd99f19140a485cd10be596",
+          "git_blob": "27ab63591a12e0317c2cb29fd77eec5399a2e91b"
+        },
+        "pixel_matches": [
+          true,
+          true,
+          true
+        ]
+      },
+      "mounted_preview": {
+        "identity": {
+          "bytes": 4442609,
+          "sha256": "61223866840cc1b21533625cbced4bc847aa06b7e781b2c59573476e0c42e371",
+          "git_blob": "a58a23005d901ffb8ed7db1ca279390a69d2e023"
+        },
+        "pixel_matches": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    "merge_source": "verified original single page render/EN-051.pdf"
+  },
+  "assets": {
+    "photos/EN-052.png": {
+      "bytes": 2337722,
+      "sha256": "f13dc8e632c828bd4aa0f1fe4d185fa252304cc71be807fd7815e1869e75c21b",
+      "git_blob": "9086617f4b9662ddb9ac5c8a908b03426576a514"
+    },
+    "scenes/EN-052.json": {
+      "bytes": 4023,
+      "sha256": "3487a21ead90277fafc037235123e12887ccec8020c6d355cd672fda29429ef4",
+      "git_blob": "6710834eae545c4ccee840d4bdd7ffd740b69848"
+    },
+    "render/EN-052.pdf": {
+      "bytes": 4526357,
+      "sha256": "929d33453afbb60f00cdaf3602c3de90bbcdb9ecba191020a64753c75c01c727",
+      "git_blob": "6a9870be9d1a64976072248e575bb5b06bb4ace0"
+    },
+    "review/EN-052.png": {
+      "bytes": 1336693,
+      "sha256": "99a232d1448cb30cffd7209999c7cc15fb290546155984c252861fc92d6f7b3a",
+      "git_blob": "97b973ec87f97fed46aa3707a17fd98d4dc2d3fc"
+    }
+  },
+  "preview": {
+    "name": "Lingora_Volume-06_EN-051-052_Preview_A4.pdf",
+    "bytes": 8929421,
+    "sha256": "603fa1469ee38ba062c0c32d2f6bbafa7929630d105ef7b49d2e7eb8f037d6d4",
+    "git_blob": "2a52bba6aa0670b4a712f7cdeb45959baebf027b",
+    "pages": 2
+  },
+  "single_to_merged_parity": 6
+}

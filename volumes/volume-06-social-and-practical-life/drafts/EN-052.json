@@ -1,0 +1,304 @@
+{
+  "n": 52,
+  "title": "Pharmacy",
+  "ipa": "/ˈfɑːməsi/",
+  "photo": "EN-052.png",
+  "labels": [
+    [
+      "medicine box",
+      "/ˈmedsən bɒks/",
+      [
+        180,
+        65
+      ],
+      [
+        15,
+        125
+      ]
+    ],
+    [
+      "bottle",
+      "/ˈbɒtəl/",
+      [
+        404,
+        80
+      ],
+      [
+        315,
+        155
+      ]
+    ],
+    [
+      "shelf",
+      "/ʃelf/",
+      [
+        513,
+        248
+      ],
+      [
+        475,
+        155
+      ]
+    ],
+    [
+      "hand sanitiser",
+      "/ˈhænd ˌsænɪtaɪzə/",
+      [
+        77,
+        724
+      ],
+      [
+        10,
+        390
+      ]
+    ],
+    [
+      "paper bag",
+      "/ˈpeɪpə bæɡ/",
+      [
+        313,
+        675
+      ],
+      [
+        230,
+        290
+      ]
+    ],
+    [
+      "tablets",
+      "/ˈtæbləts/",
+      [
+        325,
+        894
+      ],
+      [
+        190,
+        940
+      ]
+    ],
+    [
+      "tube",
+      "/tjuːb/",
+      [
+        548,
+        825
+      ],
+      [
+        425,
+        900
+      ]
+    ],
+    [
+      "bandage",
+      "/ˈbændɪdʒ/",
+      [
+        735,
+        834
+      ],
+      [
+        650,
+        935
+      ]
+    ],
+    [
+      "thermometer",
+      "/θəˈmɒmɪtə/",
+      [
+        963,
+        853
+      ],
+      [
+        850,
+        945
+      ]
+    ],
+    [
+      "basket",
+      "/ˈbɑːskɪt/",
+      [
+        1145,
+        722
+      ],
+      [
+        1210,
+        825
+      ]
+    ],
+    [
+      "card reader",
+      "/ˈkɑːd ˌriːdə/",
+      [
+        991,
+        540
+      ],
+      [
+        890,
+        385
+      ]
+    ],
+    [
+      "monitor",
+      "/ˈmɒnɪtə/",
+      [
+        750,
+        399
+      ],
+      [
+        620,
+        190
+      ]
+    ],
+    [
+      "scanner",
+      "/ˈskænə/",
+      [
+        559,
+        548
+      ],
+      [
+        470,
+        410
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "keyboard",
+      "/ˈkiːbɔːd/",
+      [
+        784,
+        649
+      ],
+      [
+        825,
+        697
+      ]
+    ],
+    [
+      "form",
+      "/fɔːm/",
+      [
+        846,
+        744
+      ],
+      [
+        910,
+        672
+      ]
+    ],
+    [
+      "cabinet",
+      "/ˈkæbɪnət/",
+      [
+        949,
+        298
+      ],
+      [
+        1027,
+        310
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1185,
+        112
+      ],
+      [
+        1075,
+        120
+      ]
+    ],
+    [
+      "chair",
+      "/tʃeə/",
+      [
+        1338,
+        513
+      ],
+      [
+        1455,
+        490
+      ]
+    ],
+    [
+      "bin",
+      "/bɪn/",
+      [
+        1142,
+        541
+      ],
+      [
+        1193,
+        390
+      ]
+    ],
+    [
+      "window",
+      "/ˈwɪndəʊ/",
+      [
+        1420,
+        233
+      ],
+      [
+        1485,
+        295
+      ]
+    ]
+  ],
+  "phrases": [
+    "go to the pharmacy",
+    "speak to a pharmacist",
+    "collect a prescription",
+    "ask for advice",
+    "read the label",
+    "check the price",
+    "ask about side effects",
+    "pay by card",
+    "ask for a receipt",
+    "put it in a bag",
+    "wait at the counter",
+    "check the opening hours"
+  ],
+  "adj": [
+    "open - closed",
+    "cheap - expensive",
+    "full - empty"
+  ],
+  "prep": [
+    "on the counter",
+    "in the basket",
+    "on the shelf",
+    "by the window"
+  ],
+  "sent": [
+    "Could I speak to a pharmacist?",
+    "I have a prescription.",
+    "How much is this, please?",
+    "Can I pay by card?",
+    "The bandage is on the counter.",
+    "Could I have a receipt, please?"
+  ],
+  "cs": [
+    [
+      "I have‿a prescription.",
+      "Link have‿a; a /ə/."
+    ],
+    [
+      "How much‿is this, please?",
+      "Link much‿is."
+    ],
+    [
+      "Could I have‿a receipt, please?",
+      "Link have‿a; a /ə/."
+    ]
+  ],
+  "q": [
+    "What is on the counter?",
+    "Where is the basket?",
+    "How do you ask for advice?"
+  ],
+  "challenge": "Ask for help and buy an item.",
+  "volume": "SOCIAL & PRACTICAL LIFE"
+}
