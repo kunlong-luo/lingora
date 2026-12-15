@@ -1,6 +1,6 @@
 {
   "scope": "VIS-05 bounded editorial language review and automated segment screening; not independent linguist or complete dictionary acceptance",
-  "base_commit": "9dfb06f22a0e6ce4531f130e4ee0bf1a7fc49e72",
+  "base_commit": "97e6cfa940af8b82b1263b0c4bfcffd7f932d8f6",
   "date": "2026-12-14",
   "method": {
     "engine": "eSpeak 1.48.15 en-gb --ipa=3",
@@ -14,15 +14,18 @@
     "occurrences": 200,
     "machine_segment_matches": 145,
     "adjudicated_segment_differences": 14,
-    "whole_entry_reference_records": 79,
-    "whole_entry_reference_occurrences": 101,
-    "no_whole_entry_reference": 80,
+    "whole_entry_reference_records": 88,
+    "whole_entry_reference_occurrences": 113,
+    "no_whole_entry_reference": 71,
     "new_or_rechecked_reference_words": 17,
     "revision_words": 4,
-    "batch_2_new_whole_entry_records": 22,
-    "batch_2_new_whole_entry_occurrences": 29,
-    "batch_2_component_only_records": 4,
-    "batch_2_pending_notation_candidates": 6
+    "batch_2_new_whole_entry_records": 31,
+    "batch_2_new_whole_entry_occurrences": 41,
+    "batch_2_component_only_records": 7,
+    "batch_2_pending_notation_candidates": 7,
+    "without_direct_or_component_record": 64,
+    "title_whole_entry_records": 8,
+    "title_component_records": 2
   },
   "items": [
     {
@@ -122,6 +125,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/barn",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/bɑːn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/barn",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -230,6 +239,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/bench",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/bentʃ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bench",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -247,6 +262,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/bicycle",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/ˈbaɪ.sɪ.k ə l/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bicycle",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -301,6 +322,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/bridge",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/brɪdʒ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bridge",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -318,6 +345,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/bucket",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/ˈbʌk.ɪt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bucket",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -386,6 +419,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/carpet",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/ˈkɑː.pɪt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/carpet",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -420,7 +459,13 @@
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "stress_difference"
       },
-      "proposed_ipa": "/ˌsentə ˈsɜːkəl/"
+      "proposed_ipa": "/ˌsentə ˈsɜːkəl/",
+      "additional_evidence": {
+        "reference_ipa": "/ˌsen.tə ˈsɜː.k ə l/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/centre-circle",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "clock",
@@ -457,6 +502,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/cloud",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/klaʊd/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cloud",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -467,8 +518,14 @@
       ],
       "v1_1_ipa": "/ˈkʌmpəs/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain reference-supported v1.1 form",
+      "evidence": {
+        "reference_ipa": "/ˈkʌm.pəs/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/compass",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "cone",
@@ -550,6 +607,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/cup-holder",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/ˈkʌp ˌhəʊl.də r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cup-holder",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -632,6 +695,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/dumbbell",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/ˈdʌm.bel/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/dumbbell",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -679,7 +748,13 @@
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "secondary_stress_difference"
       },
-      "proposed_ipa": "/ˈeksəsaɪz ˌbɔːl/"
+      "proposed_ipa": "/ˈeksəsaɪz ˌbɔːl/",
+      "additional_evidence": {
+        "reference_ipa": "/ˈek.sə.saɪz ˌbɔːl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/exercise-ball",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "exercise bike",
@@ -800,8 +875,8 @@
       ],
       "v1_1_ipa": "/ˈflɪp flɒps/",
       "screen": "normalized_segment_match",
-      "status": "component_reference_only",
-      "decision": "retain v1.1 provisionally; whole-expression evidence remains pending",
+      "status": "reference_lemma_regular_inflection",
+      "decision": "retain v1.1 regular plural; whole-entry evidence not claimed",
       "component_evidence": {
         "url": "https://dictionary.cambridge.org/pronunciation/english/flip-flop",
         "note": "Singular /ˈflɪp.flɒp/ plus regular voiceless plural /s/; no independent plural entry retrieved.",
@@ -816,8 +891,15 @@
       ],
       "v1_1_ipa": "/ˈflɪpəz/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "reference_lemma_regular_inflection",
+      "decision": "retain v1.1 regular plural; whole-entry evidence not claimed",
+      "component_evidence": {
+        "lemma": "flipper",
+        "reference_ipa": "/ˈflɪp.ə r/",
+        "url": "https://dictionary.cambridge.org/zhs/%E5%8F%91%E9%9F%B3/%E8%8B%B1%E8%AF%AD/flipper",
+        "rule": "Non-rhotic citation form ends in /ə/; regular /z/",
+        "scope": "regular inflection derived from verified singular, not whole plural entry"
+      }
     },
     {
       "word": "flower bed",
@@ -851,7 +933,13 @@
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "stress_difference"
       },
-      "proposed_ipa": "/ˌfəʊm ˈrəʊlə/"
+      "proposed_ipa": "/ˌfəʊm ˈrəʊlə/",
+      "additional_evidence": {
+        "reference_ipa": "/ˌfəʊm ˈrəʊ.lə r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/foam-roller",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "folding table",
@@ -893,8 +981,14 @@
       ],
       "v1_1_ipa": "/ˈfaʊntɪn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain reference-supported v1.1 form",
+      "evidence": {
+        "reference_ipa": "/ˈfaʊn.tɪn/",
+        "url": "https://dictionary.cambridge.org/zht/%E7%99%BC%E9%9F%B3/%E8%8B%B1%E8%AA%9E/fountain",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "gate",
@@ -934,8 +1028,14 @@
       ],
       "v1_1_ipa": "/ˈɡɒɡəlz/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain reference-supported v1.1 form",
+      "evidence": {
+        "reference_ipa": "/ˈɡɒɡ.ə lz/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/goggles",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "grass",
@@ -1015,7 +1115,13 @@
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "stress_difference"
       },
-      "proposed_ipa": "/hɑːfˈweɪ ˌlaɪn/"
+      "proposed_ipa": "/hɑːfˈweɪ ˌlaɪn/",
+      "additional_evidence": {
+        "reference_ipa": "/hɑːfˈweɪ ˌlaɪn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/halfway-line",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "handrail",
@@ -1112,7 +1218,13 @@
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "secondary_stress_difference"
       },
-      "proposed_ipa": "/ˈhaɪkɪŋ ˌbuːt/"
+      "proposed_ipa": "/ˈhaɪkɪŋ ˌbuːt/",
+      "additional_evidence": {
+        "reference_ipa": "/ˈhaɪ.kɪŋ ˌbuːt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/hiking-boot",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "hill",
@@ -1383,8 +1495,14 @@
       ],
       "v1_1_ipa": "/ˈmaʊntɪn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain reference-supported v1.1 form",
+      "evidence": {
+        "reference_ipa": "/ˈmaʊn.tɪn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/mountain",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "mug",
@@ -1515,8 +1633,14 @@
       ],
       "v1_1_ipa": "/ˈpɒpkɔːn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain reference-supported v1.1 form",
+      "evidence": {
+        "reference_ipa": "/ˈpɒp.kɔːn/",
+        "url": "https://dictionary.cambridge.org/vi/pronunciation/english/popcorn",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "post",
@@ -1600,8 +1724,14 @@
       ],
       "v1_1_ipa": "/rəʊ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain reference-supported v1.1 form",
+      "evidence": {
+        "reference_ipa": "/rəʊ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/row",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "noun LINE (row of seats)"
+      }
     },
     {
       "word": "rowing machine",
@@ -1804,6 +1934,12 @@
         "url": "https://dictionary.cambridge.org/pronunciation/english/sleeping-bag",
         "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
         "comparison": "match"
+      },
+      "additional_evidence": {
+        "reference_ipa": "/ˈsliː.pɪŋ ˌbæɡ/",
+        "url": "https://dictionary.cambridge.org/hi/%E0%A4%89%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A4%A3/%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A4%BC%E0%A5%80/sleeping-bag",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
       }
     },
     {
@@ -2050,8 +2186,15 @@
       ],
       "v1_1_ipa": "/taɪlz/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "reference_lemma_regular_inflection",
+      "decision": "retain v1.1 regular plural; whole-entry evidence not claimed",
+      "component_evidence": {
+        "lemma": "tile",
+        "reference_ipa": "/taɪl/",
+        "url": "https://dictionary.cambridge.org/us/dictionary/english/tile",
+        "rule": "Regular /z/ after voiced /l/",
+        "scope": "regular inflection derived from verified singular, not whole plural entry"
+      }
     },
     {
       "word": "torch",
@@ -2075,8 +2218,14 @@
       ],
       "v1_1_ipa": "/taʊəl/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain reference-supported v1.1 form",
+      "evidence": {
+        "reference_ipa": "/taʊəl/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/towel",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "tractor",
@@ -2097,8 +2246,15 @@
       ],
       "v1_1_ipa": "/ˈtreɪnəz/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "reference_lemma_regular_inflection",
+      "decision": "retain v1.1 regular plural; whole-entry evidence not claimed",
+      "component_evidence": {
+        "lemma": "trainer",
+        "reference_ipa": "/ˈtreɪ.nə r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/trainer",
+        "rule": "Non-rhotic citation form ends in /ə/; regular /z/; shoe sense",
+        "scope": "regular inflection derived from verified singular, not whole plural entry"
+      }
     },
     {
       "word": "treadmill",
@@ -2108,8 +2264,14 @@
       ],
       "v1_1_ipa": "/ˈtredmɪl/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain reference-supported v1.1 form",
+      "evidence": {
+        "reference_ipa": "/ˈtred.mɪl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/treadmill",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      }
     },
     {
       "word": "tree",
@@ -2244,8 +2406,15 @@
       ],
       "v1_1_ipa": "/ˈwaɪldflaʊə/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_reference_stress_difference_pending_revision",
+      "decision": "propose dictionary-aligned stress in later consolidated revision; preserve v1.1",
+      "evidence": {
+        "reference_ipa": "/ˈwaɪldˌflaʊə r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/wildflower",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      },
+      "proposed_ipa": "/ˈwaɪldˌflaʊə/"
     },
     {
       "word": "window",
@@ -2296,13 +2465,23 @@
       "scene": "EN-041",
       "title": "Park",
       "ipa": "/pɑːk/",
-      "decision": "retain; editorial review"
+      "decision": "retain matched UK form",
+      "evidence": {
+        "reference_ipa": "/pɑːk/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/park",
+        "origin": "batch 2 retrieved UK IPA"
+      }
     },
     {
       "scene": "EN-042",
       "title": "Gym",
       "ipa": "/dʒɪm/",
-      "decision": "retain; editorial review"
+      "decision": "retain matched UK form",
+      "evidence": {
+        "reference_ipa": "/dʒɪm/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/gym",
+        "origin": "batch 2 retrieved UK IPA"
+      }
     },
     {
       "scene": "EN-043",
@@ -2319,7 +2498,25 @@
       "scene": "EN-044",
       "title": "Basketball court",
       "ipa": "/ˈbɑːskɪtbɔːl ˌkɔːt/",
-      "decision": "retain; editorial review"
+      "decision": "retain; editorial review",
+      "component_evidence": {
+        "components": [
+          {
+            "word": "basketball",
+            "reference_ipa": "/ˈbɑː.skɪt.bɔːl/",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/basketball",
+            "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+          },
+          {
+            "word": "court",
+            "reference_ipa": "/kɔːt/",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/court",
+            "origin": "historical VIS-05 per-scene QA; not necessarily re-fetched this session"
+          }
+        ],
+        "usage_reference": "https://dictionary.cambridge.org/us/example/english/basketball-court",
+        "decision": "retain editorial compound stress; no whole-entry stress evidence"
+      }
     },
     {
       "scene": "EN-045",
@@ -2336,31 +2533,66 @@
       "scene": "EN-046",
       "title": "Hiking trail",
       "ipa": "/ˈhaɪkɪŋ treɪl/",
-      "decision": "retain; editorial review"
+      "decision": "retain; editorial review",
+      "component_evidence": {
+        "components": [
+          {
+            "word": "hiking",
+            "reference_ipa": "/ˈhaɪ.kɪŋ/",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/hiking"
+          },
+          {
+            "word": "trail",
+            "reference_ipa": "/treɪl/",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/trail"
+          }
+        ],
+        "decision": "retain editorial compound stress; no whole-entry stress evidence"
+      }
     },
     {
       "scene": "EN-047",
       "title": "Countryside",
       "ipa": "/ˈkʌntrisaɪd/",
-      "decision": "retain; editorial review"
+      "decision": "retain matched UK form",
+      "evidence": {
+        "reference_ipa": "/ˈkʌn.tri.saɪd/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/countryside",
+        "origin": "batch 2 retrieved UK IPA"
+      }
     },
     {
       "scene": "EN-048",
       "title": "Cinema",
       "ipa": "/ˈsɪnəmə/",
-      "decision": "retain; editorial review"
+      "decision": "retain valid UK /ə/ ending; Cambridge also lists /ɑː/",
+      "evidence": {
+        "reference_ipa": "/ˈsɪn.ə.mə/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cinema",
+        "origin": "batch 2 retrieved UK IPA"
+      }
     },
     {
       "scene": "EN-049",
       "title": "Zoo",
       "ipa": "/zuː/",
-      "decision": "retain; editorial review"
+      "decision": "retain matched UK form",
+      "evidence": {
+        "reference_ipa": "/zuː/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/zoo",
+        "origin": "batch 2 retrieved UK IPA"
+      }
     },
     {
       "scene": "EN-050",
       "title": "Campsite",
       "ipa": "/ˈkæmpsaɪt/",
-      "decision": "retain; editorial review"
+      "decision": "retain matched UK form",
+      "evidence": {
+        "reference_ipa": "/ˈkæmp.saɪt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/campsite",
+        "origin": "batch 2 retrieved UK IPA"
+      }
     }
   ],
   "text_editorial": {
@@ -2373,7 +2605,7 @@
     "prepositions": 40,
     "decision": "Read all ten source pages, retain conversational British spelling and wording. All 30 connected-speech annotations match source sentences as recorded by prior actual volume QA; reviewed weak forms, consonant-vowel linking, linking r and optional stress. Do not imply a single mandatory intonation or audio listening. A1–A2 label refers to teaching format, not certification of every technical term."
   },
-  "limitations": "Recorded whole-entry evidence includes prior records from VIS-04 and VIS-05, not all refreshed in this session. Remaining machine-matched entries editorially retained, not independent dictionary or stress verification; future reviewer can use this finite register. No physical or listening approval. Original v1.0 retained.",
+  "limitations": "Whole-entry evidence includes prior and contemporaneous search results; not all reference forms establish unique mandatory stress. 71 entries lack whole-entry evidence, seven with explicit lemma/component records. Two titles component-only. Seven proposals pending adjudication and rendering. No listening/physical/binary acceptance.",
   "batch_2": {
     "base_commit": "c4c8dab5a055da20f5fd2379b960b1689b97301a",
     "date": "2026-12-14",
@@ -2451,5 +2683,15 @@
     "remaining_without_whole_entry": 80,
     "remaining_without_whole_entry_or_new_component_record": 76,
     "scope": "Evidence-only; no v1.1 source, PDF, photo, manifest hash or acceptance status changes. Whole-entry references do not imply exact IPA/stress matches."
-  }
+  },
+  "updated_date": "2026-12-14",
+  "concurrent_reconciliation": {
+    "base": "97e6cfa940af8b82b1263b0c4bfcffd7f932d8f6",
+    "parallel_candidate": "effa82e7859a72776917534b53709bb181b6b844",
+    "added_unique_whole_entry_records": 9,
+    "combined_batch_new_whole_entries": 31,
+    "rule_or_component_only": 7,
+    "preserved_both_evidence": true
+  },
+  "pending_revision": "VIS-05-IPA-PROPOSALS.json"
 }

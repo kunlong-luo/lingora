@@ -1,6 +1,6 @@
 {
   "scope": "VIS-05 ten local digital pages, bounded editorial review and v1.1 candidate complete; independent evidence and release gates pending",
-  "base_commit": "9dfb06f22a0e6ce4531f130e4ee0bf1a7fc49e72",
+  "base_commit": "97e6cfa940af8b82b1263b0c4bfcffd7f932d8f6",
   "counts": {
     "local_photos": 10,
     "local_single_page_pdfs": 10,
@@ -457,7 +457,7 @@
   "blockers": [
     "Original and revised PDF/photos not delivered to GitHub; verified binary transfer channel needed.",
     "Physical print, applicable independent listening and rights/release evidence pending.",
-    "102 vocabulary pairs lack recorded whole-entry reference; bounded editorial/segment screen complete, not exhaustive independent dictionary or stress acceptance."
+    "71 pairs lack whole-entry evidence; seven have explicit lemma/component support. Seven queued stress proposals are not applied/rendered."
   ],
   "checks": {
     "prior_assets": "58/58 prior ZIP members identical before assembly; 57 non-preview members preserved",
@@ -515,18 +515,22 @@
       "occurrences": 200,
       "normalized_segment_matches": 145,
       "adjudicated_differences": 14,
-      "whole_entry_reference_records": 57,
-      "reference_occurrences": 72,
-      "no_whole_entry_reference": 102,
+      "whole_entry_reference_records": 88,
+      "reference_occurrences": 113,
+      "no_whole_entry_reference": 71,
       "titles_editorially_reviewed": 10,
       "sentences": 60,
       "connected_speech": 30,
       "full_independent_dictionary": false,
-      "listening": false
+      "listening": false,
+      "component_only_records": 7,
+      "title_whole_entry_records": 8,
+      "title_component_records": 2,
+      "pending_revision_words": 7
     }
   },
   "prospective_drafts": [],
-  "next_task": "VIS-05: independent dictionary/stress evidence for 102 entries if required by acceptance standard; actual print, listening, rights and verified binary delivery. Avoid repeated machine screening. VIS-06 independent READY only upon separate task selection.",
+  "next_task": "VIS-05 finish bounded reference evidence for 71 remaining pairs (7 component-supported), adjudicate seven queued stress candidates and consolidate one versioned render. No repeated segment screen. External acceptance/delivery gates pending.",
   "revision_candidates": [
     {
       "version": "v1.1",

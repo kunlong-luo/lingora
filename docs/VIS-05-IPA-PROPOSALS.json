@@ -1,0 +1,779 @@
+{
+  "scope": "VIS-05 batch 2 stress proposal queue; no source modification, no rendering, not v1.2 release",
+  "base_commit": "97e6cfa940af8b82b1263b0c4bfcffd7f932d8f6",
+  "base_revision": "v1.1",
+  "changes": [
+    {
+      "word": "beach umbrella",
+      "scenes": [
+        "EN-045"
+      ],
+      "before": "/ˈbiːtʃ ʌmˌbrelə/",
+      "after": "/biːtʃ ʌmˈbrelə/",
+      "evidence": {
+        "reference_ipa": "/biːtʃ ʌmˈbrɛlə/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/beach-umbrella",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_difference"
+      },
+      "kind": "main_stress_difference",
+      "decision": "review alternative phrase stress before adoption"
+    },
+    {
+      "word": "centre circle",
+      "scenes": [
+        "EN-044"
+      ],
+      "before": "/ˈsentə ˌsɜːkəl/",
+      "after": "/ˌsentə ˈsɜːkəl/",
+      "evidence": {
+        "reference_ipa": "/ˌsen.tə ˈsɜː.k ə l/",
+        "url": "https://dictionary.cambridge.org/dictionary/english/centre-circle",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_difference"
+      },
+      "kind": "main_stress_difference",
+      "decision": "candidate for consolidated revision"
+    },
+    {
+      "word": "exercise ball",
+      "scenes": [
+        "EN-042"
+      ],
+      "before": "/ˈeksəsaɪz bɔːl/",
+      "after": "/ˈeksəsaɪz ˌbɔːl/",
+      "evidence": {
+        "reference_ipa": "/ˈek.sə.saɪz ˌbɔːl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/exercise-ball",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "secondary_stress_difference"
+      },
+      "kind": "secondary_stress_refinement",
+      "decision": "candidate for consolidated revision"
+    },
+    {
+      "word": "foam roller",
+      "scenes": [
+        "EN-042"
+      ],
+      "before": "/ˈfəʊm ˌrəʊlə/",
+      "after": "/ˌfəʊm ˈrəʊlə/",
+      "evidence": {
+        "reference_ipa": "/ˌfəʊm ˈrəʊ.lə r/",
+        "url": "https://dictionary.cambridge.org/dictionary/english/foam-roller",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_difference"
+      },
+      "kind": "main_stress_difference",
+      "decision": "candidate for consolidated revision"
+    },
+    {
+      "word": "halfway line",
+      "scenes": [
+        "EN-044"
+      ],
+      "before": "/ˌhɑːfweɪ ˈlaɪn/",
+      "after": "/hɑːfˈweɪ ˌlaɪn/",
+      "evidence": {
+        "reference_ipa": "/hɑːfˈweɪ ˌlaɪn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/halfway-line",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_difference"
+      },
+      "kind": "main_stress_difference",
+      "decision": "candidate for consolidated revision"
+    },
+    {
+      "word": "hiking boot",
+      "scenes": [
+        "EN-046"
+      ],
+      "before": "/ˈhaɪkɪŋ buːt/",
+      "after": "/ˈhaɪkɪŋ ˌbuːt/",
+      "evidence": {
+        "reference_ipa": "/ˈhaɪ.kɪŋ ˌbuːt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/hiking-boot",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "secondary_stress_difference"
+      },
+      "kind": "secondary_stress_refinement",
+      "decision": "candidate for consolidated revision"
+    },
+    {
+      "word": "wildflower",
+      "scenes": [
+        "EN-046"
+      ],
+      "before": "/ˈwaɪldflaʊə/",
+      "after": "/ˈwaɪldˌflaʊə/",
+      "evidence": {
+        "reference_ipa": "/ˈwaɪldˌflaʊə r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/wildflower",
+        "origin": "batch 2: actual UK IPA search result retrieved 2026-12-14",
+        "scope": "whole-entry UK IPA"
+      },
+      "kind": "secondary_stress_refinement",
+      "decision": "candidate for consolidated revision"
+    }
+  ],
+  "affected_scenes": [
+    "EN-042",
+    "EN-044",
+    "EN-045",
+    "EN-046"
+  ],
+  "validated_preconditions": [
+    {
+      "scene": "EN-042",
+      "word": "exercise ball",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-042.json",
+      "source_git_blob": "110bb28fa7b75bf1f96bd0cdb3f01bc2319a8610",
+      "expected_ipa": "/ˈeksəsaɪz bɔːl/",
+      "proposed_ipa": "/ˈeksəsaɪz ˌbɔːl/"
+    },
+    {
+      "scene": "EN-042",
+      "word": "foam roller",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-042.json",
+      "source_git_blob": "110bb28fa7b75bf1f96bd0cdb3f01bc2319a8610",
+      "expected_ipa": "/ˈfəʊm ˌrəʊlə/",
+      "proposed_ipa": "/ˌfəʊm ˈrəʊlə/"
+    },
+    {
+      "scene": "EN-044",
+      "word": "centre circle",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-044.json",
+      "source_git_blob": "bffada5c42a03a7027976e6e4064d0c36f9a0aa0",
+      "expected_ipa": "/ˈsentə ˌsɜːkəl/",
+      "proposed_ipa": "/ˌsentə ˈsɜːkəl/"
+    },
+    {
+      "scene": "EN-044",
+      "word": "halfway line",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-044.json",
+      "source_git_blob": "bffada5c42a03a7027976e6e4064d0c36f9a0aa0",
+      "expected_ipa": "/ˌhɑːfweɪ ˈlaɪn/",
+      "proposed_ipa": "/hɑːfˈweɪ ˌlaɪn/"
+    },
+    {
+      "scene": "EN-045",
+      "word": "beach umbrella",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-045.json",
+      "source_git_blob": "6e3cd10a3e180fd80bbf09282fcaec714d4750a1",
+      "expected_ipa": "/ˈbiːtʃ ʌmˌbrelə/",
+      "proposed_ipa": "/biːtʃ ʌmˈbrelə/"
+    },
+    {
+      "scene": "EN-046",
+      "word": "hiking boot",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-046.json",
+      "source_git_blob": "c39190f179e9ee3b1d13d81cc0a8b94860fe60bf",
+      "expected_ipa": "/ˈhaɪkɪŋ buːt/",
+      "proposed_ipa": "/ˈhaɪkɪŋ ˌbuːt/"
+    },
+    {
+      "scene": "EN-046",
+      "word": "wildflower",
+      "source_path": "volumes/volume-05-outdoor-and-leisure/revisions/v1.1/scenes/EN-046.json",
+      "source_git_blob": "c39190f179e9ee3b1d13d81cc0a8b94860fe60bf",
+      "expected_ipa": "/ˈwaɪldflaʊə/",
+      "proposed_ipa": "/ˈwaɪldˌflaʊə/"
+    }
+  ],
+  "policy": "Accumulate remaining independently evidenced changes then perform one versioned revision and actual regression QA. No claim that other acceptable stress patterns are inherently wrong. Preserve v1.0 and v1.1.",
+  "pending_pairs": [
+    {
+      "word": "cone",
+      "ipa": "/kəʊn/",
+      "scenes": [
+        "EN-044"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "cow",
+      "ipa": "/kaʊ/",
+      "scenes": [
+        "EN-047"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "scenes": [
+        "EN-048"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "curtain",
+      "ipa": "/ˈkɜːtən/",
+      "scenes": [
+        "EN-048"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "drain",
+      "ipa": "/dreɪn/",
+      "scenes": [
+        "EN-043"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "scenes": [
+        "EN-041"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "dumbbell rack",
+      "ipa": "/ˈdʌmbel ræk/",
+      "scenes": [
+        "EN-042"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "feeder",
+      "ipa": "/ˈfiːdə/",
+      "scenes": [
+        "EN-049"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "fence",
+      "ipa": "/fens/",
+      "scenes": [
+        "EN-044",
+        "EN-047",
+        "EN-049"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "fern",
+      "ipa": "/fɜːn/",
+      "scenes": [
+        "EN-046"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "scenes": [
+        "EN-047"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "flag",
+      "ipa": "/flæɡ/",
+      "scenes": [
+        "EN-045"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "flip-flops",
+      "ipa": "/ˈflɪp flɒps/",
+      "scenes": [
+        "EN-043",
+        "EN-045"
+      ],
+      "component_evidence": true
+    },
+    {
+      "word": "flippers",
+      "ipa": "/ˈflɪpəz/",
+      "scenes": [
+        "EN-043"
+      ],
+      "component_evidence": true
+    },
+    {
+      "word": "folding table",
+      "ipa": "/ˈfəʊldɪŋ teɪbəl/",
+      "scenes": [
+        "EN-050"
+      ],
+      "component_evidence": true
+    },
+    {
+      "word": "gate",
+      "ipa": "/ɡeɪt/",
+      "scenes": [
+        "EN-047",
+        "EN-049"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "gym bag",
+      "ipa": "/ˈdʒɪm bæɡ/",
+      "scenes": [
+        "EN-042"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "hat",
+      "ipa": "/hæt/",
+      "scenes": [
+        "EN-046"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "hay",
+      "ipa": "/heɪ/",
+      "scenes": [
+        "EN-049"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "hedge",
+      "ipa": "/hedʒ/",
+      "scenes": [
+        "EN-041",
+        "EN-044",
+        "EN-047"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "helmet",
+      "ipa": "/ˈhelmɪt/",
+      "scenes": [
+        "EN-041"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "hill",
+      "ipa": "/hɪl/",
+      "scenes": [
+        "EN-047"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "horse",
+      "ipa": "/hɔːs/",
+      "scenes": [
+        "EN-047"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "ladder",
+      "ipa": "/ˈlædə/",
+      "scenes": [
+        "EN-043"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "lane",
+      "ipa": "/leɪn/",
+      "scenes": [
+        "EN-047"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "lane rope",
+      "ipa": "/ˈleɪn rəʊp/",
+      "scenes": [
+        "EN-043"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "lantern",
+      "ipa": "/ˈlæntən/",
+      "scenes": [
+        "EN-050"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "lawn",
+      "ipa": "/lɔːn/",
+      "scenes": [
+        "EN-041"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "lifeguard chair",
+      "ipa": "/ˈlaɪfɡɑːd tʃeə/",
+      "scenes": [
+        "EN-043"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "locker",
+      "ipa": "/ˈlɒkə/",
+      "scenes": [
+        "EN-042"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "log",
+      "ipa": "/lɒɡ/",
+      "scenes": [
+        "EN-046",
+        "EN-050"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "mat",
+      "ipa": "/mæt/",
+      "scenes": [
+        "EN-042"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "mirror",
+      "ipa": "/ˈmɪrə/",
+      "scenes": [
+        "EN-042"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "moss",
+      "ipa": "/mɒs/",
+      "scenes": [
+        "EN-046"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "net",
+      "ipa": "/net/",
+      "scenes": [
+        "EN-044"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "picnic blanket",
+      "ipa": "/ˈpɪknɪk ˌblæŋkɪt/",
+      "scenes": [
+        "EN-041"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "pond",
+      "ipa": "/pɒnd/",
+      "scenes": [
+        "EN-041",
+        "EN-047",
+        "EN-049"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "post",
+      "ipa": "/pəʊst/",
+      "scenes": [
+        "EN-044"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "pump",
+      "ipa": "/pʌmp/",
+      "scenes": [
+        "EN-044"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "railings",
+      "ipa": "/ˈreɪlɪŋz/",
+      "scenes": [
+        "EN-041"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "rock",
+      "ipa": "/rɒk/",
+      "scenes": [
+        "EN-046",
+        "EN-049"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "rocks",
+      "ipa": "/rɒks/",
+      "scenes": [
+        "EN-045"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "sand",
+      "ipa": "/sænd/",
+      "scenes": [
+        "EN-045"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "sea",
+      "ipa": "/siː/",
+      "scenes": [
+        "EN-045"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "seat",
+      "ipa": "/siːt/",
+      "scenes": [
+        "EN-048"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "scenes": [
+        "EN-047"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "shell",
+      "ipa": "/ʃel/",
+      "scenes": [
+        "EN-045"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "shelter",
+      "ipa": "/ˈʃeltə/",
+      "scenes": [
+        "EN-049"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "sign",
+      "ipa": "/saɪn/",
+      "scenes": [
+        "EN-041",
+        "EN-049"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "sky",
+      "ipa": "/skaɪ/",
+      "scenes": [
+        "EN-045"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "sleeping mat",
+      "ipa": "/ˈsliːpɪŋ mæt/",
+      "scenes": [
+        "EN-050"
+      ],
+      "component_evidence": true
+    },
+    {
+      "word": "spade",
+      "ipa": "/speɪd/",
+      "scenes": [
+        "EN-045"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "speaker",
+      "ipa": "/ˈspiːkə/",
+      "scenes": [
+        "EN-048"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "step",
+      "ipa": "/step/",
+      "scenes": [
+        "EN-048"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "straw",
+      "ipa": "/strɔː/",
+      "scenes": [
+        "EN-048"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "straw hat",
+      "ipa": "/ˈstrɔː hæt/",
+      "scenes": [
+        "EN-045"
+      ],
+      "component_evidence": true
+    },
+    {
+      "word": "stream",
+      "ipa": "/striːm/",
+      "scenes": [
+        "EN-046"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "swimming bag",
+      "ipa": "/ˈswɪmɪŋ bæɡ/",
+      "scenes": [
+        "EN-043"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "tent",
+      "ipa": "/tent/",
+      "scenes": [
+        "EN-050"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "scenes": [
+        "EN-048"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "tiles",
+      "ipa": "/taɪlz/",
+      "scenes": [
+        "EN-043"
+      ],
+      "component_evidence": true
+    },
+    {
+      "word": "torch",
+      "ipa": "/tɔːtʃ/",
+      "scenes": [
+        "EN-050"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "tractor",
+      "ipa": "/ˈtræktə/",
+      "scenes": [
+        "EN-047"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "trainers",
+      "ipa": "/ˈtreɪnəz/",
+      "scenes": [
+        "EN-044"
+      ],
+      "component_evidence": true
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "scenes": [
+        "EN-041",
+        "EN-044",
+        "EN-046",
+        "EN-047",
+        "EN-049",
+        "EN-050"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "wall light",
+      "ipa": "/ˈwɔːl laɪt/",
+      "scenes": [
+        "EN-048"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "water container",
+      "ipa": "/ˈwɔːtə kənˌteɪnə/",
+      "scenes": [
+        "EN-050"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "wave",
+      "ipa": "/weɪv/",
+      "scenes": [
+        "EN-045"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "weight plate",
+      "ipa": "/ˈweɪt pleɪt/",
+      "scenes": [
+        "EN-042"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "well",
+      "ipa": "/wel/",
+      "scenes": [
+        "EN-047"
+      ],
+      "component_evidence": false
+    },
+    {
+      "word": "zip",
+      "ipa": "/zɪp/",
+      "scenes": [
+        "EN-050"
+      ],
+      "component_evidence": false
+    }
+  ],
+  "blocked": "Full dictionary/component evidence and stress assessment incomplete, actual binary delivery/print/listening/rights evidence pending",
+  "concurrent_reconciliation": {
+    "base": "97e6cfa940af8b82b1263b0c4bfcffd7f932d8f6",
+    "parallel_candidate": "effa82e7859a72776917534b53709bb181b6b844",
+    "added_unique_whole_entry_records": 9,
+    "combined_batch_new_whole_entries": 31,
+    "rule_or_component_only": 7,
+    "preserved_both_evidence": true
+  }
+}
