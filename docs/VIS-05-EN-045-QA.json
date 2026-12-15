@@ -1,0 +1,95 @@
+{
+  "scene": "EN-045",
+  "status": "local digital sample; whole volume and remote binary pending",
+  "photo_provenance": "independent AI-generated photorealistic beach",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found on all five pages; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 21776
+    }
+  ],
+  "visual_review": "Final Poppler 144 DPI reviewed; cloud anchor refined. All 20 object anchors inspected; no visible label overlap or clipping.",
+  "language": "All fields editorially reviewed; connected-speech examples source-matched. Explicit UK IPA for beach ball, sun cream, sunglasses (changed n to Cambridge broad transcription ŋ), deckchair and beach. Other dictionary review pending.",
+  "dictionary_evidence": [
+    {
+      "word": "beach ball",
+      "uk_ipa": "/ˈbiːtʃ ˌbɔːl/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/beach-ball"
+    },
+    {
+      "word": "sun cream",
+      "uk_ipa": "/ˈsʌn ˌkriːm/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/sun-cream"
+    },
+    {
+      "word": "sunglasses",
+      "uk_ipa": "/ˈsʌŋˌɡlɑː.sɪz/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/sunglasses"
+    },
+    {
+      "word": "deckchair",
+      "uk_ipa": "/ˈdek.tʃeə r/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/deckchair"
+    },
+    {
+      "word": "beach",
+      "uk_ipa": "/biːtʃ/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/beach"
+    }
+  ],
+  "prior_assets": "27/27 prior ZIP members byte-identical before assembly; prior asset SHA-256 and Git blob checks passed; 26 non-preview members retained",
+  "combined_preview": "5 pages; geometry passed; 15/15 raster comparisons at 1.7x, 2x, 3x",
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-045.png": {
+      "bytes": 2911309,
+      "sha256": "0c5d8ffca7d9e9fb516fe93867231872875e0bc17569aa5c015d513b29663fa5",
+      "git_blob": "c9f250c1da287196a576af0db23662b935b60e01"
+    },
+    "scenes/EN-045.json": {
+      "bytes": 4044,
+      "sha256": "c8c4087e8914dd1d1b03e75c8806a5c3dc0ee38ac2c542de9882d52c39bd7471",
+      "git_blob": "6e3cd10a3e180fd80bbf09282fcaec714d4750a1"
+    },
+    "render/EN-045.pdf": {
+      "bytes": 4847230,
+      "sha256": "993a0e8e302b87678a12708996a8303d6b3afcd024e64495aec41250ccf7df0f",
+      "git_blob": "9a11facda40e08084df54f218e74f3f44c2c85ee"
+    },
+    "render/EN-045.png": {
+      "bytes": 1968026,
+      "sha256": "a12e821bf7e9adbb5d906f2a2b142fda95ddece5fc15353baf8fee429202fa11",
+      "git_blob": "13e25486134a7702ac89bcce2d0bccfa369a2a97"
+    },
+    "render/EN-045-poppler.png": {
+      "bytes": 1567797,
+      "sha256": "549c877f00cf0d214248d7d628dbb0ec6a6443d17ce83764b65b0d2edcf0f0cd",
+      "git_blob": "4ba278f62a1649f11e1cf1441049541365e8810b"
+    }
+  }
+}

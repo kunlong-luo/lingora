@@ -16,7 +16,7 @@ Status: READY, BLOCKED, or DONE for the specific scope. Dates below are planning
 | EDU-02 | EDU | EN-013–020 companion drafts | Existing text | DONE | 8 drafts, original sentences matched |
 | EDU-03 | EDU | Review EN-001–020 including 6 existing drafts | EDU-01, EDU-02 | DONE | Dictionary/proofreading, 2 ten-page companion PDFs rendered and inspected |
 | VIS-04 | VIS | EN-031–040 | Locked renderer | BLOCKED (local v1.1 digital/editorial complete; delivery/physical evidence pending) | 10 photos, canonical JSON, label/linguistic QA, 10-page PDF |
-| VIS-05 | VIS | EN-041–050 | Locked renderer | READY (partial; 4/10 local digitally checked) | Same |
+| VIS-05 | VIS | EN-041–050 | Locked renderer | READY (partial; 5/10 local digitally checked) | Same |
 | VIS-06 | VIS | EN-051–060 | Locked renderer | READY | Same |
 | EDU-04 | EDU | EN-031–040 companions | VIS-04 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
 | EDU-05 | EDU | EN-041–050 companions | VIS-05 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
@@ -104,5 +104,10 @@ VIS-05 is active (partial): three locally rendered and digitally checked pages E
 
 ## VIS-05 current execution — 2026-12-14
 VIS-05 is active (partial): four locally rendered and digitally checked pages EN-041–044 (Park, Gym, Swimming pool, Basketball court), 80 vocabulary anchors, 48 phrases, 24 sentences and four matching anchored drafts in Git. EN-044 uses an independent generated 1536×1024 RGB photo; all 20 anchors and actual Poppler output inspected, no visible overlap or clipping. Prior 21-member ZIP SHA-256 verified, all extracted members matched before assembly, and all prior asset hashes matched. New bundle preserves 20 non-preview members and replaces the combined preview. 0.15 pt geometry, teaching text, embedded fonts and 12 raster comparisons passed. Selected UK IPA for backboard, hoop, basketball and court verified; title compound stress editorial. Complete independent dictionary/listening/physical review and remote binary delivery pending. Resume EN-045 Beach; six scenes remain. VIS-04 remains BLOCKED; no change to remote canonical/photo/PDF counts or audio acceptance.
+
+[Checkpoint](VIS-05-CHECKPOINT.json) · [Photo queue](VIS-05-PHOTO-QUEUE.md) · [Handoff](handoffs/VIS-05.md).
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 is active (partial): five locally rendered and digitally checked pages EN-041–045 (Park, Gym, Swimming pool, Basketball court, Beach), 100 vocabulary anchors, 60 phrases, 30 sentences and five matching anchored drafts in Git. EN-045 uses an independent generated 1536×1024 RGB photo; cloud anchor refined and sunglasses IPA adjusted to Cambridge UK /ŋ/ after review. Prior 27-member ZIP SHA-256 verified, all extracted members matched before assembly, and all prior asset hashes matched. New bundle preserves 26 non-preview members and replaces the combined preview. 0.15 pt geometry, teaching text, embedded fonts and 15 raster comparisons passed. Selected UK IPA for beach ball, sun cream, sunglasses, deckchair and beach verified. Complete independent dictionary/listening/physical review and remote binary delivery pending. Resume EN-046 Hiking trail; five scenes remain. VIS-04 remains BLOCKED; no change to remote canonical/photo/PDF counts or audio acceptance.
 
 [Checkpoint](VIS-05-CHECKPOINT.json) · [Photo queue](VIS-05-PHOTO-QUEUE.md) · [Handoff](handoffs/VIS-05.md).

@@ -1,0 +1,304 @@
+{
+  "n": 45,
+  "title": "Beach",
+  "ipa": "/biːtʃ/",
+  "photo": "EN-045.png",
+  "labels": [
+    [
+      "beach umbrella",
+      "/ˈbiːtʃ ʌmˌbrelə/",
+      [
+        410,
+        115
+      ],
+      [
+        20,
+        30
+      ]
+    ],
+    [
+      "cloud",
+      "/klaʊd/",
+      [
+        1050,
+        185
+      ],
+      [
+        800,
+        75
+      ]
+    ],
+    [
+      "sea",
+      "/siː/",
+      [
+        810,
+        330
+      ],
+      [
+        675,
+        270
+      ]
+    ],
+    [
+      "wave",
+      "/weɪv/",
+      [
+        1005,
+        406
+      ],
+      [
+        890,
+        345
+      ]
+    ],
+    [
+      "flag",
+      "/flæɡ/",
+      [
+        1301,
+        223
+      ],
+      [
+        1365,
+        135
+      ]
+    ],
+    [
+      "deckchair",
+      "/ˈdektʃeə/",
+      [
+        505,
+        538
+      ],
+      [
+        490,
+        365
+      ]
+    ],
+    [
+      "beach bag",
+      "/ˈbiːtʃ bæɡ/",
+      [
+        153,
+        705
+      ],
+      [
+        20,
+        460
+      ]
+    ],
+    [
+      "sun cream",
+      "/ˈsʌn ˌkriːm/",
+      [
+        349,
+        800
+      ],
+      [
+        10,
+        900
+      ]
+    ],
+    [
+      "water bottle",
+      "/ˈwɔːtə ˌbɒtəl/",
+      [
+        882,
+        651
+      ],
+      [
+        750,
+        490
+      ]
+    ],
+    [
+      "beach ball",
+      "/ˈbiːtʃ ˌbɔːl/",
+      [
+        1066,
+        652
+      ],
+      [
+        1010,
+        475
+      ]
+    ],
+    [
+      "bucket",
+      "/ˈbʌkɪt/",
+      [
+        1290,
+        705
+      ],
+      [
+        1190,
+        530
+      ]
+    ],
+    [
+      "straw hat",
+      "/ˈstrɔː hæt/",
+      [
+        592,
+        843
+      ],
+      [
+        440,
+        950
+      ]
+    ],
+    [
+      "flip-flops",
+      "/ˈflɪp flɒps/",
+      [
+        1151,
+        939
+      ],
+      [
+        1050,
+        955
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "rocks",
+      "/rɒks/",
+      [
+        1430,
+        310
+      ],
+      [
+        1475,
+        265
+      ]
+    ],
+    [
+      "sand",
+      "/sænd/",
+      [
+        1180,
+        575
+      ],
+      [
+        1140,
+        585
+      ]
+    ],
+    [
+      "spade",
+      "/speɪd/",
+      [
+        1400,
+        780
+      ],
+      [
+        1480,
+        740
+      ]
+    ],
+    [
+      "shell",
+      "/ʃel/",
+      [
+        1468,
+        881
+      ],
+      [
+        1500,
+        950
+      ]
+    ],
+    [
+      "towel",
+      "/taʊəl/",
+      [
+        1000,
+        819
+      ],
+      [
+        1025,
+        845
+      ]
+    ],
+    [
+      "sunglasses",
+      "/ˈsʌŋˌɡlɑːsɪz/",
+      [
+        843,
+        897
+      ],
+      [
+        875,
+        975
+      ]
+    ],
+    [
+      "sky",
+      "/skaɪ/",
+      [
+        1110,
+        60
+      ],
+      [
+        1180,
+        70
+      ]
+    ]
+  ],
+  "phrases": [
+    "go to the beach",
+    "sit in the shade",
+    "put on sun cream",
+    "wear sunglasses",
+    "build a sandcastle",
+    "collect shells",
+    "play with a beach ball",
+    "go for a swim",
+    "walk along the beach",
+    "listen to the waves",
+    "drink some water",
+    "pack your beach bag"
+  ],
+  "adj": [
+    "hot / cool",
+    "wet / dry",
+    "calm / rough"
+  ],
+  "prep": [
+    "on the sand",
+    "in the sea",
+    "under the umbrella",
+    "by the rocks"
+  ],
+  "sent": [
+    "Let's go to the beach.",
+    "Have you got any sun cream?",
+    "Shall we sit in the shade?",
+    "The waves are quite big today.",
+    "Can you pass me my towel?",
+    "I love walking along the beach."
+  ],
+  "cs": [
+    [
+      "Let's GO to the BEACH.",
+      "Weak to /tə/; weak the /ðə/"
+    ],
+    [
+      "Have you got‿any SUN CREAM?",
+      "Linking: got‿any; stress on sun cream"
+    ],
+    [
+      "Shall we sit‿in the SHADE?",
+      "Linking: sit‿in; weak the /ðə/"
+    ]
+  ],
+  "q": [
+    "What is under the umbrella?",
+    "Where are the sunglasses?",
+    "What do you do at the beach?"
+  ],
+  "challenge": "Describe your ideal beach day.",
+  "volume": "OUTDOOR & LEISURE"
+}

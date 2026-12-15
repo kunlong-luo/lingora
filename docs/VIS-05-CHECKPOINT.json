@@ -1,28 +1,28 @@
 {
   "scope": "VIS-05 Volume 05 Outdoor & Leisure — partial local sample",
-  "base_commit": "e46a10b73c2ae7d4dabd3c0ad382d817e4cf57c3",
+  "base_commit": "a056edef2256b3b1c4a51c958f1cf5b0182ca6d7",
   "counts": {
-    "local_photos": 4,
-    "local_single_page_pdfs": 4,
-    "remote_anchored_drafts": 4,
+    "local_photos": 5,
+    "local_single_page_pdfs": 5,
+    "remote_anchored_drafts": 5,
     "remote_canonical_scenes": 0,
     "remote_photos": 0,
     "remote_full_visual_pdf": 0
   },
   "local_bundle": {
-    "name": "Lingora_VIS-05_EN-041-044_samples.zip",
-    "bytes": 63987642,
-    "sha256": "0c4b8cf41cec7042c1d7d89069541f855875d80900c940f14a3450612b9a61b7",
-    "git_blob": "7ee9f409ee9ba7a409f3aa759f3da216c0bfd12e",
-    "members": 27,
+    "name": "Lingora_VIS-05_EN-041-045_samples.zip",
+    "bytes": 78222375,
+    "sha256": "e6e06fec165f7000830612fb499e05b9adeb626d3092fa656a893129c5ae28ab",
+    "git_blob": "b58b38fcf3045739e2d410edf996e55ae6f5f1c7",
+    "members": 33,
     "zip_crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-05_EN-041-044_Preview_A4.pdf",
-    "bytes": 21458717,
-    "sha256": "f15e1966b584c17243a7e9f8eb4fcd0d2c2a6c307c9ac97730d737bb742460c8",
-    "git_blob": "8933f1e5037b6dfab7028603a011c6529dabbd6f",
-    "pages": 4
+    "name": "Lingora_Volume-05_EN-041-045_Preview_A4.pdf",
+    "bytes": 26291354,
+    "sha256": "4812cce17c75698f073fe2a62ddf6fc7c34f131877f3b8abeac970ea50a56f43",
+    "git_blob": "0a9542005ce315599b372bfffaad5d5bf16a892b",
+    "pages": 5
   },
   "assets": [
     {
@@ -175,7 +175,7 @@
       "sha256": "9ee7d8dbd880cd262684855ad108d9eff6c4989ecd96c5be66c59d12fcf41289",
       "git_blob": "bffada5c42a03a7027976e6e4064d0c36f9a0aa0",
       "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-044.json",
-      "remote_status": "draft blob created; verify main after commit"
+      "remote_status": "verified draft in prior main"
     },
     {
       "path": "render/EN-044.pdf",
@@ -200,11 +200,50 @@
       "git_blob": "a29019472db232a259128f6d1cd1759063aba4db",
       "remote_path": null,
       "remote_status": "local only"
+    },
+    {
+      "path": "photos/EN-045.png",
+      "bytes": 2911309,
+      "sha256": "0c5d8ffca7d9e9fb516fe93867231872875e0bc17569aa5c015d513b29663fa5",
+      "git_blob": "c9f250c1da287196a576af0db23662b935b60e01",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "scenes/EN-045.json",
+      "bytes": 4044,
+      "sha256": "c8c4087e8914dd1d1b03e75c8806a5c3dc0ee38ac2c542de9882d52c39bd7471",
+      "git_blob": "6e3cd10a3e180fd80bbf09282fcaec714d4750a1",
+      "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-045.json",
+      "remote_status": "draft blob created; verify main after commit"
+    },
+    {
+      "path": "render/EN-045.pdf",
+      "bytes": 4847230,
+      "sha256": "993a0e8e302b87678a12708996a8303d6b3afcd024e64495aec41250ccf7df0f",
+      "git_blob": "9a11facda40e08084df54f218e74f3f44c2c85ee",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-045.png",
+      "bytes": 1968026,
+      "sha256": "a12e821bf7e9adbb5d906f2a2b142fda95ddece5fc15353baf8fee429202fa11",
+      "git_blob": "13e25486134a7702ac89bcce2d0bccfa369a2a97",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-045-poppler.png",
+      "bytes": 1567797,
+      "sha256": "549c877f00cf0d214248d7d628dbb0ec6a6443d17ce83764b65b0d2edcf0f0cd",
+      "git_blob": "4ba278f62a1649f11e1cf1441049541365e8810b",
+      "remote_path": null,
+      "remote_status": "local only"
     }
   ],
-  "next_scene": "EN-045 Beach",
+  "next_scene": "EN-046 Hiking trail",
   "remaining": [
-    "EN-045",
     "EN-046",
     "EN-047",
     "EN-048",
@@ -216,7 +255,7 @@
     "Full independent dictionary review, physical printing and listening not yet completed."
   ],
   "checks": {
-    "prior_assets": "21/21 prior ZIP members identical before assembly; prior per-scene asset hashes and original archive SHA-256 matched",
-    "combined_preview": "geometry passed, 12/12 raster comparisons"
+    "prior_assets": "27/27 prior ZIP members identical before assembly; all 26 non-preview members preserved; prior asset hashes and original archive SHA-256 matched",
+    "combined_preview": "geometry passed, 15/15 raster comparisons"
   }
 }
