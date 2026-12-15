@@ -1,0 +1,86 @@
+{
+  "scene": "EN-048",
+  "status": "local digital sample; whole volume and remote binary pending",
+  "photo_provenance": "independent AI-generated photorealistic cinema auditorium; blank screen",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found on all eight pages; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 21812
+    }
+  ],
+  "visual_review": "Actual Poppler 144 DPI reviewed; 20 anchors identifiable; no visible overlaps or clipping. Cup is visible, drink contents not visible; replaced drink with ceiling. Third question shortened for fixed panel.",
+  "language": "All phrases, sentences and connected speech retained; selected direct UK dictionary evidence; remaining independent review pending.",
+  "dictionary_evidence": [
+    {
+      "word": "aisle",
+      "uk_ipa": "/aɪl/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/aisle"
+    },
+    {
+      "word": "armrest",
+      "uk_ipa": "/ˈɑːm.rest/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/armrest"
+    },
+    {
+      "word": "handrail",
+      "uk_ipa": "/ˈhænd.reɪl/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/handrail"
+    }
+  ],
+  "prior_assets": "46/46 prior ZIP members identical before assembly; 45 non-preview members preserved",
+  "combined_preview": "8 pages; geometry passed; 24/24 raster comparisons at 1.7x, 2x, 3x",
+  "anchor_advisory": "20 anchors; zero warnings",
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-048.png": {
+      "bytes": 2201087,
+      "sha256": "8b3ccd5dd9777cb78d4f59758071ff53fda2e9accc8da81b987c476fbf8bbb0f",
+      "git_blob": "6d05ed1bba72415ee9b70114b85bee77c7b6c296"
+    },
+    "scenes/EN-048.json": {
+      "bytes": 3968,
+      "sha256": "c8067d4488d96c4fba74459586cad6aafdb521092ef07e538a5d608d476ebb79",
+      "git_blob": "00ddcc543013859225c861401f1fd34f9baa1bd5"
+    },
+    "render/EN-048.pdf": {
+      "bytes": 4226090,
+      "sha256": "15db50dc1a3fc041529c7f34ebea4620db00d6c8daf5a52137ac17353e838d6b",
+      "git_blob": "45db51eaabdde34df351dc71316d8e6101915c64"
+    },
+    "render/EN-048.png": {
+      "bytes": 1772903,
+      "sha256": "9330ad9edd3fc65245e51275be21777b8ce4b1cac43262cee941fd4e8281cb0d",
+      "git_blob": "bb12901d5b88cbec9b563a031e1befa3a79199da"
+    },
+    "render/EN-048-poppler.png": {
+      "bytes": 1262088,
+      "sha256": "5e46aaa1b725b26f0da179ad172c8f74ece7c33020135b746f8148e557edf321",
+      "git_blob": "590770b31167dcd0d4ebad9e0e1b619556eb4650"
+    }
+  }
+}

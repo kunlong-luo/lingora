@@ -1,30 +1,30 @@
 {
   "scope": "VIS-05 Volume 05 Outdoor & Leisure — partial local sample",
-  "base_commit": "52a3219b27405dc33902f54e9994a09c82055bc8",
+  "base_commit": "9a7f53c62342eb8f0b39ea042cd3aeed328880df",
   "counts": {
-    "local_photos": 7,
-    "local_single_page_pdfs": 7,
-    "remote_anchored_drafts": 7,
+    "local_photos": 8,
+    "local_single_page_pdfs": 8,
+    "remote_anchored_drafts": 8,
     "remote_canonical_scenes": 0,
     "remote_photos": 0,
     "remote_full_visual_pdf": 0,
-    "remote_prospective_drafts": 3,
+    "remote_prospective_drafts": 2,
     "remote_total_teaching_drafts": 10
   },
   "local_bundle": {
-    "name": "Lingora_VIS-05_EN-041-047_samples.zip",
-    "bytes": 111964038,
-    "sha256": "67cd84f0e3d6fec3babde904216e28dcf7229ae6ba81b224aa8d61d0997db064",
-    "git_blob": "21eb8288b346fab0f90bae5ee06d52487d1fd1d0",
-    "members": 46,
+    "name": "Lingora_VIS-05_EN-041-048_samples.zip",
+    "bytes": 123960211,
+    "sha256": "e7e3e0f74fe99d16ae388de2e02dc45d71a4b01e8246bb36cb253875539883d3",
+    "git_blob": "cdc46455864da03d4a461d20b2d8a3e56d2066f2",
+    "members": 52,
     "zip_crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-05_EN-041-047_Preview_A4.pdf",
-    "bytes": 37408724,
-    "sha256": "777625e05176876fe88c351a59fa7a50d71db475c48b1fdb1025447169befe51",
-    "git_blob": "f4c8b7bf855e1f1d48cf70aaf1779a666bee5889",
-    "pages": 7
+    "name": "Lingora_Volume-05_EN-041-048_Preview_A4.pdf",
+    "bytes": 41620221,
+    "sha256": "83c634b2aee4f76510a596a2123510dc58384a7392b0861d2f17c6b9a829bdcb",
+    "git_blob": "aabdb0bcc5dc89eb6df27c91db5179d15e990289",
+    "pages": 8
   },
   "assets": [
     {
@@ -305,7 +305,7 @@
       "sha256": "a1c6d344d281c42e8d57d187255161c694b6edbcd503d493e91ba1d15e346d98",
       "git_blob": "3d84726264afb6f77306ca018d28d56c903f286a",
       "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-047.json",
-      "remote_status": "draft blob created; verify main after commit"
+      "remote_status": "verified draft in prior main"
     },
     {
       "path": "render/EN-047.pdf",
@@ -330,11 +330,50 @@
       "git_blob": "85dba64ba9b6a2e6a589ce435f2f35d12e3634c7",
       "remote_path": null,
       "remote_status": "local only"
+    },
+    {
+      "path": "photos/EN-048.png",
+      "bytes": 2201087,
+      "sha256": "8b3ccd5dd9777cb78d4f59758071ff53fda2e9accc8da81b987c476fbf8bbb0f",
+      "git_blob": "6d05ed1bba72415ee9b70114b85bee77c7b6c296",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "scenes/EN-048.json",
+      "bytes": 3968,
+      "sha256": "c8067d4488d96c4fba74459586cad6aafdb521092ef07e538a5d608d476ebb79",
+      "git_blob": "00ddcc543013859225c861401f1fd34f9baa1bd5",
+      "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-048.json",
+      "remote_status": "draft blob created; verify main after commit"
+    },
+    {
+      "path": "render/EN-048.pdf",
+      "bytes": 4226090,
+      "sha256": "15db50dc1a3fc041529c7f34ebea4620db00d6c8daf5a52137ac17353e838d6b",
+      "git_blob": "45db51eaabdde34df351dc71316d8e6101915c64",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-048.png",
+      "bytes": 1772903,
+      "sha256": "9330ad9edd3fc65245e51275be21777b8ce4b1cac43262cee941fd4e8281cb0d",
+      "git_blob": "bb12901d5b88cbec9b563a031e1befa3a79199da",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-048-poppler.png",
+      "bytes": 1262088,
+      "sha256": "5e46aaa1b725b26f0da179ad172c8f74ece7c33020135b746f8148e557edf321",
+      "git_blob": "590770b31167dcd0d4ebad9e0e1b619556eb4650",
+      "remote_path": null,
+      "remote_status": "local only"
     }
   ],
-  "next_scene": "EN-048 Cinema",
+  "next_scene": "EN-049 Zoo",
   "remaining": [
-    "EN-048",
     "EN-049",
     "EN-050"
   ],
@@ -343,8 +382,8 @@
     "Full independent dictionary review, physical printing and listening not yet completed."
   ],
   "checks": {
-    "prior_assets": "40/40 prior ZIP members identical before assembly; 39 non-preview members preserved",
-    "combined_preview": "geometry passed, 21/21 raster comparisons",
+    "prior_assets": "46/46 prior ZIP members identical before assembly; 45 non-preview members preserved",
+    "combined_preview": "geometry passed, 24/24 raster comparisons",
     "draft_preparation": {
       "record": "VIS-05-DRAFT-QA.json",
       "new_drafts": 5,
@@ -355,7 +394,7 @@
       "selected_dictionary_evidence": 6,
       "new_pages": 0
     },
-    "latest_revalidation": "EN-047 completed; seven actual pages passed",
+    "latest_revalidation": "EN-048 completed; eight actual pages passed",
     "anchor_visibility": {
       "record": "VIS-05-ANCHOR-QA.json",
       "script": {
@@ -371,19 +410,12 @@
       "original_assets_unchanged": true
     },
     "latest_anchor_visibility": {
-      "scene": "EN-047",
+      "scene": "EN-048",
       "anchors": 20,
       "warnings": 0
     }
   },
   "prospective_drafts": [
-    {
-      "scene": "EN-048",
-      "title": "Cinema",
-      "git_blob": "5080100eb8cc7773dc979eb576d30719b93b7da1",
-      "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-048.json",
-      "status": "prospective; photo, anchors and render pending"
-    },
     {
       "scene": "EN-049",
       "title": "Zoo",

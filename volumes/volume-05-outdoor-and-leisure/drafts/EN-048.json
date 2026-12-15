@@ -2,88 +2,249 @@
   "n": 48,
   "title": "Cinema",
   "ipa": "/ˈsɪnəmə/",
-  "volume": "OUTDOOR & LEISURE",
-  "status": "prospective teaching draft; no photo or anchors verified",
-  "vocabulary": [
+  "photo": "EN-048.png",
+  "labels": [
     [
       "screen",
-      "/skriːn/"
-    ],
-    [
-      "seat",
-      "/siːt/"
-    ],
-    [
-      "aisle",
-      "/aɪl/"
-    ],
-    [
-      "row",
-      "/rəʊ/"
-    ],
-    [
-      "armrest",
-      "/ˈɑːmrest/"
-    ],
-    [
-      "cup holder",
-      "/ˈkʌp ˌhəʊldə/"
-    ],
-    [
-      "ticket",
-      "/ˈtɪkɪt/"
-    ],
-    [
-      "popcorn",
-      "/ˈpɒpkɔːn/"
-    ],
-    [
-      "drink",
-      "/drɪŋk/"
-    ],
-    [
-      "straw",
-      "/strɔː/"
-    ],
-    [
-      "cup",
-      "/kʌp/"
+      "/skriːn/",
+      [
+        650,
+        260
+      ],
+      [
+        470,
+        110
+      ]
     ],
     [
       "curtain",
-      "/ˈkɜːtən/"
-    ],
-    [
-      "speaker",
-      "/ˈspiːkə/"
+      "/ˈkɜːtən/",
+      [
+        200,
+        240
+      ],
+      [
+        260,
+        165
+      ]
     ],
     [
       "exit sign",
-      "/ˈeɡzɪt saɪn/"
-    ],
-    [
-      "step",
-      "/step/"
-    ],
-    [
-      "handrail",
-      "/ˈhændreɪl/"
-    ],
-    [
-      "wall light",
-      "/ˈwɔːl laɪt/"
-    ],
-    [
-      "carpet",
-      "/ˈkɑːpɪt/"
+      "/ˈeɡzɪt saɪn/",
+      [
+        90,
+        290
+      ],
+      [
+        10,
+        180
+      ]
     ],
     [
       "door",
-      "/dɔː/"
+      "/dɔː/",
+      [
+        75,
+        390
+      ],
+      [
+        175,
+        350
+      ]
+    ],
+    [
+      "speaker",
+      "/ˈspiːkə/",
+      [
+        1435,
+        167
+      ],
+      [
+        1310,
+        50
+      ]
+    ],
+    [
+      "wall light",
+      "/ˈwɔːl laɪt/",
+      [
+        1192,
+        280
+      ],
+      [
+        1070,
+        160
+      ]
+    ],
+    [
+      "seat",
+      "/siːt/",
+      [
+        760,
+        650
+      ],
+      [
+        740,
+        500
+      ]
+    ],
+    [
+      "aisle",
+      "/aɪl/",
+      [
+        262,
+        770
+      ],
+      [
+        170,
+        510
+      ]
+    ],
+    [
+      "cup holder",
+      "/ˈkʌp ˌhəʊldə/",
+      [
+        650,
+        810
+      ],
+      [
+        420,
+        870
+      ]
+    ],
+    [
+      "popcorn",
+      "/ˈpɒpkɔːn/",
+      [
+        1050,
+        635
+      ],
+      [
+        890,
+        510
+      ]
+    ],
+    [
+      "cup",
+      "/kʌp/",
+      [
+        1300,
+        660
+      ],
+      [
+        1370,
+        535
+      ]
+    ],
+    [
+      "ticket",
+      "/ˈtɪkɪt/",
+      [
+        920,
+        951
+      ],
+      [
+        750,
+        850
+      ]
     ],
     [
       "phone",
-      "/fəʊn/"
+      "/fəʊn/",
+      [
+        1190,
+        952
+      ],
+      [
+        1300,
+        935
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "row",
+      "/rəʊ/",
+      [
+        1140,
+        508
+      ],
+      [
+        1090,
+        450
+      ]
+    ],
+    [
+      "armrest",
+      "/ˈɑːmrest/",
+      [
+        576,
+        730
+      ],
+      [
+        535,
+        695
+      ]
+    ],
+    [
+      "straw",
+      "/strɔː/",
+      [
+        1292,
+        491
+      ],
+      [
+        1350,
+        440
+      ]
+    ],
+    [
+      "step",
+      "/step/",
+      [
+        222,
+        883
+      ],
+      [
+        190,
+        820
+      ]
+    ],
+    [
+      "handrail",
+      "/ˈhændreɪl/",
+      [
+        75,
+        494
+      ],
+      [
+        105,
+        570
+      ]
+    ],
+    [
+      "carpet",
+      "/ˈkɑːpɪt/",
+      [
+        300,
+        964
+      ],
+      [
+        315,
+        925
+      ]
+    ],
+    [
+      "ceiling",
+      "/ˈsiːlɪŋ/",
+      [
+        845,
+        47
+      ],
+      [
+        945,
+        55
+      ]
     ]
   ],
   "phrases": [
@@ -136,26 +297,8 @@
   "q": [
     "Where is the screen?",
     "What is in the cup holder?",
-    "What kind of films do you like?"
+    "What films do you like?"
   ],
   "challenge": "Describe a visit to the cinema.",
-  "photo_brief": "Single cinema auditorium photo from a side/front viewpoint with empty rows, screen, steps, exit, lighting and armrests; close foreground popcorn carton, drink, ticket and phone on an empty seat/armrest. No copyrighted film artwork or branded overlays.",
-  "alternatives": [
-    [
-      "seat number",
-      "/ˈsiːt ˌnʌmbə/"
-    ],
-    [
-      "bag",
-      "/bæɡ/"
-    ],
-    [
-      "wall",
-      "/wɔːl/"
-    ],
-    [
-      "ceiling",
-      "/ˈsiːlɪŋ/"
-    ]
-  ]
+  "volume": "OUTDOOR & LEISURE"
 }
