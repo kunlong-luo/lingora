@@ -1,0 +1,1229 @@
+{
+  "scope": "VIS-05 full local digital production; not formal release",
+  "page_count": 10,
+  "photo_count": 10,
+  "counts": {
+    "vocabulary_occurrences": 200,
+    "distinct_word_ipa_pairs": 159,
+    "phrases": 120,
+    "sentences": 60,
+    "adjective_pairs": 30,
+    "prepositions": 40,
+    "connected_speech_examples": 30,
+    "connected_speech_source_matches": 30,
+    "questions": 30,
+    "challenges": 10
+  },
+  "digital_checks": {
+    "geometry": "10/10 at 0.15 pt",
+    "raster_parity": "30/30 single-page vs combined; 9/9 prior preview vs final at 2x",
+    "teaching_text": "all source fields extracted",
+    "fonts": "all actual text spans use embedded Noto Sans; unused PDF default Helvetica not embedded",
+    "anchor_warnings": [
+      {
+        "scene": "EN-042",
+        "word": "locker",
+        "other": "locker"
+      },
+      {
+        "scene": "EN-043",
+        "word": "swimming pool",
+        "other": "swimming pool"
+      },
+      {
+        "scene": "EN-043",
+        "word": "water bottle",
+        "other": "water bottle"
+      },
+      {
+        "scene": "EN-044",
+        "word": "centre circle",
+        "other": "litter bin"
+      }
+    ],
+    "warning_disposition": "previously reviewed on raster; dots visible; no new warnings",
+    "prior_zip": "58/58 verified, 57 non-preview members preserved",
+    "final_zip": "65 members, CRC pass"
+  },
+  "final_pdf": {
+    "name": "Lingora_Volume-05_Outdoor-and-Leisure_A4.pdf",
+    "bytes": 52733387,
+    "sha256": "efa2bd62618e0774bf6649ecd2c511b1a92380efd9db7472cca3ec5671f15dd6",
+    "git_blob": "c780d52b0c42a3704304acea29a2643b8836d091",
+    "pages": 10
+  },
+  "final_bundle": {
+    "name": "Lingora_VIS-05_EN-041-050_complete_source.zip",
+    "bytes": 156987396,
+    "sha256": "389c7dd5f0ed6d7f1fa848abc411edf7378fa1673d70f92400292456bcda1e72",
+    "git_blob": "940891f2b4f78b85d21355032606bf5620824bbb",
+    "members": 65,
+    "zip_crc": "pass"
+  },
+  "local_detailed_qa": {
+    "bytes": 31821,
+    "sha256": "3d08eca156131eed4983f5d987e93c13c7bbfc9b5ba32ed2f850937a33679675",
+    "git_blob": "756bf499c0386b317ed4f954e8ef29b01769c50f"
+  },
+  "word_pairs": [
+    {
+      "word": "aisle",
+      "ipa": "/aɪl/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "armrest",
+      "ipa": "/ˈɑːmrest/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "backboard",
+      "ipa": "/ˈbækbɔːd/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "backpack",
+      "ipa": "/ˈbækpæk/",
+      "scenes": [
+        "EN-049"
+      ]
+    },
+    {
+      "word": "barbell",
+      "ipa": "/ˈbɑːbel/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "barn",
+      "ipa": "/bɑːn/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "basket",
+      "ipa": "/ˈbɑːskɪt/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "basketball",
+      "ipa": "/ˈbɑːskɪtbɔːl/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "beach bag",
+      "ipa": "/ˈbiːtʃ bæɡ/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "beach ball",
+      "ipa": "/ˈbiːtʃ ˌbɔːl/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "beach umbrella",
+      "ipa": "/ˈbiːtʃ ʌmˌbrelə/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "bench",
+      "ipa": "/bentʃ/",
+      "scenes": [
+        "EN-041",
+        "EN-042",
+        "EN-043",
+        "EN-044",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "bicycle",
+      "ipa": "/ˈbaɪsɪkəl/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "binoculars",
+      "ipa": "/bɪˈnɒkjələz/",
+      "scenes": [
+        "EN-046",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "branch",
+      "ipa": "/brɑːntʃ/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "bridge",
+      "ipa": "/brɪdʒ/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "bucket",
+      "ipa": "/ˈbʌkɪt/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "camera",
+      "ipa": "/ˈkæmərə/",
+      "scenes": [
+        "EN-049"
+      ]
+    },
+    {
+      "word": "camping chair",
+      "ipa": "/ˈkæmpɪŋ tʃeə/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "camping stove",
+      "ipa": "/ˈkæmpɪŋ ˌstəʊv/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "carpet",
+      "ipa": "/ˈkɑːpɪt/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "ceiling",
+      "ipa": "/ˈsiːlɪŋ/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "centre circle",
+      "ipa": "/ˈsentə ˌsɜːkəl/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "clock",
+      "ipa": "/klɒk/",
+      "scenes": [
+        "EN-042",
+        "EN-043"
+      ]
+    },
+    {
+      "word": "cloud",
+      "ipa": "/klaʊd/",
+      "scenes": [
+        "EN-041",
+        "EN-045",
+        "EN-046",
+        "EN-047"
+      ]
+    },
+    {
+      "word": "compass",
+      "ipa": "/ˈkʌmpəs/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "cone",
+      "ipa": "/kəʊn/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "cool box",
+      "ipa": "/ˈkuːl bɒks/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "court",
+      "ipa": "/kɔːt/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "cow",
+      "ipa": "/kaʊ/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "cup",
+      "ipa": "/kʌp/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "cup holder",
+      "ipa": "/ˈkʌp ˌhəʊldə/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "curtain",
+      "ipa": "/ˈkɜːtən/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "deckchair",
+      "ipa": "/ˈdektʃeə/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "door",
+      "ipa": "/dɔː/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "drain",
+      "ipa": "/dreɪn/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "dumbbell",
+      "ipa": "/ˈdʌmbel/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "dumbbell rack",
+      "ipa": "/ˈdʌmbel ræk/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "enclosure",
+      "ipa": "/ɪnˈkləʊʒə/",
+      "scenes": [
+        "EN-049"
+      ]
+    },
+    {
+      "word": "exercise ball",
+      "ipa": "/ˈeksəsaɪz bɔːl/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "exercise bike",
+      "ipa": "/ˈeksəsaɪz ˌbaɪk/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "exit sign",
+      "ipa": "/ˈeɡzɪt saɪn/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "farmhouse",
+      "ipa": "/ˈfɑːmhaʊs/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "feeder",
+      "ipa": "/ˈfiːdə/",
+      "scenes": [
+        "EN-049"
+      ]
+    },
+    {
+      "word": "fence",
+      "ipa": "/fens/",
+      "scenes": [
+        "EN-044",
+        "EN-047",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "fern",
+      "ipa": "/fɜːn/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "field",
+      "ipa": "/fiːld/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "flag",
+      "ipa": "/flæɡ/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "flip-flops",
+      "ipa": "/ˈflɪp flɒps/",
+      "scenes": [
+        "EN-043",
+        "EN-045"
+      ]
+    },
+    {
+      "word": "flippers",
+      "ipa": "/ˈflɪpəz/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "flower bed",
+      "ipa": "/ˈflaʊə ˌbed/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "foam roller",
+      "ipa": "/ˈfəʊm ˌrəʊlə/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "folding table",
+      "ipa": "/ˈfəʊldɪŋ teɪbəl/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "footbridge",
+      "ipa": "/ˈfʊtbrɪdʒ/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "fountain",
+      "ipa": "/ˈfaʊntɪn/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "gate",
+      "ipa": "/ɡeɪt/",
+      "scenes": [
+        "EN-047",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "giraffe",
+      "ipa": "/dʒɪˈrɑːf/",
+      "scenes": [
+        "EN-049"
+      ]
+    },
+    {
+      "word": "goggles",
+      "ipa": "/ˈɡɒɡəlz/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "grass",
+      "ipa": "/ɡrɑːs/",
+      "scenes": [
+        "EN-047",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "groundsheet",
+      "ipa": "/ˈɡraʊndʃiːt/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "guy rope",
+      "ipa": "/ˈɡaɪ rəʊp/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "gym bag",
+      "ipa": "/ˈdʒɪm bæɡ/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "halfway line",
+      "ipa": "/ˌhɑːfweɪ ˈlaɪn/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "handrail",
+      "ipa": "/ˈhændreɪl/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "hat",
+      "ipa": "/hæt/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "hay",
+      "ipa": "/heɪ/",
+      "scenes": [
+        "EN-049"
+      ]
+    },
+    {
+      "word": "hay bale",
+      "ipa": "/ˈheɪ beɪl/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "hedge",
+      "ipa": "/hedʒ/",
+      "scenes": [
+        "EN-041",
+        "EN-044",
+        "EN-047"
+      ]
+    },
+    {
+      "word": "helmet",
+      "ipa": "/ˈhelmɪt/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "hiking boot",
+      "ipa": "/ˈhaɪkɪŋ buːt/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "hill",
+      "ipa": "/hɪl/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "hoop",
+      "ipa": "/huːp/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "horse",
+      "ipa": "/hɔːs/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "kettlebell",
+      "ipa": "/ˈketəlbel/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "kickboard",
+      "ipa": "/ˈkɪkbɔːd/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "ladder",
+      "ipa": "/ˈlædə/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "lamppost",
+      "ipa": "/ˈlæmppəʊst/",
+      "scenes": [
+        "EN-041",
+        "EN-044"
+      ]
+    },
+    {
+      "word": "lane",
+      "ipa": "/leɪn/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "lane rope",
+      "ipa": "/ˈleɪn rəʊp/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "lantern",
+      "ipa": "/ˈlæntən/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "lawn",
+      "ipa": "/lɔːn/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "lifebuoy",
+      "ipa": "/ˈlaɪfbɔɪ/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "lifeguard chair",
+      "ipa": "/ˈlaɪfɡɑːd tʃeə/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "litter bin",
+      "ipa": "/ˈlɪtə ˌbɪn/",
+      "scenes": [
+        "EN-041",
+        "EN-044"
+      ]
+    },
+    {
+      "word": "locker",
+      "ipa": "/ˈlɒkə/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "log",
+      "ipa": "/lɒɡ/",
+      "scenes": [
+        "EN-046",
+        "EN-050"
+      ]
+    },
+    {
+      "word": "map",
+      "ipa": "/mæp/",
+      "scenes": [
+        "EN-046",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "mat",
+      "ipa": "/mæt/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "mirror",
+      "ipa": "/ˈmɪrə/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "moss",
+      "ipa": "/mɒs/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "mountain",
+      "ipa": "/ˈmaʊntɪn/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "mug",
+      "ipa": "/mʌɡ/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "net",
+      "ipa": "/net/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "path",
+      "ipa": "/pɑːθ/",
+      "scenes": [
+        "EN-041",
+        "EN-046",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "phone",
+      "ipa": "/fəʊn/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "picnic blanket",
+      "ipa": "/ˈpɪknɪk ˌblæŋkɪt/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "plant",
+      "ipa": "/plɑːnt/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "plate",
+      "ipa": "/pleɪt/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "pond",
+      "ipa": "/pɒnd/",
+      "scenes": [
+        "EN-041",
+        "EN-047",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "popcorn",
+      "ipa": "/ˈpɒpkɔːn/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "post",
+      "ipa": "/pəʊst/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "pump",
+      "ipa": "/pʌmp/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "railings",
+      "ipa": "/ˈreɪlɪŋz/",
+      "scenes": [
+        "EN-041"
+      ]
+    },
+    {
+      "word": "resistance band",
+      "ipa": "/rɪˈzɪstəns bænd/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "rock",
+      "ipa": "/rɒk/",
+      "scenes": [
+        "EN-046",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "rocks",
+      "ipa": "/rɒks/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "row",
+      "ipa": "/rəʊ/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "rowing machine",
+      "ipa": "/ˈrəʊɪŋ məˌʃiːn/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "rucksack",
+      "ipa": "/ˈrʌksæk/",
+      "scenes": [
+        "EN-046",
+        "EN-050"
+      ]
+    },
+    {
+      "word": "sand",
+      "ipa": "/sænd/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "saucepan",
+      "ipa": "/ˈsɔːspən/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "scarecrow",
+      "ipa": "/ˈskeəkrəʊ/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "screen",
+      "ipa": "/skriːn/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "sea",
+      "ipa": "/siː/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "seat",
+      "ipa": "/siːt/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "sheep",
+      "ipa": "/ʃiːp/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "shell",
+      "ipa": "/ʃel/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "shelter",
+      "ipa": "/ˈʃeltə/",
+      "scenes": [
+        "EN-049"
+      ]
+    },
+    {
+      "word": "sign",
+      "ipa": "/saɪn/",
+      "scenes": [
+        "EN-041",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "skipping rope",
+      "ipa": "/ˈskɪpɪŋ ˌrəʊp/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "sky",
+      "ipa": "/skaɪ/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "sleeping bag",
+      "ipa": "/ˈsliːpɪŋ ˌbæɡ/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "sleeping mat",
+      "ipa": "/ˈsliːpɪŋ mæt/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "spade",
+      "ipa": "/speɪd/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "speaker",
+      "ipa": "/ˈspiːkə/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "sports bag",
+      "ipa": "/ˈspɔːts bæɡ/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "starting block",
+      "ipa": "/ˈstɑːtɪŋ ˌblɒk/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "step",
+      "ipa": "/step/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "straw",
+      "ipa": "/strɔː/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "straw hat",
+      "ipa": "/ˈstrɔː hæt/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "stream",
+      "ipa": "/striːm/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "sun cream",
+      "ipa": "/ˈsʌn ˌkriːm/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "sunglasses",
+      "ipa": "/ˈsʌŋˌɡlɑːsɪz/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "swimming bag",
+      "ipa": "/ˈswɪmɪŋ bæɡ/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "swimming cap",
+      "ipa": "/ˈswɪmɪŋ kæp/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "swimming pool",
+      "ipa": "/ˈswɪmɪŋ ˌpuːl/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "tent",
+      "ipa": "/tent/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "tent peg",
+      "ipa": "/ˈtent peɡ/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "tiles",
+      "ipa": "/taɪlz/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "torch",
+      "ipa": "/tɔːtʃ/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "towel",
+      "ipa": "/taʊəl/",
+      "scenes": [
+        "EN-042",
+        "EN-043",
+        "EN-044",
+        "EN-045"
+      ]
+    },
+    {
+      "word": "tractor",
+      "ipa": "/ˈtræktə/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "trainers",
+      "ipa": "/ˈtreɪnəz/",
+      "scenes": [
+        "EN-044"
+      ]
+    },
+    {
+      "word": "treadmill",
+      "ipa": "/ˈtredmɪl/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "tree",
+      "ipa": "/triː/",
+      "scenes": [
+        "EN-041",
+        "EN-044",
+        "EN-046",
+        "EN-047",
+        "EN-049",
+        "EN-050"
+      ]
+    },
+    {
+      "word": "walking pole",
+      "ipa": "/ˈwɔːkɪŋ ˌpəʊl/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "wall light",
+      "ipa": "/ˈwɔːl laɪt/",
+      "scenes": [
+        "EN-048"
+      ]
+    },
+    {
+      "word": "water bottle",
+      "ipa": "/ˈwɔːtə ˌbɒtəl/",
+      "scenes": [
+        "EN-041",
+        "EN-042",
+        "EN-043",
+        "EN-044",
+        "EN-045",
+        "EN-046",
+        "EN-049"
+      ]
+    },
+    {
+      "word": "water container",
+      "ipa": "/ˈwɔːtə kənˌteɪnə/",
+      "scenes": [
+        "EN-050"
+      ]
+    },
+    {
+      "word": "wave",
+      "ipa": "/weɪv/",
+      "scenes": [
+        "EN-045"
+      ]
+    },
+    {
+      "word": "weight plate",
+      "ipa": "/ˈweɪt pleɪt/",
+      "scenes": [
+        "EN-042"
+      ]
+    },
+    {
+      "word": "well",
+      "ipa": "/wel/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "wheelbarrow",
+      "ipa": "/ˈwiːlˌbærəʊ/",
+      "scenes": [
+        "EN-047"
+      ]
+    },
+    {
+      "word": "wildflower",
+      "ipa": "/ˈwaɪldflaʊə/",
+      "scenes": [
+        "EN-046"
+      ]
+    },
+    {
+      "word": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "scenes": [
+        "EN-043"
+      ]
+    },
+    {
+      "word": "zebra",
+      "ipa": "/ˈzebrə/",
+      "scenes": [
+        "EN-049"
+      ]
+    },
+    {
+      "word": "zip",
+      "ipa": "/zɪp/",
+      "scenes": [
+        "EN-050"
+      ]
+    }
+  ],
+  "dictionary_evidence": "34 prior selected dictionary/rule records collected in archive VOLUME-QA.json; not full independent review",
+  "limitations": [
+    "205 effective photo PPI, not native 300",
+    "Full independent language review, physical print, listening, rights/release evidence and actual binary delivery pending"
+  ]
+}

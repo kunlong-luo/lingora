@@ -1,20 +1,20 @@
-# VIS-05 — partial, 2026-12-14
+# VIS-05 — ten local digital pages complete, 2026-12-14
 
-Base main: `51057f613048bda408ff0f69cc9ad85f1147f0e7`. Scope only VIS-05. VIS-04 remains BLOCKED; EDU-04 awaits canonical handoff.
+Base main: `c4abdf3fcab215a3d308ab86fd9a1903f0bd6305`. Scope VIS-05 only. VIS-04 remains BLOCKED; EDU-04 and EDU-05 await canonical handoff.
 
-## Current state — resume EN-050 Campsite
+## Current state
 
-Nine local checked pages EN-041–049; 180 measured anchors, 108 everyday phrases, 54 sentences, nine matching anchored drafts and one prospective draft in Git. Official name Outdoor & Leisure. No remote canonical pairing or full PDF.
+VIS-05 all ten local digital pages complete EN-041–050. Ten anchored drafts in Git; no prospective drafts remain. 200 vocabulary occurrences (159 distinct word–IPA pairs), 120 phrases, 60 sentences, 30 adjective pairs, 40 prepositions, 30 connected-speech examples, 30 questions, ten challenges. EN-050 retained all 20 prospective words; two flame-containing candidate images rejected; accepted daytime image no visible flame. Initial chair and groundsheet anchor occlusion corrected; final advisory zero warnings and actual Poppler 144 DPI inspected. Ten-page exact geometry, 30/30 single-to-merged raster comparisons, nine prior preview pages exact 2x pixel parity, all extracted teaching fields and embedded Noto Sans fonts used by text, all 30 connected-speech source matches passed. Prior 58-member ZIP verified; 57 non-preview members preserved; new 65-member archive CRC passed. Four historical near-label advisory warnings remain reviewed/accepted, no new ones. 34 historical selected dictionary/rule records gathered, not full independent IPA verification. Full bounded language review, physical print/listening, rights/release evidence and actual binary transfer still pending; no canonical promotion. VIS-04 stays BLOCKED. Next VIS-05 language review; do not start VIS-06 or EDU-05 automatically.
 
-## Actual outputs and QA
+## Exact outputs
 
-- Local bundle `Lingora_VIS-05_EN-041-049_samples.zip`, 140798868 bytes, SHA-256 `ea247b08efd20809423fdfea50eafd77e1468ff7f7e04e6f5355a1f4c7d20145`; 58 members, CRC passed.
-- Nine-page preview `Lingora_Volume-05_EN-041-049_Preview_A4.pdf`, 47179220 bytes, SHA-256 `2ca350228b5a859d4e6325a63ec4fde2374cc492538f7000bf77b1a5c10dc666`.
-- [Checkpoint](../VIS-05-CHECKPOINT.json), [EN-049 QA](../VIS-05-EN-049-QA.json), [Draft QA](../VIS-05-DRAFT-QA.json) (historical prospective preparation), [Anchor QA](../VIS-05-ANCHOR-QA.json) (historical five-page review). VIS-05 active (partial): nine actual locally rendered and digitally checked pages EN-041–049; ten teaching drafts in Git (nine anchored, one prospective), 180 measured vocabulary anchors, 108 phrases, 54 sentences. EN-049 uses an independent generated 1536×1024 RGB zoo image, not a named real zoo. All 20 prospective vocabulary items, phrases, sentences and connected speech retained. Giraffe label moved clear of head; enclosure anchor refined to habitat ground; third question and challenge shortened. Advisory zero warnings, actual Poppler 144 DPI visual inspection, 0.15 pt geometry, teaching text extraction, embedded Noto Sans fonts and 27 raster comparisons passed. Prior 52-member ZIP verified, 51 non-preview members preserved; new 58-member archive CRC passed. Selected Cambridge UK IPA for giraffe, zebra and enclosure recorded. Resume EN-050 Campsite. Whole-volume independent dictionary/listening/physical acceptance and remote binary delivery remain pending. VIS-04 remains BLOCKED; remote canonical and audio counts unchanged.
+- `Lingora_VIS-05_EN-041-050_complete_source.zip`, 156987396 bytes, SHA-256 `389c7dd5f0ed6d7f1fa848abc411edf7378fa1673d70f92400292456bcda1e72`; 65 members, CRC passed.
+- `Lingora_Volume-05_Outdoor-and-Leisure_A4.pdf`, 52733387 bytes, SHA-256 `efa2bd62618e0774bf6649ecd2c511b1a92380efd9db7472cca3ec5671f15dd6`.
+- [Checkpoint](../VIS-05-CHECKPOINT.json), [volume QA and word-pair register](../VIS-05-VOLUME-QA.json), [EN-050 QA](../VIS-05-EN-050-QA.json). Detailed local VOLUME-QA.json is in the archive; remote summary is separate. No remote photos or PDF claimed.
 
 ## Resume
 
-1. Recover exact EN-041–049 files from the 58-member bundle; verify checkpoint hashes, preserve originals.
-2. Generate EN-050 as an independent raw campsite photograph and convert existing prospective draft to 13 direct labels and seven numbered anchors after inspecting visible objects. Follow [photo queue](../VIS-05-PHOTO-QUEUE.md).
-3. Run advisory check_anchors.py, locked renderer/checker and actual raster inspection; compile ordered ten-page volume; verify earlier assets unchanged.
-4. Conduct bounded whole-volume language and digital QA, record final bundle and acceptance limitations. Do not mark release complete without applicable delivery and physical/listening evidence. No new EDU/AUD task. Do not repeat blocked VIS-04 staging. Claim actual remote binary transfer only when verified.
+1. Recover exact final archive, verify hash and preserve original version.
+2. Review 159 distinct vocabulary/IPA pairs, ten titles, 60 sentences, 30 connected-speech examples using existing selected sources and a bounded direct/component-based evidence policy. Record variant decisions, no repetitive indefinite searches. Do not overstate independent review. If changes necessary, produce versioned revision; preserve original files.
+3. Complete physical print, applicable independent listening and rights/release evidence, and actual authenticated binary delivery; verify remote exact bytes and canonical pairing before counting formal delivery.
+4. Keep VIS-04 blocked; no new VIS/EDU/AUD task until selected under task plan. No repeated unchanged staging work.

@@ -1,0 +1,86 @@
+{
+  "scene": "EN-050",
+  "status": "local digital sample; whole-volume language and release pending",
+  "photo_provenance": "independent AI-generated photorealistic daytime campsite, no visible flame; two alternative fire-containing candidates rejected",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found on all ten pages; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 21776
+    }
+  ],
+  "visual_review": "Final Poppler 144 DPI inspected. Initial chair and groundsheet anchors hidden by label boxes; lantern label moved, groundsheet anchor and marker relocated. All 20 anchors visible, no visible label overlaps/clipping. All 20 original prospective words retained.",
+  "language": "Selected UK IPA for saucepan, groundsheet and camping stove checked; all phrases, sentences, connected speech and questions retained; remaining independent review pending.",
+  "dictionary_evidence": [
+    {
+      "word": "saucepan",
+      "uk_ipa": "/ˈsɔː.spən/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/saucepan"
+    },
+    {
+      "word": "groundsheet",
+      "uk_ipa": "/ˈɡraʊnd.ʃiːt/",
+      "url": "https://dictionary.cambridge.org/uk/pronunciation/english/groundsheet"
+    },
+    {
+      "word": "camping stove",
+      "uk_ipa": "/ˈkæm.pɪŋ ˌstəʊv/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/camping-stove"
+    }
+  ],
+  "prior_assets": "58/58 prior ZIP members byte-identical before assembly; 57 non-preview members preserved",
+  "combined_preview": "10 pages; 30/30 raster comparisons at 1.7x, 2x, 3x; 9/9 prior preview pages exactly equal at 2x",
+  "anchor_advisory": "20 anchors; zero warnings",
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-050.png": {
+      "bytes": 3162974,
+      "sha256": "f58425471671509eeb87c441184fae504151550ae705fb58757eacc0dad4d35f",
+      "git_blob": "c86a84c1c58d4acbd3ecce721d77e29cd8ad508a"
+    },
+    "scenes/EN-050.json": {
+      "bytes": 4095,
+      "sha256": "17abcd8d5b0b320be8a5d475957cf37c1770f443359e9944f67afa968575046f",
+      "git_blob": "edd2627b04d6f87c8006353d5e45967c5fbfb81b"
+    },
+    "render/EN-050.pdf": {
+      "bytes": 5568527,
+      "sha256": "45c04ca2d9ed33bb90ea81b2052620422bb190d5ee81db8371c56a03b1163e4c",
+      "git_blob": "068c62f208ef12f62f3c3291515bb0259e3a8fcf"
+    },
+    "render/EN-050.png": {
+      "bytes": 2196230,
+      "sha256": "c301e7ef4fffeb924f54a759f5a6740d2f39af261b407e3a8f5158bececbdd6c",
+      "git_blob": "6da99abb3d52646267ed0f7e4dc2f9bea65ac176"
+    },
+    "render/EN-050-poppler.png": {
+      "bytes": 1784930,
+      "sha256": "6f84a78b54eff61869a73201826971e1fdd407865bce927642fc877417925b7d",
+      "git_blob": "7bd218cec812baa423235214dd535e9c85065ccf"
+    }
+  }
+}

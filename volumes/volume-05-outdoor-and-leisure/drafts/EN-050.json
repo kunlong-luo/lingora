@@ -2,88 +2,249 @@
   "n": 50,
   "title": "Campsite",
   "ipa": "/ˈkæmpsaɪt/",
-  "volume": "OUTDOOR & LEISURE",
-  "status": "prospective teaching draft; no photo or anchors verified",
-  "vocabulary": [
+  "photo": "EN-050.png",
+  "labels": [
+    [
+      "tree",
+      "/triː/",
+      [
+        40,
+        200
+      ],
+      [
+        20,
+        70
+      ]
+    ],
     [
       "tent",
-      "/tent/"
+      "/tent/",
+      [
+        400,
+        190
+      ],
+      [
+        320,
+        40
+      ]
     ],
     [
       "sleeping bag",
-      "/ˈsliːpɪŋ ˌbæɡ/"
+      "/ˈsliːpɪŋ ˌbæɡ/",
+      [
+        675,
+        510
+      ],
+      [
+        495,
+        350
+      ]
     ],
     [
       "sleeping mat",
-      "/ˈsliːpɪŋ mæt/"
+      "/ˈsliːpɪŋ mæt/",
+      [
+        575,
+        562
+      ],
+      [
+        500,
+        645
+      ]
     ],
     [
       "camping chair",
-      "/ˈkæmpɪŋ tʃeə/"
+      "/ˈkæmpɪŋ tʃeə/",
+      [
+        1030,
+        350
+      ],
+      [
+        900,
+        170
+      ]
     ],
     [
       "folding table",
-      "/ˈfəʊldɪŋ teɪbəl/"
+      "/ˈfəʊldɪŋ teɪbəl/",
+      [
+        1390,
+        599
+      ],
+      [
+        1340,
+        740
+      ]
     ],
     [
       "lantern",
-      "/ˈlæntən/"
-    ],
-    [
-      "torch",
-      "/tɔːtʃ/"
+      "/ˈlæntən/",
+      [
+        1115,
+        470
+      ],
+      [
+        1130,
+        335
+      ]
     ],
     [
       "camping stove",
-      "/ˈkæmpɪŋ ˌstəʊv/"
+      "/ˈkæmpɪŋ ˌstəʊv/",
+      [
+        1240,
+        525
+      ],
+      [
+        1170,
+        635
+      ]
     ],
     [
       "saucepan",
-      "/ˈsɔːspən/"
-    ],
-    [
-      "mug",
-      "/mʌɡ/"
-    ],
-    [
-      "plate",
-      "/pleɪt/"
+      "/ˈsɔːspən/",
+      [
+        1260,
+        466
+      ],
+      [
+        1200,
+        240
+      ]
     ],
     [
       "water container",
-      "/ˈwɔːtə kənˌteɪnə/"
+      "/ˈwɔːtə kənˌteɪnə/",
+      [
+        1120,
+        780
+      ],
+      [
+        1080,
+        905
+      ]
     ],
     [
       "cool box",
-      "/ˈkuːl bɒks/"
+      "/ˈkuːl bɒks/",
+      [
+        915,
+        745
+      ],
+      [
+        785,
+        895
+      ]
     ],
     [
       "rucksack",
-      "/ˈrʌksæk/"
-    ],
-    [
-      "tent peg",
-      "/ˈtent peɡ/"
-    ],
-    [
-      "guy rope",
-      "/ˈɡaɪ rəʊp/"
-    ],
-    [
-      "zip",
-      "/zɪp/"
-    ],
-    [
-      "groundsheet",
-      "/ˈɡraʊndʃiːt/"
-    ],
-    [
-      "tree",
-      "/triː/"
+      "/ˈrʌksæk/",
+      [
+        200,
+        610
+      ],
+      [
+        40,
+        320
+      ]
     ],
     [
       "log",
-      "/lɒɡ/"
+      "/lɒɡ/",
+      [
+        380,
+        925
+      ],
+      [
+        20,
+        890
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "torch",
+      "/tɔːtʃ/",
+      [
+        1085,
+        537
+      ],
+      [
+        1010,
+        580
+      ]
+    ],
+    [
+      "mug",
+      "/mʌɡ/",
+      [
+        1445,
+        522
+      ],
+      [
+        1490,
+        460
+      ]
+    ],
+    [
+      "plate",
+      "/pleɪt/",
+      [
+        1360,
+        565
+      ],
+      [
+        1440,
+        630
+      ]
+    ],
+    [
+      "tent peg",
+      "/ˈtent peɡ/",
+      [
+        510,
+        832
+      ],
+      [
+        560,
+        860
+      ]
+    ],
+    [
+      "guy rope",
+      "/ˈɡaɪ rəʊp/",
+      [
+        365,
+        543
+      ],
+      [
+        355,
+        440
+      ]
+    ],
+    [
+      "zip",
+      "/zɪp/",
+      [
+        436,
+        608
+      ],
+      [
+        450,
+        555
+      ]
+    ],
+    [
+      "groundsheet",
+      "/ˈɡraʊndʃiːt/",
+      [
+        755,
+        650
+      ],
+      [
+        730,
+        730
+      ]
     ]
   ],
   "phrases": [
@@ -139,23 +300,5 @@
     "What do you take camping?"
   ],
   "challenge": "Describe your ideal camping trip.",
-  "photo_brief": "Single natural daytime woodland campsite photograph with open tent revealing sleeping gear; camping chair, table and clearly separated equipment. Stove switched off, no fire or unsafe setup. Clearly show tent peg, guy rope and groundsheet; no instructional overlays.",
-  "alternatives": [
-    [
-      "blanket",
-      "/ˈblæŋkɪt/"
-    ],
-    [
-      "pillow",
-      "/ˈpɪləʊ/"
-    ],
-    [
-      "bottle",
-      "/ˈbɒtəl/"
-    ],
-    [
-      "picnic basket",
-      "/ˈpɪknɪk ˌbɑːskɪt/"
-    ]
-  ]
+  "volume": "OUTDOOR & LEISURE"
 }
