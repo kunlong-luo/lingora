@@ -183,100 +183,10 @@
   "policy": "Accumulate remaining independently evidenced changes then perform one versioned revision and actual regression QA. No claim that other acceptable stress patterns are inherently wrong. Preserve v1.0 and v1.1.",
   "pending_pairs": [
     {
-      "word": "cone",
-      "ipa": "/kəʊn/",
-      "scenes": [
-        "EN-044"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "cow",
-      "ipa": "/kaʊ/",
-      "scenes": [
-        "EN-047"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "cup",
-      "ipa": "/kʌp/",
-      "scenes": [
-        "EN-048"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "curtain",
-      "ipa": "/ˈkɜːtən/",
-      "scenes": [
-        "EN-048"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "drain",
-      "ipa": "/dreɪn/",
-      "scenes": [
-        "EN-043"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "duck",
-      "ipa": "/dʌk/",
-      "scenes": [
-        "EN-041"
-      ],
-      "component_evidence": false
-    },
-    {
       "word": "dumbbell rack",
       "ipa": "/ˈdʌmbel ræk/",
       "scenes": [
         "EN-042"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "feeder",
-      "ipa": "/ˈfiːdə/",
-      "scenes": [
-        "EN-049"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "fence",
-      "ipa": "/fens/",
-      "scenes": [
-        "EN-044",
-        "EN-047",
-        "EN-049"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "fern",
-      "ipa": "/fɜːn/",
-      "scenes": [
-        "EN-046"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "field",
-      "ipa": "/fiːld/",
-      "scenes": [
-        "EN-047"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "flag",
-      "ipa": "/flæɡ/",
-      "scenes": [
-        "EN-045"
       ],
       "component_evidence": false
     },
@@ -306,109 +216,18 @@
       "component_evidence": true
     },
     {
-      "word": "gate",
-      "ipa": "/ɡeɪt/",
-      "scenes": [
-        "EN-047",
-        "EN-049"
-      ],
-      "component_evidence": false
-    },
-    {
       "word": "gym bag",
       "ipa": "/ˈdʒɪm bæɡ/",
       "scenes": [
         "EN-042"
       ],
-      "component_evidence": false
-    },
-    {
-      "word": "hat",
-      "ipa": "/hæt/",
-      "scenes": [
-        "EN-046"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "hay",
-      "ipa": "/heɪ/",
-      "scenes": [
-        "EN-049"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "hedge",
-      "ipa": "/hedʒ/",
-      "scenes": [
-        "EN-041",
-        "EN-044",
-        "EN-047"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "helmet",
-      "ipa": "/ˈhelmɪt/",
-      "scenes": [
-        "EN-041"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "hill",
-      "ipa": "/hɪl/",
-      "scenes": [
-        "EN-047"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "horse",
-      "ipa": "/hɔːs/",
-      "scenes": [
-        "EN-047"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "ladder",
-      "ipa": "/ˈlædə/",
-      "scenes": [
-        "EN-043"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "lane",
-      "ipa": "/leɪn/",
-      "scenes": [
-        "EN-047"
-      ],
-      "component_evidence": false
+      "component_evidence": true
     },
     {
       "word": "lane rope",
       "ipa": "/ˈleɪn rəʊp/",
       "scenes": [
         "EN-043"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "lantern",
-      "ipa": "/ˈlæntən/",
-      "scenes": [
-        "EN-050"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "lawn",
-      "ipa": "/lɔːn/",
-      "scenes": [
-        "EN-041"
       ],
       "component_evidence": false
     },
@@ -421,61 +240,12 @@
       "component_evidence": false
     },
     {
-      "word": "locker",
-      "ipa": "/ˈlɒkə/",
-      "scenes": [
-        "EN-042"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "log",
-      "ipa": "/lɒɡ/",
-      "scenes": [
-        "EN-046",
-        "EN-050"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "mat",
-      "ipa": "/mæt/",
-      "scenes": [
-        "EN-042"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "mirror",
-      "ipa": "/ˈmɪrə/",
-      "scenes": [
-        "EN-042"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "moss",
-      "ipa": "/mɒs/",
-      "scenes": [
-        "EN-046"
-      ],
-      "component_evidence": false
-    },
-    {
-      "word": "net",
-      "ipa": "/net/",
-      "scenes": [
-        "EN-044"
-      ],
-      "component_evidence": false
-    },
-    {
       "word": "picnic blanket",
       "ipa": "/ˈpɪknɪk ˌblæŋkɪt/",
       "scenes": [
         "EN-041"
       ],
-      "component_evidence": false
+      "component_evidence": true
     },
     {
       "word": "pond",
@@ -775,5 +545,13 @@
     "combined_batch_new_whole_entries": 31,
     "rule_or_component_only": 7,
     "preserved_both_evidence": true
+  },
+  "batch_3": {
+    "base_commit": "68b501ea6dc395e60a87e1ab36e9aa841c07689c",
+    "whole_entry_records": 116,
+    "remaining": 43,
+    "component_only": 9,
+    "without_evidence": 34,
+    "helmet": "Retain supported /ˈhelmɪt/; no new proposal."
   }
 }

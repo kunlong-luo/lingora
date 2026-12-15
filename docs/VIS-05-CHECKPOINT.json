@@ -457,7 +457,7 @@
   "blockers": [
     "Original and revised PDF/photos not delivered to GitHub; verified binary transfer channel needed.",
     "Physical print, applicable independent listening and rights/release evidence pending.",
-    "71 pairs lack whole-entry evidence; seven have explicit lemma/component support. Seven queued stress proposals are not applied/rendered."
+    "43 pairs lack whole-entry evidence; 9 have explicit lemma/component support. Seven queued stress proposals not applied/rendered."
   ],
   "checks": {
     "prior_assets": "58/58 prior ZIP members identical before assembly; 57 non-preview members preserved",
@@ -530,7 +530,7 @@
     }
   },
   "prospective_drafts": [],
-  "next_task": "VIS-05 finish bounded reference evidence for 71 remaining pairs (7 component-supported), adjudicate seven queued stress candidates and consolidate one versioned render. No repeated segment screen. External acceptance/delivery gates pending.",
+  "next_task": "VIS-05 continue 43 remaining whole-entry evidence rows (9 component-supported), adjudicate seven queued stress candidates and consolidate one versioned render. No repeated segment screen. External acceptance/delivery gates pending.",
   "revision_candidates": [
     {
       "version": "v1.1",

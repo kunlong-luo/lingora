@@ -13,3 +13,8 @@ See [checkpoint](../VIS-05-CHECKPOINT.json) and [v1.1 revision manifest](../VIS-
 1. Continue the 71 entries without whole-entry records (seven component-supported) in [language register](../VIS-05-DICTIONARY-REVIEW.json). Prioritize finite dictionary and component review; avoid indefinite repeated searches.
 2. Adjudicate all seven [stress candidates](../VIS-05-IPA-PROPOSALS.json), including context-dependent phrase stress. Consolidate one versioned render, compare exact source, photo, text and raster outputs, preserve originals.
 3. Actual print, applicable listening, rights/release and authenticated binary transfer remain pending. Verify canonical pairing. VIS-06 independently READY only upon selection; no automatic task switch.
+
+
+## VIS-05 dictionary evidence batch 3 — 2026-12-14
+
+Added 28 whole-entry UK IPA records (34 occurrences): 27 normalized matches and one supported pronunciation variant (helmet: retain /ˈhelmɪt/ per Collins/Oxford; Cambridge /ˈhelmət/ also valid). Added 2 component-only records (gym bag, picnic blanket). Cumulative 116/159 whole-entry records (147/200 occurrences); 43 remain, 9 component/lemma-supported and 34 without either. Direct page opens failed; explicit indexed IPA results used, not audio. Seven prior stress proposals remain pending; no new source or PDF version, no original asset changes, no canonical pairing or remote binary delivery, no physical print/listening/rights acceptance. VIS-04 remains BLOCKED. Continue only the remaining register, then adjudicate proposals and render once when exact inputs are available. See docs/VIS-05-DICTIONARY-REVIEW.json and docs/VIS-05-IPA-PROPOSALS.json.

@@ -14,18 +14,21 @@
     "occurrences": 200,
     "machine_segment_matches": 145,
     "adjudicated_segment_differences": 14,
-    "whole_entry_reference_records": 88,
-    "whole_entry_reference_occurrences": 113,
-    "no_whole_entry_reference": 71,
+    "whole_entry_reference_records": 116,
+    "whole_entry_reference_occurrences": 147,
+    "no_whole_entry_reference": 43,
     "new_or_rechecked_reference_words": 17,
     "revision_words": 4,
     "batch_2_new_whole_entry_records": 31,
     "batch_2_new_whole_entry_occurrences": 41,
     "batch_2_component_only_records": 7,
     "batch_2_pending_notation_candidates": 7,
-    "without_direct_or_component_record": 64,
+    "without_direct_or_component_record": 34,
     "title_whole_entry_records": 8,
-    "title_component_records": 2
+    "title_component_records": 2,
+    "batch_3_new_whole_entry_records": 28,
+    "batch_3_new_whole_entry_occurrences": 34,
+    "batch_3_new_component_only_records": 2
   },
   "items": [
     {
@@ -535,8 +538,14 @@
       ],
       "v1_1_ipa": "/kəʊn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/kəʊn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cone",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "cool box",
@@ -578,8 +587,14 @@
       ],
       "v1_1_ipa": "/kaʊ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/kaʊ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cow",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "cup",
@@ -589,8 +604,14 @@
       ],
       "v1_1_ipa": "/kʌp/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/kʌp/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cup",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "cup holder",
@@ -623,8 +644,14 @@
       ],
       "v1_1_ipa": "/ˈkɜːtən/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/ˈkɜː.t ə n/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/curtain",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "deckchair",
@@ -666,8 +693,14 @@
       ],
       "v1_1_ipa": "/dreɪn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/dreɪn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/drain",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "duck",
@@ -677,8 +710,14 @@
       ],
       "v1_1_ipa": "/dʌk/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/dʌk/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/duck",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "dumbbell",
@@ -817,8 +856,14 @@
       ],
       "v1_1_ipa": "/ˈfiːdə/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/ˈfiː.də r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/feeder",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "fence",
@@ -830,8 +875,14 @@
       ],
       "v1_1_ipa": "/fens/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/fens/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/fence",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "fern",
@@ -841,8 +892,14 @@
       ],
       "v1_1_ipa": "/fɜːn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/fɜːn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/fern",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "field",
@@ -852,8 +909,14 @@
       ],
       "v1_1_ipa": "/fiːld/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/fiːld/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/field",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "flag",
@@ -863,8 +926,14 @@
       ],
       "v1_1_ipa": "/flæɡ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/flæɡ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/flag",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "flip-flops",
@@ -999,8 +1068,14 @@
       ],
       "v1_1_ipa": "/ɡeɪt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/ɡeɪt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/gate",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "giraffe",
@@ -1096,8 +1171,24 @@
       ],
       "v1_1_ipa": "/ˈdʒɪm bæɡ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "component_reference_only",
+      "decision": "Retain provisionally; phrase stress remains editorial.",
+      "component_evidence": {
+        "sources": [
+          {
+            "word": "gym",
+            "reference_ipa": "/dʒɪm/",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/gym"
+          },
+          {
+            "word": "bag",
+            "reference_ipa": "/bæɡ/",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/bag"
+          }
+        ],
+        "origin": "VIS-05 batch 3 retrieved UK component IPA 2026-12-14",
+        "note": "Individual segments supported; no whole-expression stress established."
+      }
     },
     {
       "word": "halfway line",
@@ -1147,8 +1238,14 @@
       ],
       "v1_1_ipa": "/hæt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/hæt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/hat",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "hay",
@@ -1158,8 +1255,14 @@
       ],
       "v1_1_ipa": "/heɪ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/heɪ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/hay",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "hay bale",
@@ -1188,8 +1291,14 @@
       ],
       "v1_1_ipa": "/hedʒ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/hedʒ/",
+        "url": "https://dictionary.cambridge.org/uk/pronunciation/english/hedge",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "helmet",
@@ -1199,8 +1308,24 @@
       ],
       "v1_1_ipa": "/ˈhelmɪt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain /ˈhelmɪt/ (Collins and Oxford); Cambridge also gives /ˈhelmət/. Both supported; not a revision.",
+      "evidence": {
+        "reference_ipa": "/ˈhel.mət/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/helmet",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "supported_variant",
+        "alternatives": [
+          {
+            "reference_ipa": "/ˈhelmɪt/",
+            "url": "https://www.collinsdictionary.com/dictionary/english/helmet"
+          },
+          {
+            "reference_ipa": "/ˈhelmɪt/",
+            "url": "https://www.oxfordlearnersdictionaries.com/definition/english/helmet"
+          }
+        ]
+      }
     },
     {
       "word": "hiking boot",
@@ -1234,8 +1359,14 @@
       ],
       "v1_1_ipa": "/hɪl/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/hɪl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/hill",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "hoop",
@@ -1261,8 +1392,14 @@
       ],
       "v1_1_ipa": "/hɔːs/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/hɔːs/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/horse",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "kettlebell",
@@ -1304,8 +1441,14 @@
       ],
       "v1_1_ipa": "/ˈlædə/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/ˈlæd.ə r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/ladder",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "lamppost",
@@ -1334,8 +1477,14 @@
       ],
       "v1_1_ipa": "/leɪn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/leɪn/",
+        "url": "https://dictionary.cambridge.org/us/pronunciation/english/lane",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "lane rope",
@@ -1356,8 +1505,14 @@
       ],
       "v1_1_ipa": "/ˈlæntən/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/ˈlæn.tən/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/lantern",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "lawn",
@@ -1367,8 +1522,14 @@
       ],
       "v1_1_ipa": "/lɔːn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/lɔːn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/lawn",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "lifebuoy",
@@ -1422,8 +1583,14 @@
       ],
       "v1_1_ipa": "/ˈlɒkə/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/ˈlɒk.ə r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/locker",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "log",
@@ -1434,8 +1601,14 @@
       ],
       "v1_1_ipa": "/lɒɡ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/lɒɡ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/log",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "map",
@@ -1462,8 +1635,14 @@
       ],
       "v1_1_ipa": "/mæt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/mæt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/mat",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "mirror",
@@ -1473,8 +1652,14 @@
       ],
       "v1_1_ipa": "/ˈmɪrə/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/ˈmɪr.ə r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/mirror",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "moss",
@@ -1484,8 +1669,14 @@
       ],
       "v1_1_ipa": "/mɒs/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/mɒs/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/moss",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "mountain",
@@ -1528,8 +1719,14 @@
       ],
       "v1_1_ipa": "/net/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "Retain; UK IPA matches after syllable separator/conditional final r normalization.",
+      "evidence": {
+        "reference_ipa": "/net/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/net",
+        "origin": "VIS-05 batch 3 retrieved UK IPA in indexed dictionary result, 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "path",
@@ -1575,8 +1772,24 @@
       ],
       "v1_1_ipa": "/ˈpɪknɪk ˌblæŋkɪt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "component_reference_only",
+      "decision": "Retain provisionally; phrase stress remains editorial.",
+      "component_evidence": {
+        "sources": [
+          {
+            "word": "picnic",
+            "reference_ipa": "/ˈpɪk.nɪk/",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/picnic"
+          },
+          {
+            "word": "blanket",
+            "reference_ipa": "/ˈblæŋ.kɪt/",
+            "url": "https://dictionary.cambridge.org/pronunciation/english/blanket"
+          }
+        ],
+        "origin": "VIS-05 batch 3 retrieved UK component IPA 2026-12-14",
+        "note": "Individual segments supported; no whole-expression stress established."
+      }
     },
     {
       "word": "plant",
@@ -2605,7 +2818,7 @@
     "prepositions": 40,
     "decision": "Read all ten source pages, retain conversational British spelling and wording. All 30 connected-speech annotations match source sentences as recorded by prior actual volume QA; reviewed weak forms, consonant-vowel linking, linking r and optional stress. Do not imply a single mandatory intonation or audio listening. A1–A2 label refers to teaching format, not certification of every technical term."
   },
-  "limitations": "Whole-entry evidence includes prior and contemporaneous search results; not all reference forms establish unique mandatory stress. 71 entries lack whole-entry evidence, seven with explicit lemma/component records. Two titles component-only. Seven proposals pending adjudication and rendering. No listening/physical/binary acceptance.",
+  "limitations": "43 entries lack whole-entry evidence, 9 with explicit lemma/component records; 34 without either. Two titles component-only. Seven proposals pending adjudication/rendering. No listening/physical/binary acceptance.",
   "batch_2": {
     "base_commit": "c4c8dab5a055da20f5fd2379b960b1689b97301a",
     "date": "2026-12-14",
@@ -2693,5 +2906,48 @@
     "rule_or_component_only": 7,
     "preserved_both_evidence": true
   },
-  "pending_revision": "VIS-05-IPA-PROPOSALS.json"
+  "pending_revision": "VIS-05-IPA-PROPOSALS.json",
+  "batch_3": {
+    "base_commit": "68b501ea6dc395e60a87e1ab36e9aa841c07689c",
+    "date": "2026-12-14",
+    "whole_entry_rows": [
+      "cone",
+      "cow",
+      "cup",
+      "curtain",
+      "drain",
+      "duck",
+      "feeder",
+      "fence",
+      "fern",
+      "field",
+      "flag",
+      "gate",
+      "hat",
+      "hay",
+      "hedge",
+      "helmet",
+      "hill",
+      "horse",
+      "ladder",
+      "lane",
+      "lantern",
+      "lawn",
+      "locker",
+      "log",
+      "mat",
+      "mirror",
+      "moss",
+      "net"
+    ],
+    "component_only_rows": [
+      "gym bag",
+      "picnic blanket"
+    ],
+    "comparison_counts": {
+      "match": 27,
+      "supported_variant": 1
+    },
+    "scope": "Indexed UK IPA text evidence; direct page opens failed, search results supplied explicit IPA. No audio, rendering or binary transfer. Seven pre-existing stress proposals remain pending."
+  }
 }
