@@ -14,11 +14,15 @@
     "occurrences": 200,
     "machine_segment_matches": 145,
     "adjudicated_segment_differences": 14,
-    "whole_entry_reference_records": 57,
-    "whole_entry_reference_occurrences": 72,
-    "no_whole_entry_reference": 102,
+    "whole_entry_reference_records": 79,
+    "whole_entry_reference_occurrences": 101,
+    "no_whole_entry_reference": 80,
     "new_or_rechecked_reference_words": 17,
-    "revision_words": 4
+    "revision_words": 4,
+    "batch_2_new_whole_entry_records": 22,
+    "batch_2_new_whole_entry_occurrences": 29,
+    "batch_2_component_only_records": 4,
+    "batch_2_pending_notation_candidates": 6
   },
   "items": [
     {
@@ -111,8 +115,14 @@
       ],
       "v1_1_ipa": "/bɑːn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/bɑːn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/barn",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "basket",
@@ -158,8 +168,14 @@
       ],
       "v1_1_ipa": "/ˈbiːtʃ bæɡ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "whole-expression segment reference; stress unspecified, still open",
+      "evidence": {
+        "reference_ipa": "/biːtʃ bæɡ/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/beach-bag",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_unspecified"
+      }
     },
     {
       "word": "beach ball",
@@ -185,8 +201,15 @@
       ],
       "v1_1_ipa": "/ˈbiːtʃ ʌmˌbrelə/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "candidate only; preserve v1.1 pending consolidated review and actual render",
+      "evidence": {
+        "reference_ipa": "/biːtʃ ʌmˈbrɛlə/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/beach-umbrella",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_difference"
+      },
+      "proposed_ipa": "/biːtʃ ʌmˈbrelə/"
     },
     {
       "word": "bench",
@@ -200,8 +223,14 @@
       ],
       "v1_1_ipa": "/bentʃ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/bentʃ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bench",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "bicycle",
@@ -211,8 +240,14 @@
       ],
       "v1_1_ipa": "/ˈbaɪsɪkəl/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/ˈbaɪ.sɪ.k ə l/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bicycle",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "binoculars",
@@ -259,8 +294,14 @@
       ],
       "v1_1_ipa": "/brɪdʒ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/brɪdʒ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bridge",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "bucket",
@@ -270,8 +311,14 @@
       ],
       "v1_1_ipa": "/ˈbʌkɪt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/ˈbʌk.ɪt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/bucket",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "camera",
@@ -299,8 +346,14 @@
       ],
       "v1_1_ipa": "/ˈkæmpɪŋ tʃeə/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/ˈkæmpɪŋ tʃɛə/",
+        "url": "https://www.collinsdictionary.com/us/dictionary/english/camping-chair",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "camping stove",
@@ -326,8 +379,14 @@
       ],
       "v1_1_ipa": "/ˈkɑːpɪt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/ˈkɑː.pɪt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/carpet",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "ceiling",
@@ -353,8 +412,15 @@
       ],
       "v1_1_ipa": "/ˈsentə ˌsɜːkəl/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "candidate only; preserve v1.1 pending consolidated review and actual render",
+      "evidence": {
+        "reference_ipa": "/ˌsen.tə ˈsɜː.k ə l/",
+        "url": "https://dictionary.cambridge.org/dictionary/english/centre-circle",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_difference"
+      },
+      "proposed_ipa": "/ˌsentə ˈsɜːkəl/"
     },
     {
       "word": "clock",
@@ -384,8 +450,14 @@
       ],
       "v1_1_ipa": "/klaʊd/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/klaʊd/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cloud",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "compass",
@@ -471,8 +543,14 @@
       ],
       "v1_1_ipa": "/ˈkʌp ˌhəʊldə/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/ˈkʌp ˌhəʊl.də r/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/cup-holder",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "curtain",
@@ -547,8 +625,14 @@
       ],
       "v1_1_ipa": "/ˈdʌmbel/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/ˈdʌm.bel/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/dumbbell",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "dumbbell rack",
@@ -587,8 +671,15 @@
       ],
       "v1_1_ipa": "/ˈeksəsaɪz bɔːl/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "candidate only; preserve v1.1 pending consolidated review and actual render",
+      "evidence": {
+        "reference_ipa": "/ˈek.sə.saɪz ˌbɔːl/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/exercise-ball",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "secondary_stress_difference"
+      },
+      "proposed_ipa": "/ˈeksəsaɪz ˌbɔːl/"
     },
     {
       "word": "exercise bike",
@@ -614,8 +705,18 @@
       ],
       "v1_1_ipa": "/ˈeɡzɪt saɪn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain existing voiced exit variant provisionally; full expression source shows voiceless variant, not an exact whole-entry match",
+      "evidence": {
+        "reference_ipa": "/ˈɛksɪt saɪn/",
+        "url": "https://www.collinsdictionary.com/us/dictionary/english-pronunciations/exit-sign",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "variant_component_supported",
+        "component_variant": {
+          "reference_ipa": "/ˈek.sɪt/ /ˈeɡ.zɪt/",
+          "url": "https://dictionary.cambridge.org/dictionary/english/exit"
+        }
+      }
     },
     {
       "word": "farmhouse",
@@ -699,8 +800,13 @@
       ],
       "v1_1_ipa": "/ˈflɪp flɒps/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "component_reference_only",
+      "decision": "retain v1.1 provisionally; whole-expression evidence remains pending",
+      "component_evidence": {
+        "url": "https://dictionary.cambridge.org/pronunciation/english/flip-flop",
+        "note": "Singular /ˈflɪp.flɒp/ plus regular voiceless plural /s/; no independent plural entry retrieved.",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14"
+      }
     },
     {
       "word": "flippers",
@@ -737,8 +843,15 @@
       ],
       "v1_1_ipa": "/ˈfəʊm ˌrəʊlə/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "candidate only; preserve v1.1 pending consolidated review and actual render",
+      "evidence": {
+        "reference_ipa": "/ˌfəʊm ˈrəʊ.lə r/",
+        "url": "https://dictionary.cambridge.org/dictionary/english/foam-roller",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_difference"
+      },
+      "proposed_ipa": "/ˌfəʊm ˈrəʊlə/"
     },
     {
       "word": "folding table",
@@ -748,8 +861,13 @@
       ],
       "v1_1_ipa": "/ˈfəʊldɪŋ teɪbəl/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "component_reference_only",
+      "decision": "retain v1.1 provisionally; whole-expression evidence remains pending",
+      "component_evidence": {
+        "url": "https://dictionary.cambridge.org/example/english/folding-table",
+        "note": "Component UK /ˈfəʊl.dɪŋ/ and /ˈteɪ.b ə l/; phrase stress not shown.",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14"
+      }
     },
     {
       "word": "footbridge",
@@ -889,8 +1007,15 @@
       ],
       "v1_1_ipa": "/ˌhɑːfweɪ ˈlaɪn/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "candidate only; preserve v1.1 pending consolidated review and actual render",
+      "evidence": {
+        "reference_ipa": "/hɑːfˈweɪ ˌlaɪn/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/halfway-line",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_difference"
+      },
+      "proposed_ipa": "/hɑːfˈweɪ ˌlaɪn/"
     },
     {
       "word": "handrail",
@@ -938,8 +1063,14 @@
       ],
       "v1_1_ipa": "/ˈheɪ beɪl/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "whole-expression segment reference; stress unspecified, still open",
+      "evidence": {
+        "reference_ipa": "/heɪ beɪl/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/hay-bale",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_unspecified"
+      }
     },
     {
       "word": "hedge",
@@ -973,8 +1104,15 @@
       ],
       "v1_1_ipa": "/ˈhaɪkɪŋ buːt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "candidate only; preserve v1.1 pending consolidated review and actual render",
+      "evidence": {
+        "reference_ipa": "/ˈhaɪ.kɪŋ ˌbuːt/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/hiking-boot",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "secondary_stress_difference"
+      },
+      "proposed_ipa": "/ˈhaɪkɪŋ ˌbuːt/"
     },
     {
       "word": "hill",
@@ -1659,8 +1797,14 @@
       ],
       "v1_1_ipa": "/ˈsliːpɪŋ ˌbæɡ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/ˈsliː.pɪŋ ˌbæɡ/",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/sleeping-bag",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "sleeping mat",
@@ -1670,8 +1814,13 @@
       ],
       "v1_1_ipa": "/ˈsliːpɪŋ mæt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "component_reference_only",
+      "decision": "retain v1.1 provisionally; whole-expression evidence remains pending",
+      "component_evidence": {
+        "url": "https://www.collinsdictionary.com/dictionary/english/sleeping-mat",
+        "note": "Collocation and component segment transcriptions /sliːpɪŋ/, /mæt/; phrase stress not shown.",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14"
+      }
     },
     {
       "word": "spade",
@@ -1703,8 +1852,14 @@
       ],
       "v1_1_ipa": "/ˈspɔːts bæɡ/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "whole-expression segment reference; stress unspecified, still open",
+      "evidence": {
+        "reference_ipa": "/spɔːts bæɡ/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/sports-bag",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "stress_unspecified"
+      }
     },
     {
       "word": "starting block",
@@ -1752,8 +1907,13 @@
       ],
       "v1_1_ipa": "/ˈstrɔː hæt/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "component_reference_only",
+      "decision": "retain v1.1 provisionally; whole-expression evidence remains pending",
+      "component_evidence": {
+        "url": "https://dictionary.cambridge.org/us/example/english/straw-hat",
+        "note": "Component UK /strɔː/ and /hæt/; collocation only, phrase stress not shown.",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14"
+      }
     },
     {
       "word": "stream",
@@ -1819,8 +1979,14 @@
       ],
       "v1_1_ipa": "/ˈswɪmɪŋ kæp/",
       "screen": "normalized_segment_match",
-      "status": "machine_segment_match_editorial_only",
-      "decision": "retain editorial form; segment screening only, no independent whole-entry stress verification"
+      "status": "recorded_whole_entry_reference",
+      "decision": "retain; matches recorded whole-entry UK form after notation normalisation (syllable separators, conditional final r, Collins ɛ/e convention)",
+      "evidence": {
+        "reference_ipa": "/ˈswɪmɪŋ kæp/",
+        "url": "https://www.collinsdictionary.com/dictionary/english/swimming-cap",
+        "origin": "VIS-05 independent evidence batch 2; retrieved 2026-12-14",
+        "comparison": "match"
+      }
     },
     {
       "word": "swimming pool",
@@ -2207,5 +2373,83 @@
     "prepositions": 40,
     "decision": "Read all ten source pages, retain conversational British spelling and wording. All 30 connected-speech annotations match source sentences as recorded by prior actual volume QA; reviewed weak forms, consonant-vowel linking, linking r and optional stress. Do not imply a single mandatory intonation or audio listening. A1–A2 label refers to teaching format, not certification of every technical term."
   },
-  "limitations": "Recorded whole-entry evidence includes prior records from VIS-04 and VIS-05, not all refreshed in this session. Remaining machine-matched entries editorially retained, not independent dictionary or stress verification; future reviewer can use this finite register. No physical or listening approval. Original v1.0 retained."
+  "limitations": "Recorded whole-entry evidence includes prior records from VIS-04 and VIS-05, not all refreshed in this session. Remaining machine-matched entries editorially retained, not independent dictionary or stress verification; future reviewer can use this finite register. No physical or listening approval. Original v1.0 retained.",
+  "batch_2": {
+    "base_commit": "c4c8dab5a055da20f5fd2379b960b1689b97301a",
+    "date": "2026-12-14",
+    "whole_entry_rows": 22,
+    "component_only_rows": 4,
+    "comparison_counts": {
+      "stress_difference": 4,
+      "secondary_stress_difference": 2,
+      "match": 12,
+      "stress_unspecified": 3,
+      "variant_component_supported": 1
+    },
+    "candidate_changes": [
+      {
+        "word": "foam roller",
+        "scenes": [
+          "EN-042"
+        ],
+        "current": "/ˈfəʊm ˌrəʊlə/",
+        "proposed": "/ˌfəʊm ˈrəʊlə/",
+        "kind": "stress_difference",
+        "url": "https://dictionary.cambridge.org/dictionary/english/foam-roller"
+      },
+      {
+        "word": "exercise ball",
+        "scenes": [
+          "EN-042"
+        ],
+        "current": "/ˈeksəsaɪz bɔːl/",
+        "proposed": "/ˈeksəsaɪz ˌbɔːl/",
+        "kind": "secondary_stress_difference",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/exercise-ball"
+      },
+      {
+        "word": "hiking boot",
+        "scenes": [
+          "EN-046"
+        ],
+        "current": "/ˈhaɪkɪŋ buːt/",
+        "proposed": "/ˈhaɪkɪŋ ˌbuːt/",
+        "kind": "secondary_stress_difference",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/hiking-boot"
+      },
+      {
+        "word": "beach umbrella",
+        "scenes": [
+          "EN-045"
+        ],
+        "current": "/ˈbiːtʃ ʌmˌbrelə/",
+        "proposed": "/biːtʃ ʌmˈbrelə/",
+        "kind": "stress_difference",
+        "url": "https://www.collinsdictionary.com/dictionary/english/beach-umbrella"
+      },
+      {
+        "word": "centre circle",
+        "scenes": [
+          "EN-044"
+        ],
+        "current": "/ˈsentə ˌsɜːkəl/",
+        "proposed": "/ˌsentə ˈsɜːkəl/",
+        "kind": "stress_difference",
+        "url": "https://dictionary.cambridge.org/dictionary/english/centre-circle"
+      },
+      {
+        "word": "halfway line",
+        "scenes": [
+          "EN-044"
+        ],
+        "current": "/ˌhɑːfweɪ ˈlaɪn/",
+        "proposed": "/hɑːfˈweɪ ˌlaɪn/",
+        "kind": "stress_difference",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/halfway-line"
+      }
+    ],
+    "remaining_without_whole_entry": 80,
+    "remaining_without_whole_entry_or_new_component_record": 76,
+    "scope": "Evidence-only; no v1.1 source, PDF, photo, manifest hash or acceptance status changes. Whole-entry references do not imply exact IPA/stress matches."
+  }
 }
