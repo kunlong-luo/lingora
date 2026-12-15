@@ -1,0 +1,85 @@
+{
+  "scene": "EN-042",
+  "status": "local digital sample; whole volume and remote binary pending",
+  "photo_provenance": "independent AI-generated photorealistic gym",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 21764
+    }
+  ],
+  "visual_review": "Final Poppler 144 DPI inspected; mirror anchor moved to avoid hidden endpoint; mat anchor moved onto blue mat. All 20 anchors checked; no visible label overlap or clipping.",
+  "language": "Editorial review of all fields, all three connected-speech examples match source sentences; explicit Cambridge UK evidence for barbell, rowing machine and skipping rope; other independent dictionary review pending.",
+  "dictionary_evidence": [
+    {
+      "word": "barbell",
+      "uk_ipa": "/ˈbɑː.bel/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/barbell"
+    },
+    {
+      "word": "rowing machine",
+      "uk_ipa": "/ˈrəʊ.ɪŋ məˌʃiːn/",
+      "url": "https://dictionary.cambridge.org/es/pronunciaci%C3%B3n/ingles/rowing-machine"
+    },
+    {
+      "word": "skipping rope",
+      "uk_ipa": "/ˈskɪp.ɪŋ ˌrəʊp/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/skipping-rope"
+    }
+  ],
+  "prior_assets": "All seven EN-041 core/render/script assets matched prior QA hashes",
+  "combined_preview": "2 pages, geometry pass; 6/6 raster comparisons at 1.7x, 2x, 3x",
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-042.png": {
+      "bytes": 3154504,
+      "sha256": "8b003f163a83dfbd9ce510290856601f92feb75666ce72f5b23da51dcc9124c5",
+      "git_blob": "980f6833eb29f5bd9a382f4aff6d8af8e87d8782"
+    },
+    "scenes/EN-042.json": {
+      "bytes": 4064,
+      "sha256": "800fbb3181af778f7fe79c39513bb5b1dff645dce2565fbc6fa7a8426e0be43a",
+      "git_blob": "3482e0d77cb58c518e9bdc49ce9a1b56d148dc74"
+    },
+    "render/EN-042.pdf": {
+      "bytes": 5136356,
+      "sha256": "7e77a6174f316274173ce174d130e2901f7bac3b96d75f0e7747a019fbd07dc5",
+      "git_blob": "71f04d9024c5f4fa81a9f2b7315211b14b841558"
+    },
+    "render/EN-042.png": {
+      "bytes": 2054128,
+      "sha256": "95ff6d940d6da17e92ea79def4e9f8a603b823ea41d5d220ed7f002f1a06742d",
+      "git_blob": "764dedbe1b55f4eb99a077f632b85f9ac2c3f927"
+    },
+    "render/EN-042-poppler.png": {
+      "bytes": 1641795,
+      "sha256": "7b18eda056819c63e86557bc7918ad49a44feaf932934c1b68f01d3e4dc3d385",
+      "git_blob": "e165afdb645038fa51ecc5e3ad7fcec905a63237"
+    }
+  }
+}

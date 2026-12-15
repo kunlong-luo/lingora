@@ -1,28 +1,28 @@
 {
   "scope": "VIS-05 Volume 05 Outdoor & Leisure — partial local sample",
-  "base_commit": "f9b0148d2302c319062e39caaefddee19c28bf51",
+  "base_commit": "becda3229904cade866c0c479548f0af34bcdbc4",
   "counts": {
-    "local_photos": 1,
-    "local_single_page_pdfs": 1,
-    "remote_anchored_drafts": 1,
+    "local_photos": 2,
+    "local_single_page_pdfs": 2,
+    "remote_anchored_drafts": 2,
     "remote_canonical_scenes": 0,
     "remote_photos": 0,
     "remote_full_visual_pdf": 0
   },
   "local_bundle": {
-    "name": "Lingora_VIS-05_EN-041_sample.zip",
-    "bytes": 12695536,
-    "sha256": "1ff1c5d33066e37f121e6feff665f8e7497770e55dd53c8bdc9c4daf2c07dd4d",
-    "git_blob": "acffee0033005e2dcc470b81b212b4b629d80120",
-    "members": 8,
+    "name": "Lingora_VIS-05_EN-041-042_samples.zip",
+    "bytes": 32420117,
+    "sha256": "96d39ec601be0f7c1d357657beb22ea8721be793b766fad0126a321e8b0c14f8",
+    "git_blob": "e8edef11125aeab4ad006304a93e3070be1790a8",
+    "members": 15,
     "zip_crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-05_EN-041_Preview_A4.pdf",
-    "bytes": 5648096,
-    "sha256": "fc3fa4af3134ea9352d79489d7071e12af5d073602f61ecf6ee373d5d2ca04c6",
-    "git_blob": "e0ddbb7749ecd87736d597db7420bd5deb98fc02",
-    "pages": 1
+    "name": "Lingora_Volume-05_EN-041-042_Preview_A4.pdf",
+    "bytes": 10769175,
+    "sha256": "0223f64cdbd15c9b6f3ec972dd1dc048037e7a2217760b17b55b8856d47ff41d",
+    "git_blob": "0c2d6a324b3c9d6ce52eacea07d21d5297c89a57",
+    "pages": 2
   },
   "assets": [
     {
@@ -39,7 +39,7 @@
       "sha256": "4f2b59df52a8ad2bcb01599f041764fc765aff6747d14098cbfc3de38a6a1c46",
       "git_blob": "383f5c9fb2d7c7e2c4f93ed61a0649a08a01ad95",
       "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-041.json",
-      "remote_status": "draft blob created; verify main after commit"
+      "remote_status": "verified draft in prior main"
     },
     {
       "path": "render/EN-041.pdf",
@@ -80,11 +80,50 @@
       "git_blob": "c71bf59c06b77580440e9b085855263752737d44",
       "remote_path": "scripts/check_layout.py",
       "remote_status": "existing exact repo script"
+    },
+    {
+      "path": "photos/EN-042.png",
+      "bytes": 3154504,
+      "sha256": "8b003f163a83dfbd9ce510290856601f92feb75666ce72f5b23da51dcc9124c5",
+      "git_blob": "980f6833eb29f5bd9a382f4aff6d8af8e87d8782",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "scenes/EN-042.json",
+      "bytes": 4064,
+      "sha256": "800fbb3181af778f7fe79c39513bb5b1dff645dce2565fbc6fa7a8426e0be43a",
+      "git_blob": "3482e0d77cb58c518e9bdc49ce9a1b56d148dc74",
+      "remote_path": "volumes/volume-05-outdoor-and-leisure/drafts/EN-042.json",
+      "remote_status": "draft blob created; verify main after commit"
+    },
+    {
+      "path": "render/EN-042.pdf",
+      "bytes": 5136356,
+      "sha256": "7e77a6174f316274173ce174d130e2901f7bac3b96d75f0e7747a019fbd07dc5",
+      "git_blob": "71f04d9024c5f4fa81a9f2b7315211b14b841558",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-042.png",
+      "bytes": 2054128,
+      "sha256": "95ff6d940d6da17e92ea79def4e9f8a603b823ea41d5d220ed7f002f1a06742d",
+      "git_blob": "764dedbe1b55f4eb99a077f632b85f9ac2c3f927",
+      "remote_path": null,
+      "remote_status": "local only"
+    },
+    {
+      "path": "render/EN-042-poppler.png",
+      "bytes": 1641795,
+      "sha256": "7b18eda056819c63e86557bc7918ad49a44feaf932934c1b68f01d3e4dc3d385",
+      "git_blob": "e165afdb645038fa51ecc5e3ad7fcec905a63237",
+      "remote_path": null,
+      "remote_status": "local only"
     }
   ],
-  "next_scene": "EN-042 Gym",
+  "next_scene": "EN-043 Swimming pool",
   "remaining": [
-    "EN-042",
     "EN-043",
     "EN-044",
     "EN-045",
@@ -97,5 +136,9 @@
   "blockers": [
     "No verified local-file-to-GitHub binary transfer channel from previous VIS-04 attempts; no new binary transfer claimed.",
     "Full independent dictionary review, physical printing and listening not yet completed."
-  ]
+  ],
+  "checks": {
+    "prior_assets": "7/7 exact hashes",
+    "combined_preview": "geometry passed, 6/6 raster comparisons"
+  }
 }
