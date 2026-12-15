@@ -16,7 +16,7 @@ Status: READY, BLOCKED, or DONE for the specific scope. Dates below are planning
 | EDU-02 | EDU | EN-013–020 companion drafts | Existing text | DONE | 8 drafts, original sentences matched |
 | EDU-03 | EDU | Review EN-001–020 including 6 existing drafts | EDU-01, EDU-02 | DONE | Dictionary/proofreading, 2 ten-page companion PDFs rendered and inspected |
 | VIS-04 | VIS | EN-031–040 | Locked renderer | BLOCKED (local v1.1 digital/editorial complete; delivery/physical evidence pending) | 10 photos, canonical JSON, label/linguistic QA, 10-page PDF |
-| VIS-05 | VIS | EN-041–050 | Locked renderer | READY | Same |
+| VIS-05 | VIS | EN-041–050 | Locked renderer | READY (partial; 1/10 local digitally checked) | Same |
 | VIS-06 | VIS | EN-051–060 | Locked renderer | READY | Same |
 | EDU-04 | EDU | EN-031–040 companions | VIS-04 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
 | EDU-05 | EDU | EN-041–050 companions | VIS-05 canonical text (per scene) | READY after text handoff | 10 reviewed companion pages |
@@ -86,3 +86,8 @@ VIS-04 local digital production and bounded editorial review are complete; v1.1 
 
 
 VIS-04 v1.1 staging tool tested; actual transfer and acceptance still blocked. See [delivery QA](VIS-04-DELIVERY-v1.1-QA.json). Do not repeat unchanged local tasks; independently READY VIS-05 may be selected separately if the owner chooses, without closing VIS-04 or advancing EDU-04's canonical dependency.
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 is now active (partial): EN-041 Park, one independent local RGB 1536×1024 photo, anchored draft JSON, actual one-page A4 PDF and eight-member sample ZIP verified. Twenty anchors, fixed 0.15 pt geometry, extracted teaching text, two embedded fonts and actual Poppler review passed. Corrected cloud anchor and contextual for‿a linking r; selected UK dictionary evidence recorded. Remaining EN-042–050, whole-volume independent language and physical/listening QA, actual binary delivery and canonical pairing pending. VIS-04 remains BLOCKED; no change to durable asset or audio counts. Resume EN-042 Gym in VIS-05.
+
+[Checkpoint](VIS-05-CHECKPOINT.json) · [Photo queue](VIS-05-PHOTO-QUEUE.md) · [Handoff](handoffs/VIS-05.md).

@@ -41,7 +41,7 @@ Use [completion plan](docs/COMPLETION-PLAN.md) as the detailed task register. Wo
 ## Single-task session mode (owner instruction)
 Complete one task register ID per chat; verify deliverables, update status and handoff, commit, then stop. In a sequential coordinator session commit directly to main with expected-head check. For genuinely concurrent workers retain scoped branches/PRs. Give the next task ID and a copyable prompt for the owner to open a new chat; do not claim to open chats automatically. EDU-01 and EDU-02 complete at draft scope; EDU-03 complete at editorial and digital PDF QA scope. Next VIS-04. See docs/handoffs/EDU-03.md.
 
-## Current VIS-04 execution state
+## VIS-04 blocked delivery state
 VIS-04 remains BLOCKED on final delivery/physical evidence; local digital and bounded editorial work complete in v1.1. See latest status below.
 Use [current handoff](docs/handoffs/VIS-04.md), [photo queue](docs/VIS-04-PHOTO-QUEUE.md), and [verified checkpoint](docs/VIS-04-CHECKPOINT.json). Preserve existing originals. Do not repeat solved checker recovery, fabricate progress from generated dashboard images, or claim a binary import until exact remote paths are verified. Earlier VIS-04 milestones remain in the handoff history and per-scene QA records.
 
@@ -67,3 +67,8 @@ VIS-04 — current status (2026-12-14): local digital production and bounded edi
 
 
 VIS-04: tested v1.1 staging tool and [delivery QA](docs/VIS-04-DELIVERY-v1.1-QA.json) now available. Do not repeat unchanged staging, language checks, or visual production while the delivery/physical gates remain blocked. Resume only with new evidence; independent READY work remains subject to the task register and owner scope.
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 is now active (partial): EN-041 Park, one independent local RGB 1536×1024 photo, anchored draft JSON, actual one-page A4 PDF and eight-member sample ZIP verified. Twenty anchors, fixed 0.15 pt geometry, extracted teaching text, two embedded fonts and actual Poppler review passed. Corrected cloud anchor and contextual for‿a linking r; selected UK dictionary evidence recorded. Remaining EN-042–050, whole-volume independent language and physical/listening QA, actual binary delivery and canonical pairing pending. VIS-04 remains BLOCKED; no change to durable asset or audio counts. Resume EN-042 Gym in VIS-05.
+
+[Checkpoint](docs/VIS-05-CHECKPOINT.json) · [Photo queue](docs/VIS-05-PHOTO-QUEUE.md) · [Handoff](docs/handoffs/VIS-05.md).

@@ -44,7 +44,7 @@ Reported visual production: 30/60; generated companion PDF coverage: 30/60 (Volu
 | EN-038 | Library | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-039 | Classroom | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-040 | Factory workshop | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
-| EN-041 | Park | Planned | Planned | Pending | Not started |
+| EN-041 | Park | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-042 | Gym | Planned | Planned | Pending | Not started |
 | EN-043 | Swimming pool | Planned | Planned | Pending | Not started |
 | EN-044 | Basketball court | Planned | Planned | Pending | Not started |
@@ -144,3 +144,8 @@ VIS-04 — current status (2026-12-14): local digital production and bounded edi
 ## VIS-04 v1.1 delivery preparation
 v1.1 delivery preparation (2026-12-14): supplied 98,754,357-byte archive matches the revision manifest; 34/34 member Git blob IDs match, including the two scripts and QA record. New `scripts/prepare_vis04_v11_import.py` verifies the exact v1.1 ZIP, stages 21 proposed files and refuses wrong version, incorrect archive/member hashes and existing output. Local staged readback 21/21 passed. Tests used the local manifest projection cross-checked against all remote member IDs; this is not actual GitHub binary delivery. Current main still has ten v1.1 versioned JSONs and zero canonical photos/scenes/full PDFs for Volume 04. No new network/authenticated transfer channel or actual print/listening evidence. VIS-04 stays BLOCKED; do not repeat completed local checks without changed inputs. No downstream task started in this session.
 [QA](docs/VIS-04-DELIVERY-v1.1-QA.json). Remaining gates: actual binary delivery, canonical pairing, physical print and applicable final listening/rights evidence. No additional page or publication count.
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 is now active (partial): EN-041 Park, one independent local RGB 1536×1024 photo, anchored draft JSON, actual one-page A4 PDF and eight-member sample ZIP verified. Twenty anchors, fixed 0.15 pt geometry, extracted teaching text, two embedded fonts and actual Poppler review passed. Corrected cloud anchor and contextual for‿a linking r; selected UK dictionary evidence recorded. Remaining EN-042–050, whole-volume independent language and physical/listening QA, actual binary delivery and canonical pairing pending. VIS-04 remains BLOCKED; no change to durable asset or audio counts. Resume EN-042 Gym in VIS-05.
+
+[Checkpoint](docs/VIS-05-CHECKPOINT.json) · [Photo queue](docs/VIS-05-PHOTO-QUEUE.md) · [Handoff](docs/handoffs/VIS-05.md).

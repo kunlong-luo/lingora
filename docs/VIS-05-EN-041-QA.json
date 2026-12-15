@@ -1,0 +1,97 @@
+{
+  "scene": "EN-041",
+  "status": "local digital sample; whole volume and remote binary pending",
+  "photo_provenance": "independent AI-generated photorealistic urban park, not an actual named location",
+  "photo_size_px": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_ppi": 205.33894736842106,
+  "geometry_tolerance_pt": 0.15,
+  "geometry": "pass",
+  "counts": {
+    "labels": 13,
+    "nums": 7,
+    "phrases": 12,
+    "adj": 3,
+    "prep": 4,
+    "sent": 6,
+    "cs": 3,
+    "q": 3
+  },
+  "text_extraction": "all teaching fields found; no replacement character",
+  "embedded_fonts": [
+    {
+      "name": "AAAAAA+NotoSans-Bold",
+      "embedded_bytes": 19280
+    },
+    {
+      "name": "AAAAAA+NotoSans-Regular",
+      "embedded_bytes": 21900
+    }
+  ],
+  "visual_review": "Final Poppler 144 DPI inspected, all 20 anchors checked. Cloud anchor corrected from blue sky to cloud; no visible clipping or overlap.",
+  "language": "Editorially reviewed all fields; connected speech examples source-matched. Explicit UK dictionary evidence for lamppost and litter bin, weak for/linking r; corrected for a to /fər/ in context. Other vocabulary not independently fully verified.",
+  "dictionary_evidence": [
+    {
+      "word": "lamppost",
+      "uk_ipa": "/ˈlæmp.pəʊst/",
+      "url": "https://dictionary.cambridge.org/de/aussprache/englisch/lamppost"
+    },
+    {
+      "word": "litter bin",
+      "uk_ipa": "/ˈlɪt.ə ˌbɪn/",
+      "url": "https://dictionary.cambridge.org/us/pronunciation/english/litter-bin"
+    },
+    {
+      "word": "for",
+      "uk_weak": "/fə r/",
+      "url": "https://dictionary.cambridge.org/us/pronunciation/english/for"
+    },
+    {
+      "topic": "conditional linking r",
+      "url": "https://dictionary.cambridge.org/help/phonetics.html"
+    }
+  ],
+  "physical_print": "not tested",
+  "listening": "not tested",
+  "remote_binary": "not uploaded",
+  "assets": {
+    "photos/EN-041.png": {
+      "bytes": 4017978,
+      "sha256": "0d6b23fdd5a617dab927b8442e9f863808cc82b94a31241b3235ab63e500aa98",
+      "git_blob": "7a8529cd7cd7f9cef343df25f16dc6a29ec13c80"
+    },
+    "scenes/EN-041.json": {
+      "bytes": 3997,
+      "sha256": "4f2b59df52a8ad2bcb01599f041764fc765aff6747d14098cbfc3de38a6a1c46",
+      "git_blob": "383f5c9fb2d7c7e2c4f93ed61a0649a08a01ad95"
+    },
+    "render/EN-041.pdf": {
+      "bytes": 5648096,
+      "sha256": "fc3fa4af3134ea9352d79489d7071e12af5d073602f61ecf6ee373d5d2ca04c6",
+      "git_blob": "e0ddbb7749ecd87736d597db7420bd5deb98fc02"
+    },
+    "render/EN-041.png": {
+      "bytes": 2248555,
+      "sha256": "077ab0da62e6392e3b3c42bbeedce87ebe3d2fbc3e19fb5763ad896e7d02f75e",
+      "git_blob": "a67e940fc2fa28d890b90da033fa066f4b436892"
+    },
+    "render/EN-041-poppler.png": {
+      "bytes": 1940122,
+      "sha256": "7db46ec6cecffc62e2a6d72e639657d5725bf2b75dae75874ab5582d3154aa40",
+      "git_blob": "b708c3935791b4d5fe29d9a0e308296a606f62af"
+    },
+    "scripts/render_scene.py": {
+      "bytes": 6050,
+      "sha256": "fb42f7364b34cd4e3f591a9e2da68ad8b8c2dbd32179e40e9643d76651db7bca",
+      "git_blob": "f4008e395848b96f9f31af1b347000f1b42fd64b"
+    },
+    "scripts/check_layout.py": {
+      "bytes": 3447,
+      "sha256": "c37aeb2fa03d241a8eafca8ea2c6df711a02344a9b4d5d021afd5728273648cf",
+      "git_blob": "c71bf59c06b77580440e9b085855263752737d44"
+    }
+  }
+}

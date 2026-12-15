@@ -41,7 +41,7 @@ EDU-02: eight additional EN-013–020 speaking/IPA drafts; all 20 scenes in Volu
 
 EDU-03: EN-001–020 reviewed and compiled into two actual ten-page English-only A4 landscape PDFs. Digital QA and checksums passed; original visual-page verification, comprehensive independent dictionary/listening and physical-print checks remain. See [EDU-03 handoff](docs/handoffs/EDU-03.md) and [QA data](docs/EDU-03-QA.json). Next VIS-04.
 
-## Current visual work — Volume 04
+## Volume 04 — blocked delivery history
 
 VIS-04 remains BLOCKED on final delivery/physical evidence; local digital and bounded editorial work complete in v1.1. See latest status below.
 
@@ -69,3 +69,8 @@ VIS-04 — current status (2026-12-14): local digital production and bounded edi
 
 
 VIS-04 v1.1 delivery preparation complete at local scope; see [current runbook](docs/VIS-04-DELIVERY.md) and [delivery QA](docs/VIS-04-DELIVERY-v1.1-QA.json). Actual binary delivery remains blocked.
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 is now active (partial): EN-041 Park, one independent local RGB 1536×1024 photo, anchored draft JSON, actual one-page A4 PDF and eight-member sample ZIP verified. Twenty anchors, fixed 0.15 pt geometry, extracted teaching text, two embedded fonts and actual Poppler review passed. Corrected cloud anchor and contextual for‿a linking r; selected UK dictionary evidence recorded. Remaining EN-042–050, whole-volume independent language and physical/listening QA, actual binary delivery and canonical pairing pending. VIS-04 remains BLOCKED; no change to durable asset or audio counts. Resume EN-042 Gym in VIS-05.
+
+[Checkpoint](docs/VIS-05-CHECKPOINT.json) · [Photo queue](docs/VIS-05-PHOTO-QUEUE.md) · [Handoff](docs/handoffs/VIS-05.md).

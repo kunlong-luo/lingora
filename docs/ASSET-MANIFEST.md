@@ -143,3 +143,8 @@ VIS-04 local digital production and bounded editorial review are complete; v1.1 
 
 ## VIS-04 v1.1 proposed delivery paths
 [Delivery QA](VIS-04-DELIVERY-v1.1-QA.json) lists the 21 proposed canonical files and their exact hashes. All 34 archive members verified; no change to remote binary/canonical counts. Original v1.0 inventory remains unchanged.
+
+## VIS-05 current execution — 2026-12-14
+VIS-05 is now active (partial): EN-041 Park, one independent local RGB 1536×1024 photo, anchored draft JSON, actual one-page A4 PDF and eight-member sample ZIP verified. Twenty anchors, fixed 0.15 pt geometry, extracted teaching text, two embedded fonts and actual Poppler review passed. Corrected cloud anchor and contextual for‿a linking r; selected UK dictionary evidence recorded. Remaining EN-042–050, whole-volume independent language and physical/listening QA, actual binary delivery and canonical pairing pending. VIS-04 remains BLOCKED; no change to durable asset or audio counts. Resume EN-042 Gym in VIS-05.
+
+[Checkpoint](VIS-05-CHECKPOINT.json) · [Photo queue](VIS-05-PHOTO-QUEUE.md) · [Handoff](handoffs/VIS-05.md).
