@@ -1,15 +1,16 @@
 {
   "task": "VIS-06",
   "status": "ACTIVE — partial",
-  "base_commit": "09d65f5621bfcd809b4c3fd7cca690136002f39d",
+  "base_commit": "b7535490e0e9bb00af4f077e4c9ca84f2371eacd",
   "owner_scope": "VIS-05 explicitly suspended; preserve all earlier source and binary records",
   "counts": {
-    "local_photos": 6,
-    "local_single_page_pdfs": 6,
-    "remote_anchored_drafts": 6,
+    "local_photos": 7,
+    "local_single_page_pdfs": 7,
+    "remote_anchored_drafts": 7,
     "remote_canonical_scenes": 0,
-    "remote_photos": 0,
-    "remote_full_visual_pdf": 0
+    "remote_photos": 1,
+    "remote_full_visual_pdf": 0,
+    "remote_single_page_draft_pdfs": 1
   },
   "scenes": [
     {
@@ -45,7 +46,7 @@
     {
       "scene": "EN-057",
       "title": "Repair shop",
-      "status": "planned"
+      "status": "digitally checked sample; anchored JSON, photograph and single PDF in Git draft paths"
     },
     {
       "scene": "EN-058",
@@ -63,21 +64,21 @@
       "status": "planned"
     }
   ],
-  "next_scene": "EN-057",
+  "next_scene": "EN-058",
   "local_bundle": {
-    "name": "Lingora_VIS-06_EN-051-056_samples.zip",
-    "bytes": 124291219,
-    "sha256": "2f0551d8a80bd1d72bbd1af49aa684e74d2a2d2af46586db64e7549bfe5de12d",
-    "git_blob": "8ca7276a494e3913282073b4369ed6f8b9bd8a60",
-    "members": 39,
+    "name": "Lingora_VIS-06_EN-051-057_samples.zip",
+    "bytes": 159971100,
+    "sha256": "e4b047ba498825c874ab9aa42cc07d7a96bdc4f938e9139220a5ccb3b8c6763a",
+    "git_blob": "1325ad5953df349ae9af1fc6d12474894a47f6c4",
+    "members": 45,
     "crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-06_EN-051-056_Preview_A4.pdf",
-    "bytes": 28160969,
-    "sha256": "f231aabdaa4ae5e916d26d9396e8fe0afb70784c5b52b5f6f315551a86018dcb",
-    "git_blob": "3c8b27b0855eb44ffaa7cccf9628ef28f30b2202",
-    "pages": 6
+    "name": "Lingora_Volume-06_EN-051-057_Preview_A4.pdf",
+    "bytes": 33434868,
+    "sha256": "739e99ad16ad1c16da7d8914f5a83ddb1844cb365041d560378a6f46c496f621",
+    "git_blob": "bbaa4c55c215af0aa25125f69b40eaad4cb53295",
+    "pages": 7
   },
   "assets": [
     {
@@ -268,28 +269,56 @@
       "sha256": "b1f50ca8ad8611310743576590d417af9d8e50339470364f191266841303599f",
       "git_blob": "87db4dbf9c795b1d69443290d594393c022da4f3",
       "remote_path": null
+    },
+    {
+      "path": "photos/EN-057.png",
+      "bytes": 2779977,
+      "sha256": "9c9cb6c537104a0b1c03f73327490c9989ee301b050fc37b5696dddd5a2c2384",
+      "git_blob": "55de45af9107010fbe7874a87bf666627ee2f726",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/photos/EN-057.png"
+    },
+    {
+      "path": "scenes/EN-057.json",
+      "bytes": 4015,
+      "sha256": "62647b7a0eed4ca679e4fe0f098c25333ec58930f495e045260c97bb0e57fecd",
+      "git_blob": "42b57eb7a96f6a66e0b6d62a16c787fca0442d8a",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/EN-057.json"
+    },
+    {
+      "path": "render/EN-057.pdf",
+      "bytes": 5206752,
+      "sha256": "f067566b25ebd55c75004d57221f661ec1676f93785e854e2187748a9eb2afb2",
+      "git_blob": "d30f4ee63f4c87265e8a799764f3935318a3dd99",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/render/EN-057.pdf"
+    },
+    {
+      "path": "review/EN-057.png",
+      "bytes": 1516291,
+      "sha256": "221c4ee1bb3f7756611d010dfb390986381e88555661f8a7e94e02d45a3e4c1a",
+      "git_blob": "c36caef36436e54aa67223cb2335011c8cebb17e",
+      "remote_path": null
     }
   ],
-  "qa_record": "docs/VIS-06-EN-056-QA.json",
+  "qa_record": "docs/VIS-06-EN-057-QA.json",
   "blockers": [
-    "Binary transfer to GitHub remains pending; previous container network restriction and connector lacks file-reference upload. No binary transfer attempted in this batch.",
+    "Prior EN-051–056 photo/PDF remote binaries remain pending; EN-057 photo and single PDF are exact checked Git blobs in draft paths, not canonical assets. Full-volume PDF/ZIP durable GitHub release remains pending.",
     "Whole-volume editorial, independent dictionary, physical print, applicable listening, rights/release and canonical pairing pending."
   ],
-  "next_task": "VIS-06 recover exact six-scene ZIP, preserve all 39 members, produce independent EN-057 Repair shop image, match visible vocabulary, render and inspect.",
+  "next_task": "VIS-06 recover exact seven-scene ZIP, preserve all 45 members, produce independent EN-058 Mobile phone shop scene, match visible vocabulary, render and inspect.",
   "previous_bundle": {
-    "name": "Lingora_VIS-06_EN-051-055_samples.zip",
-    "bytes": 93963183,
-    "sha256": "792e7be98f2a8f528d5e5111b623de6797eaf5751f11ff255fbeade4f0c14de1",
-    "git_blob": "21feb8b7c746b8d2e0a1fe370ff7a28adbb99579",
-    "members": 33,
+    "name": "Lingora_VIS-06_EN-051-056_samples.zip",
+    "bytes": 124291219,
+    "sha256": "2f0551d8a80bd1d72bbd1af49aa684e74d2a2d2af46586db64e7549bfe5de12d",
+    "git_blob": "8ca7276a494e3913282073b4369ed6f8b9bd8a60",
+    "members": 39,
     "crc": "pass"
   },
   "previous_preview": {
-    "name": "Lingora_Volume-06_EN-051-055_Preview_A4.pdf",
-    "bytes": 23501194,
-    "sha256": "4dc18fa808b10b55bcb54585f6d520fba1c64f0dfe52fb27c3443b1c6fb06d50",
-    "git_blob": "3d2a58124f28efc9cf2b6c120e7fa212f9bd128c",
-    "pages": 5
+    "name": "Lingora_Volume-06_EN-051-056_Preview_A4.pdf",
+    "bytes": 28160969,
+    "sha256": "f231aabdaa4ae5e916d26d9396e8fe0afb70784c5b52b5f6f315551a86018dcb",
+    "git_blob": "3c8b27b0855eb44ffaa7cccf9628ef28f30b2202",
+    "pages": 6
   },
   "qa_records": [
     "docs/VIS-06-EN-051-QA.json",
@@ -297,6 +326,24 @@
     "docs/VIS-06-EN-053-QA.json",
     "docs/VIS-06-EN-054-QA.json",
     "docs/VIS-06-EN-055-QA.json",
-    "docs/VIS-06-EN-056-QA.json"
-  ]
+    "docs/VIS-06-EN-056-QA.json",
+    "docs/VIS-06-EN-057-QA.json"
+  ],
+  "library_readback": {
+    "bundle": "byte-identical",
+    "preview": "byte-identical",
+    "single": {
+      "name": "Lingora_EN-057_Repair-shop_A4.pdf",
+      "bytes": 5231741,
+      "sha256": "659346a87c6644d8b85fd353a292eebbf58574c163eca404295f0cc69c4b4997",
+      "original_in_zip_sha256": "f067566b25ebd55c75004d57221f661ec1676f93785e854e2187748a9eb2afb2",
+      "pixel_parity_scales": [
+        1.7,
+        2,
+        3
+      ],
+      "geometry": "pass",
+      "note": "Library standalone PDF container differs from exact original; original is in ZIP and Git draft render path."
+    }
+  }
 }

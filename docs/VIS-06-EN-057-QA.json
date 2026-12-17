@@ -1,0 +1,215 @@
+{
+  "scene": "EN-057",
+  "photo_type": "Independent AI-generated photorealistic household appliance repair shop; no identifiable real business or customer",
+  "photo_dimensions": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_photo_ppi": 205.34,
+  "geometry": "pass at 0.15 pt",
+  "anchor_advisory": {
+    "scene": "EN-057",
+    "anchors": 20,
+    "warnings": [],
+    "scope": "geometry advisory; actual photo and raster review still required"
+  },
+  "raster_review": "Actual Poppler 144 DPI inspected; initial plug/multimeter label overlap corrected; tape measure leader and fuse marker separated; all 20 object anchors visible; no apparent clipping.",
+  "extracted_fields": {
+    "passed": 77,
+    "total": 77
+  },
+  "connected_speech_matches": 3,
+  "fonts_embedded_for_teaching_text": true,
+  "dictionary_evidence": [
+    {
+      "word": "repair",
+      "uk_ipa": "/rɪˈpeə(r)/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/repair",
+      "scope": "title component; no linking r before shop",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "shop",
+      "uk_ipa": "/ʃɒp/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/shop",
+      "scope": "title component; compound stress editorial",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "spanner",
+      "uk_ipa": "/ˈspænə(r)/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/spanner",
+      "scope": "whole word",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "circuit board",
+      "uk_ipa": "/ˈsɜːkɪt ˌbɔːd/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/circuit-board",
+      "scope": "whole phrase",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "multimeter",
+      "uk_ipa": "/ˈmʌltiˌmiːtə(r)/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/multimeter",
+      "scope": "whole word",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "soldering iron",
+      "uk_ipa": "/ˈsəʊldərɪŋ ˌaɪən/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/soldering-iron",
+      "scope": "whole phrase",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "screwdriver",
+      "uk_ipa": "/ˈskruːˌdraɪvə(r)/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/screwdriver",
+      "scope": "whole word",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "toolbox",
+      "uk_ipa": "/ˈtuːlbɒks/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/toolbox",
+      "scope": "whole word",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "pliers",
+      "uk_ipa": "/ˈplaɪəz/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/pliers",
+      "scope": "whole word",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "tape measure",
+      "uk_ipa": "/ˈteɪp ˌmeʒə(r)/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/tape-measure",
+      "scope": "whole phrase",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "fuse",
+      "uk_ipa": "/fjuːz/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/fuse",
+      "scope": "whole word",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "vice",
+      "uk_ipa": "/vaɪs/",
+      "url": "https://dictionary.cambridge.org/dictionary/english/vice?topic=tools",
+      "scope": "whole word, tool sense",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "toaster",
+      "uk_ipa": "/ˈtəʊstə(r)/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/toaster",
+      "scope": "whole word",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    },
+    {
+      "word": "kettle",
+      "uk_ipa": "/ˈketəl/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/kettle",
+      "scope": "whole word",
+      "evidence": "Indexed Cambridge UK IPA; normalised syllable separators and optional final r"
+    }
+  ],
+  "full_independent_dictionary_review": false,
+  "physical_print": false,
+  "listening": false,
+  "remote_binary": true,
+  "prior_recovery": {
+    "archive": {
+      "name": "Lingora_VIS-06_EN-051-056_samples.zip",
+      "bytes": 124291219,
+      "sha256": "2f0551d8a80bd1d72bbd1af49aa684e74d2a2d2af46586db64e7549bfe5de12d",
+      "git_blob": "8ca7276a494e3913282073b4369ed6f8b9bd8a60",
+      "members": 39,
+      "crc": "pass"
+    },
+    "all_prior_zip_members_preserved": 39,
+    "prior_preview": {
+      "name": "Lingora_Volume-06_EN-051-056_Preview_A4.pdf",
+      "bytes": 28160969,
+      "sha256": "f231aabdaa4ae5e916d26d9396e8fe0afb70784c5b52b5f6f315551a86018dcb",
+      "git_blob": "3c8b27b0855eb44ffaa7cccf9628ef28f30b2202",
+      "pages": 6
+    },
+    "prior_registered_assets_verified": 27,
+    "prior_page_pixel_checks": 18
+  },
+  "assets": {
+    "photos/EN-057.png": {
+      "bytes": 2779977,
+      "sha256": "9c9cb6c537104a0b1c03f73327490c9989ee301b050fc37b5696dddd5a2c2384",
+      "git_blob": "55de45af9107010fbe7874a87bf666627ee2f726"
+    },
+    "scenes/EN-057.json": {
+      "bytes": 4015,
+      "sha256": "62647b7a0eed4ca679e4fe0f098c25333ec58930f495e045260c97bb0e57fecd",
+      "git_blob": "42b57eb7a96f6a66e0b6d62a16c787fca0442d8a"
+    },
+    "render/EN-057.pdf": {
+      "bytes": 5206752,
+      "sha256": "f067566b25ebd55c75004d57221f661ec1676f93785e854e2187748a9eb2afb2",
+      "git_blob": "d30f4ee63f4c87265e8a799764f3935318a3dd99"
+    },
+    "review/EN-057.png": {
+      "bytes": 1516291,
+      "sha256": "221c4ee1bb3f7756611d010dfb390986381e88555661f8a7e94e02d45a3e4c1a",
+      "git_blob": "c36caef36436e54aa67223cb2335011c8cebb17e"
+    }
+  },
+  "preview": {
+    "name": "Lingora_Volume-06_EN-051-057_Preview_A4.pdf",
+    "bytes": 33434868,
+    "sha256": "739e99ad16ad1c16da7d8914f5a83ddb1844cb365041d560378a6f46c496f621",
+    "git_blob": "bbaa4c55c215af0aa25125f69b40eaad4cb53295",
+    "pages": 7
+  },
+  "single_to_merged_parity": 21,
+  "language_review": "All 20 vocabulary entries and 12 phrases, 6 sentences, 3 adjective pairs, 4 prepositions, 3 connected-speech examples, 3 questions and challenge reviewed editorially. Twelve vocabulary terms independently referenced; title components verified; remaining eight terms and phrase stress editorial only. No audio.",
+  "image_prompt": "Create an original photorealistic documentary photograph for an adult English language visual learning sheet. A bright small independent British household appliance repair shop, viewed from slightly elevated front position, horizontal 3:2 composition. No people required: neat but lived-in broad wooden repair workbench in foreground, shelves and pegboard in back, light from window. Distinct, clearly recognisable, visually separated real objects visible: open toaster, electric kettle, old small tabletop fan, screwdriver, pliers, adjustable spanner, hammer, tape measure, digital multimeter with probes, soldering iron in stand, magnifying lamp, circuit board, loose power plug with cable, spare fuse, a box of screws, toolbox, bench vice, workbench, shelves, clock. Arrange tools naturally on bench with space between, some on pegboard; no clutter obscuring objects, no labels or arrows, absolutely no captions, no graphic panels, no real company brands, personal information or watermarks. Realistic materials, daylight, warm neutral tones, crisp focus across the room, accurate proportions, not a collage. Landscape 1536x1024 intended.",
+  "remote_paths": {
+    "photo": "volumes/volume-06-social-and-practical-life/drafts/photos/EN-057.png",
+    "pdf": "volumes/volume-06-social-and-practical-life/drafts/render/EN-057.pdf",
+    "scene": "volumes/volume-06-social-and-practical-life/drafts/EN-057.json"
+  },
+  "remote_binary_sha_match": {
+    "photo": "55de45af9107010fbe7874a87bf666627ee2f726",
+    "pdf": "d30f4ee63f4c87265e8a799764f3935318a3dd99"
+  },
+  "library_readback": {
+    "bundle": "byte-identical",
+    "preview": "byte-identical",
+    "single": {
+      "name": "Lingora_EN-057_Repair-shop_A4.pdf",
+      "bytes": 5231741,
+      "sha256": "659346a87c6644d8b85fd353a292eebbf58574c163eca404295f0cc69c4b4997",
+      "original_in_zip_sha256": "f067566b25ebd55c75004d57221f661ec1676f93785e854e2187748a9eb2afb2",
+      "pixel_parity_scales": [
+        1.7,
+        2,
+        3
+      ],
+      "geometry": "pass",
+      "note": "Library standalone PDF container differs from exact original; original is in ZIP and Git draft render path."
+    }
+  },
+  "archive": {
+    "name": "Lingora_VIS-06_EN-051-057_samples.zip",
+    "bytes": 159971100,
+    "sha256": "e4b047ba498825c874ab9aa42cc07d7a96bdc4f938e9139220a5ccb3b8c6763a",
+    "git_blob": "1325ad5953df349ae9af1fc6d12474894a47f6c4",
+    "members": 45,
+    "crc": "pass"
+  },
+  "note": "Archive QA snapshot predates the Git binary upload; this repository QA record adds delivery evidence."
+}

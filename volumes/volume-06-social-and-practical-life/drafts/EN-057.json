@@ -1,0 +1,304 @@
+{
+  "n": 57,
+  "title": "Repair shop",
+  "ipa": "/rɪˈpeə ˌʃɒp/",
+  "photo": "EN-057.png",
+  "labels": [
+    [
+      "toaster",
+      "/ˈtəʊstə/",
+      [
+        368,
+        584
+      ],
+      [
+        200,
+        415
+      ]
+    ],
+    [
+      "kettle",
+      "/ˈketəl/",
+      [
+        601,
+        530
+      ],
+      [
+        515,
+        395
+      ]
+    ],
+    [
+      "fan",
+      "/fæn/",
+      [
+        839,
+        471
+      ],
+      [
+        758,
+        555
+      ]
+    ],
+    [
+      "screwdriver",
+      "/ˈskruːˌdraɪvə/",
+      [
+        395,
+        778
+      ],
+      [
+        250,
+        875
+      ]
+    ],
+    [
+      "pliers",
+      "/ˈplaɪəz/",
+      [
+        530,
+        769
+      ],
+      [
+        445,
+        860
+      ]
+    ],
+    [
+      "spanner",
+      "/ˈspænə/",
+      [
+        620,
+        775
+      ],
+      [
+        565,
+        935
+      ]
+    ],
+    [
+      "hammer",
+      "/ˈhæmə/",
+      [
+        740,
+        779
+      ],
+      [
+        670,
+        640
+      ]
+    ],
+    [
+      "tape measure",
+      "/ˈteɪp ˌmeʒə/",
+      [
+        856,
+        758
+      ],
+      [
+        790,
+        896
+      ]
+    ],
+    [
+      "multimeter",
+      "/ˈmʌltiˌmiːtə/",
+      [
+        1144,
+        728
+      ],
+      [
+        1150,
+        875
+      ]
+    ],
+    [
+      "soldering iron",
+      "/ˈsəʊldərɪŋ ˌaɪən/",
+      [
+        1401,
+        542
+      ],
+      [
+        1280,
+        405
+      ]
+    ],
+    [
+      "circuit board",
+      "/ˈsɜːkɪt ˌbɔːd/",
+      [
+        931,
+        668
+      ],
+      [
+        895,
+        505
+      ]
+    ],
+    [
+      "plug",
+      "/plʌɡ/",
+      [
+        1009,
+        831
+      ],
+      [
+        1005,
+        940
+      ]
+    ],
+    [
+      "workbench",
+      "/ˈwɜːkbentʃ/",
+      [
+        1440,
+        894
+      ],
+      [
+        1350,
+        945
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "lamp",
+      "/læmp/",
+      [
+        366,
+        291
+      ],
+      [
+        455,
+        178
+      ]
+    ],
+    [
+      "fuse",
+      "/fjuːz/",
+      [
+        905,
+        860
+      ],
+      [
+        938,
+        816
+      ]
+    ],
+    [
+      "screws",
+      "/skruːz/",
+      [
+        1146,
+        627
+      ],
+      [
+        1159,
+        555
+      ]
+    ],
+    [
+      "toolbox",
+      "/ˈtuːlbɒks/",
+      [
+        825,
+        315
+      ],
+      [
+        929,
+        267
+      ]
+    ],
+    [
+      "vice",
+      "/vaɪs/",
+      [
+        113,
+        737
+      ],
+      [
+        115,
+        612
+      ]
+    ],
+    [
+      "shelf",
+      "/ʃelf/",
+      [
+        555,
+        195
+      ],
+      [
+        613,
+        230
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1230,
+        90
+      ],
+      [
+        1331,
+        92
+      ]
+    ]
+  ],
+  "phrases": [
+    "repair a toaster",
+    "fix a broken fan",
+    "check the plug",
+    "replace a part",
+    "ask for a quote",
+    "find the fault",
+    "use a screwdriver",
+    "order a spare part",
+    "leave it for repair",
+    "test the appliance",
+    "collect it tomorrow",
+    "pay for the repair"
+  ],
+  "adj": [
+    "broken - working",
+    "tight - loose",
+    "old - new"
+  ],
+  "prep": [
+    "on the workbench",
+    "in the toolbox",
+    "next to the kettle",
+    "above the tools"
+  ],
+  "sent": [
+    "My toaster isn't working.",
+    "Can you fix it for me?",
+    "How much will it cost?",
+    "Do you need a new part?",
+    "The pliers are on the bench.",
+    "When can I collect it?"
+  ],
+  "cs": [
+    [
+      "Can you fix‿it for me?",
+      "Link fix‿it; for /fə/."
+    ],
+    [
+      "How much will‿it cost?",
+      "Link will‿it."
+    ],
+    [
+      "When can I collect‿it?",
+      "Link collect‿it; can /kən/."
+    ]
+  ],
+  "q": [
+    "Where is the toolbox?",
+    "What is next to the kettle?",
+    "What needs to be repaired?"
+  ],
+  "challenge": "Ask about a repair and its cost.",
+  "volume": "SOCIAL & PRACTICAL LIFE"
+}

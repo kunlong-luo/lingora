@@ -263,3 +263,15 @@ Five local digital pages EN-051–055; five matching anchored drafts in Git. Pre
 ## VIS-06 — EN-056 Post office, 2026-12-15
 
 Six local digital pages EN-051–056; six matching anchored drafts in Git. Previous 33-member ZIP SHA-256 and archive-contained prior merged PDF SHA-256 matched; all 33 member bytes preserved, fifteen prior-page raster comparisons matched. Independent AI-generated RGB 1536×1024 post office image; actual Poppler 144 DPI inspected, all 20 anchors visible, corrected card reader label/bin marker overlap, zero advisory warnings, 77/77 extracted teaching fields, three connected speech source matches and two embedded Noto text fonts. Seven selected Cambridge UK IPA reference records (six whole entries including title, one lemma with regular plural); no audio or exhaustive independent review. Fixed 0.15 pt geometry 6/6, single-to-merged raster parity 18/18 at 1.7x, 2x, 3x. Six-page PDF 28160969 bytes and 39-member ZIP 124291219 bytes, CRC passed. No GitHub binary transfer, canonical promotion, print or listening acceptance. VIS-04 blocked, VIS-05 suspended unchanged. Next EN-057 Repair shop. See docs/VIS-06-CHECKPOINT.json and docs/handoffs/VIS-06.md.
+
+## VIS-06 — EN-057 Repair shop, 2026-12-16
+
+EN-057 exact draft assets (not canonical):
+
+| Git path | Bytes | SHA-256 | Git blob |
+|---|---:|---|---|
+| `volumes/volume-06-social-and-practical-life/drafts/photos/EN-057.png` | 2779977 | 9c9cb6c537104a0b1c03f73327490c9989ee301b050fc37b5696dddd5a2c2384 | 55de45af9107010fbe7874a87bf666627ee2f726 |
+| `volumes/volume-06-social-and-practical-life/drafts/EN-057.json` | 4015 | 62647b7a0eed4ca679e4fe0f098c25333ec58930f495e045260c97bb0e57fecd | 42b57eb7a96f6a66e0b6d62a16c787fca0442d8a |
+| `volumes/volume-06-social-and-practical-life/drafts/render/EN-057.pdf` | 5206752 | f067566b25ebd55c75004d57221f661ec1676f93785e854e2187748a9eb2afb2 | d30f4ee63f4c87265e8a799764f3935318a3dd99 |
+
+Library checkpoint files: `Lingora_VIS-06_EN-051-057_samples.zip` (159971100 bytes, SHA-256 `e4b047ba498825c874ab9aa42cc07d7a96bdc4f938e9139220a5ccb3b8c6763a`, 45 members, CRC and exact readback pass) and `Lingora_Volume-06_EN-051-057_Preview_A4.pdf` (33434868 bytes, SHA-256 `739e99ad16ad1c16da7d8914f5a83ddb1844cb365041d560378a6f46c496f621`, seven pages, exact readback pass). No GitHub release or canonical promotion. See [checkpoint](VIS-06-CHECKPOINT.json).

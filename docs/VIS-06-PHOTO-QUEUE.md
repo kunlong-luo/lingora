@@ -8,7 +8,7 @@ Photorealistic independent 1536 × 1024 RGB assets; no copied branding or visibl
 - [x] EN-054 Hotel — local photo and digital sample; remote binary pending
 - [x] EN-055 Barber's shop — local photo and digital sample; remote binary pending
 - [x] EN-056 Post office — local photo and digital sample; remote binary pending
-- [ ] EN-057 Repair shop
+- [x] EN-057 Repair shop — digitally checked sample; photo and single PDF in Git draft paths
 - [ ] EN-058 Mobile phone shop
 - [ ] EN-059 Birthday party
 - [ ] EN-060 Dinner with friends

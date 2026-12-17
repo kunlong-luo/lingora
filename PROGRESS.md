@@ -60,7 +60,7 @@ Reported visual production: 30/60; generated companion PDF coverage: 30/60 (Volu
 | EN-054 | Hotel | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-055 | Barber's shop | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
 | EN-056 | Post office | Local one-page sample rendered and digitally checked; not durable | Planned | Pending | Anchored draft in Git; photo/PDF binary pending |
-| EN-057 | Repair shop | Planned | Planned | Pending | Not started |
+| EN-057 | Repair shop | One-page sample rendered and digitally checked; draft PDF in Git | Planned | Pending | Anchored draft and photo/PDF draft binaries in Git |
 | EN-058 | Mobile phone shop | Planned | Planned | Pending | Not started |
 | EN-059 | Birthday party | Planned | Planned | Pending | Not started |
 | EN-060 | Dinner with friends | Planned | Planned | Pending | Not started |
@@ -264,3 +264,9 @@ Five local digital pages EN-051–055; five matching anchored drafts in Git. Pre
 ## VIS-06 — EN-056 Post office, 2026-12-15
 
 Six local digital pages EN-051–056; six matching anchored drafts in Git. Previous 33-member ZIP SHA-256 and archive-contained prior merged PDF SHA-256 matched; all 33 member bytes preserved, fifteen prior-page raster comparisons matched. Independent AI-generated RGB 1536×1024 post office image; actual Poppler 144 DPI inspected, all 20 anchors visible, corrected card reader label/bin marker overlap, zero advisory warnings, 77/77 extracted teaching fields, three connected speech source matches and two embedded Noto text fonts. Seven selected Cambridge UK IPA reference records (six whole entries including title, one lemma with regular plural); no audio or exhaustive independent review. Fixed 0.15 pt geometry 6/6, single-to-merged raster parity 18/18 at 1.7x, 2x, 3x. Six-page PDF 28160969 bytes and 39-member ZIP 124291219 bytes, CRC passed. No GitHub binary transfer, canonical promotion, print or listening acceptance. VIS-04 blocked, VIS-05 suspended unchanged. Next EN-057 Repair shop. See docs/VIS-06-CHECKPOINT.json and docs/handoffs/VIS-06.md.
+
+## VIS-06 — EN-057 Repair shop, 2026-12-16
+
+Seven digital samples EN-051–057, seven anchored drafts in Git. Exact prior 39-member ZIP and archive-contained six-page preview SHA-256 matched; 27 registered assets verified, all 39 members preserved byte-for-byte and 18 prior-page raster comparisons passed. Independent 1536×1024 RGB household appliance repair shop photograph; actual Poppler 144 DPI inspected, overlap corrected and tape-measure/fuse leaders separated. Zero anchor advisories, 20 object anchors, 77/77 extracted fields, three connected-speech source matches, embedded Noto teaching fonts. Cambridge UK IPA evidence for 12 vocabulary terms and two title components; other terms and title compound stress editorial, not full independent review. Fixed geometry 7/7 at 0.15 pt, 21/21 single-to-merged raster parity. Seven-page PDF 33434868 bytes and 45-member ZIP 159971100 bytes, CRC passed. Both Library readbacks byte-identical; standalone saved PDF container differs but three-scale raster parity passed. EN-057 photo and single PDF are exact Git blobs in draft paths (not canonical); earlier six binary pairs and full-volume GitHub release remain pending. Physical print, rights/release and listening gates remain open. VIS-04 blocked and VIS-05 suspended unchanged. Next EN-058 Mobile phone shop.
+
+[Checkpoint](docs/VIS-06-CHECKPOINT.json) · [EN-057 QA](docs/VIS-06-EN-057-QA.json) · [Handoff](docs/handoffs/VIS-06.md).
