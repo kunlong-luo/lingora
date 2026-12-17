@@ -1,0 +1,317 @@
+{
+  "scene": "EN-058",
+  "photo_type": "Independent AI-generated photorealistic mobile phone retail shop; no identifiable real business or customer",
+  "photo_dimensions": [
+    1536,
+    1024
+  ],
+  "photo_mode": "RGB",
+  "effective_photo_ppi": 205.34,
+  "geometry": "pass at 0.15 pt",
+  "anchor_advisory": {
+    "scene": "EN-058",
+    "anchors": 20,
+    "warnings": [],
+    "scope": "geometry advisory; actual photo and raster review still required"
+  },
+  "raster_review": "Actual Poppler 144 DPI inspected; cash drawer number marker moved to remove overlap with receipt printer label; all 20 object anchors visible; no apparent clipping.",
+  "extracted_fields": {
+    "passed": 77,
+    "total": 77
+  },
+  "connected_speech_matches": 3,
+  "fonts_embedded_for_teaching_text": true,
+  "dictionary_evidence": [
+    {
+      "word": "smartphone",
+      "uk_ipa": "/ˈsmɑːtfəʊn/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/smartphone",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "headphones",
+      "uk_ipa": "/ˈhedfəʊnz/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/headphones",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "charger",
+      "uk_ipa": "/ˈtʃɑːdʒə(r)/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/charger",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "power bank",
+      "uk_ipa": "/ˈpaʊəˌbæŋk/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/powerbank",
+      "scope": "whole entry (Cambridge headword powerbank; spaced spelling also shown)",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "smartwatch",
+      "uk_ipa": "/ˈsmɑːtwɒtʃ/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/smartwatch",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "speaker",
+      "uk_ipa": "/ˈspiːkə(r)/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/speaker",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "tablet",
+      "uk_ipa": "/ˈtæblət/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/tablet",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "cash drawer",
+      "uk_ipa": "/ˈkæʃ ˌdrɔː(r)/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/cash-drawer",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "shopping bag",
+      "uk_ipa": "/ˈʃɒpɪŋ ˌbæɡ/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/shopping-bag",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "shelf",
+      "uk_ipa": "/ʃelf/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/shelf",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "box",
+      "uk_ipa": "/bɒks/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/box",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "cabinet",
+      "uk_ipa": "/ˈkæbɪnət/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/cabinet",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "clock",
+      "uk_ipa": "/klɒk/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/clock",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "stool",
+      "uk_ipa": "/stuːl/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/stool",
+      "scope": "whole entry",
+      "evidence": "Indexed Cambridge UK IPA; syllable separators and conditional final r normalised"
+    },
+    {
+      "word": "earbuds",
+      "uk_ipa": "/ˈɪəbʌdz/",
+      "url": "https://dictionary.cambridge.org/pronunciation/english/earbud",
+      "scope": "lemma earbud /ˈɪəbʌd/ plus regular plural /z/"
+    },
+    {
+      "word": "phone case",
+      "components": [
+        {
+          "word": "phone",
+          "uk_ipa": "/fəʊn/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/phone"
+        },
+        {
+          "word": "case",
+          "uk_ipa": "/keɪs/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/case"
+        }
+      ],
+      "scope": "component evidence; compound stress allocation editorial, not independent whole-expression verification"
+    },
+    {
+      "word": "charging cable",
+      "components": [
+        {
+          "word": "charging",
+          "uk_ipa": "/ˈtʃɑːdʒɪŋ/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/charging"
+        },
+        {
+          "word": "cable",
+          "uk_ipa": "/ˈkeɪbəl/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/cable"
+        }
+      ],
+      "scope": "component evidence; compound stress allocation editorial, not independent whole-expression verification"
+    },
+    {
+      "word": "screen protector",
+      "components": [
+        {
+          "word": "screen",
+          "uk_ipa": "/skriːn/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/screen"
+        },
+        {
+          "word": "protector",
+          "uk_ipa": "/prəˈtektə(r)/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/protector"
+        }
+      ],
+      "scope": "component evidence; compound stress allocation editorial, not independent whole-expression verification"
+    },
+    {
+      "word": "card reader",
+      "components": [
+        {
+          "word": "card",
+          "uk_ipa": "/kɑːd/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/card"
+        },
+        {
+          "word": "reader",
+          "uk_ipa": "/ˈriːdə(r)/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/reader"
+        }
+      ],
+      "scope": "component evidence; compound stress allocation editorial, not independent whole-expression verification"
+    },
+    {
+      "word": "receipt printer",
+      "components": [
+        {
+          "word": "receipt",
+          "uk_ipa": "/rɪˈsiːt/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/receipt"
+        },
+        {
+          "word": "printer",
+          "uk_ipa": "/ˈprɪntə(r)/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/printer"
+        }
+      ],
+      "scope": "component evidence; compound stress allocation editorial, not independent whole-expression verification"
+    },
+    {
+      "word": "Mobile phone shop",
+      "components": [
+        {
+          "word": "mobile phone",
+          "uk_ipa": "/ˌməʊbaɪl ˈfəʊn/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/mobile-phone"
+        },
+        {
+          "word": "shop",
+          "uk_ipa": "/ʃɒp/",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/shop"
+        }
+      ],
+      "scope": "component evidence; compound stress allocation editorial, not independent whole-expression verification"
+    }
+  ],
+  "full_independent_dictionary_review": false,
+  "physical_print": false,
+  "listening": false,
+  "remote_binary": true,
+  "prior_recovery": {
+    "archive": {
+      "name": "Lingora_VIS-06_EN-051-057_samples.zip",
+      "bytes": 159971100,
+      "sha256": "e4b047ba498825c874ab9aa42cc07d7a96bdc4f938e9139220a5ccb3b8c6763a",
+      "git_blob": "1325ad5953df349ae9af1fc6d12474894a47f6c4",
+      "members": 45,
+      "crc": "pass"
+    },
+    "all_prior_zip_members_preserved": 45,
+    "prior_preview": {
+      "name": "Lingora_Volume-06_EN-051-057_Preview_A4.pdf",
+      "bytes": 33434868,
+      "sha256": "739e99ad16ad1c16da7d8914f5a83ddb1844cb365041d560378a6f46c496f621",
+      "git_blob": "bbaa4c55c215af0aa25125f69b40eaad4cb53295",
+      "pages": 7
+    },
+    "prior_registered_assets_verified": 31,
+    "prior_page_pixel_checks": 21
+  },
+  "assets": {
+    "photos/EN-058.png": {
+      "bytes": 2346452,
+      "sha256": "5f2070f71638a3d965531cc07aafa36edbba297afeaa1b9d9c4fd661c7ae1f55",
+      "git_blob": "b90b28b3586e06c28b1eb53922615e844739aa51"
+    },
+    "scenes/EN-058.json": {
+      "bytes": 4194,
+      "sha256": "c5d6eab8e90559c6f98a1172ceb4a657c6f32d86600f22709b4148b5426114dc",
+      "git_blob": "0556cb5e462aa8b27bc4325245c232326feb1d64"
+    },
+    "render/EN-058.pdf": {
+      "bytes": 4633550,
+      "sha256": "cd71eeaf58608e0dba679c0bf13ef8053adb476703f384b7953a9dabf011fc96",
+      "git_blob": "f1c93a98a4741e8d65e956a2947a31259f18510a"
+    },
+    "review/EN-058.png": {
+      "bytes": 1333874,
+      "sha256": "8ffca0135a862200f348af2d9eb2412fe2582d84b2ad83dec9ad59c455396791",
+      "git_blob": "709579a9ffca08ac28e85a67baaaad31db6c4a5f"
+    }
+  },
+  "preview": {
+    "name": "Lingora_Volume-06_EN-051-058_Preview_A4.pdf",
+    "bytes": 38067463,
+    "sha256": "ffc6af0cca70f5f2b4313a10dcbd59430bca9bfa5311905df9651a288b830eac",
+    "git_blob": "42fef5477d713e207a8923d3bd591be148c91f5b",
+    "pages": 8
+  },
+  "single_to_merged_parity": 24,
+  "language_review": "All 20 vocabulary items, 12 phrases, six speaking sentences, three adjective pairs, four prepositions, three connected-speech examples, three questions and challenge reviewed editorially. 14 vocabulary whole-entry references, one lemma plus regular plural derivation, and five component-supported phrases; title has two component references. Compound stress of component-only items and title is editorial; no audio.",
+  "image_prompt": "Use case: photorealistic-natural. Original independent documentary photograph for an adult British English visual learning page: a modern small independent MOBILE PHONE SHOP, clearly a retail electronics shop rather than a repair workshop. A bright wide 3:2 landscape composition, eye-level to slightly elevated from customer side, crisp focus, real daylight, warm white and light timber, polished realistic retail interior. No people, no recognisable brands, no actual customer data. At foreground retail display counter, carefully and naturally arrange distinct clearly visible objects with ample separation: one smartphone standing upright on a small angled display stand (blank colourful abstract wallpaper), a separate empty protective phone case, a clearly coiled USB charging cable, a UK three-pin wall charger, a compact flat power bank, a pair of wireless earbuds in an open charging case, over-ear headphones, a smartwatch with strap, a portable cylindrical Bluetooth speaker, an open clear packet containing a transparent phone screen protector, and a small tablet on a stand. At right-hand sales counter, a black card reader clearly visible, a receipt printer with a short blank receipt emerging, a closed cash register/till, paper shopping bag. In background, an orderly wall shelf containing plain unbranded phone boxes, a glass display cabinet, a wall clock, a simple stool. Realistic relative sizes and physical geometry, visible edges, useful negative spaces around items to add labels later in PDF. No teaching labels, no arrows or callout text, no logos, no promotional slogans, no screenshots or collage. 1536×1024 landscape.",
+  "remote_paths": {
+    "photo": "volumes/volume-06-social-and-practical-life/drafts/photos/EN-058.png",
+    "pdf": "volumes/volume-06-social-and-practical-life/drafts/render/EN-058.pdf",
+    "scene": "volumes/volume-06-social-and-practical-life/drafts/EN-058.json"
+  },
+  "remote_binary_sha_match": {
+    "photo": "b90b28b3586e06c28b1eb53922615e844739aa51",
+    "pdf": "f1c93a98a4741e8d65e956a2947a31259f18510a"
+  },
+  "library_readback": {
+    "bundle": "byte-identical",
+    "preview": "byte-identical",
+    "single": {
+      "name": "Lingora_EN-058_Mobile-phone-shop_A4.pdf",
+      "bytes": 4658539,
+      "sha256": "4be3e3400d270789bda3fa4d617b70d29cc21fb84f1f42fbc64d9f17ae19075f",
+      "original_in_zip_sha256": "cd71eeaf58608e0dba679c0bf13ef8053adb476703f384b7953a9dabf011fc96",
+      "pixel_parity_scales": [
+        1.7,
+        2,
+        3
+      ],
+      "geometry": "pass",
+      "note": "Library standalone PDF container differs from exact original; original is in ZIP and Git draft render path."
+    }
+  },
+  "archive": {
+    "name": "Lingora_VIS-06_EN-051-058_samples.zip",
+    "bytes": 198313834,
+    "sha256": "3954704d62c8f7421f3d61a17328bed8ac4a522055822c8e016bebfd3a65c8d1",
+    "git_blob": "6a66b42e3d2db3bad835fde827272cdd9f19b7de",
+    "members": 51,
+    "crc": "pass"
+  },
+  "note": "Archive QA snapshot predates Git binary upload; repository QA adds delivery evidence."
+}

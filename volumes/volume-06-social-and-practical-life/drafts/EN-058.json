@@ -1,0 +1,304 @@
+{
+  "n": 58,
+  "title": "Mobile phone shop",
+  "ipa": "/ˌməʊbaɪl ˈfəʊn ʃɒp/",
+  "photo": "EN-058.png",
+  "labels": [
+    [
+      "smartphone",
+      "/ˈsmɑːtfəʊn/",
+      [
+        204,
+        575
+      ],
+      [
+        36,
+        385
+      ]
+    ],
+    [
+      "headphones",
+      "/ˈhedfəʊnz/",
+      [
+        495,
+        570
+      ],
+      [
+        408,
+        344
+      ]
+    ],
+    [
+      "phone case",
+      "/ˈfəʊn ˌkeɪs/",
+      [
+        386,
+        709
+      ],
+      [
+        272,
+        560
+      ]
+    ],
+    [
+      "charging cable",
+      "/ˈtʃɑːdʒɪŋ ˌkeɪbəl/",
+      [
+        204,
+        767
+      ],
+      [
+        40,
+        900
+      ]
+    ],
+    [
+      "charger",
+      "/ˈtʃɑːdʒə/",
+      [
+        503,
+        849
+      ],
+      [
+        400,
+        920
+      ]
+    ],
+    [
+      "power bank",
+      "/ˈpaʊə ˌbæŋk/",
+      [
+        686,
+        765
+      ],
+      [
+        580,
+        907
+      ]
+    ],
+    [
+      "earbuds",
+      "/ˈɪəbʌdz/",
+      [
+        723,
+        630
+      ],
+      [
+        661,
+        519
+      ]
+    ],
+    [
+      "smartwatch",
+      "/ˈsmɑːtwɒtʃ/",
+      [
+        902,
+        696
+      ],
+      [
+        820,
+        870
+      ]
+    ],
+    [
+      "speaker",
+      "/ˈspiːkə/",
+      [
+        985,
+        578
+      ],
+      [
+        944,
+        465
+      ]
+    ],
+    [
+      "screen protector",
+      "/ˈskriːn prəˌtektə/",
+      [
+        1139,
+        726
+      ],
+      [
+        1032,
+        870
+      ]
+    ],
+    [
+      "tablet",
+      "/ˈtæblət/",
+      [
+        1364,
+        583
+      ],
+      [
+        1280,
+        420
+      ]
+    ],
+    [
+      "card reader",
+      "/ˈkɑːd ˌriːdə/",
+      [
+        1090,
+        338
+      ],
+      [
+        986,
+        240
+      ]
+    ],
+    [
+      "receipt printer",
+      "/rɪˈsiːt ˌprɪntə/",
+      [
+        1194,
+        330
+      ],
+      [
+        1170,
+        190
+      ]
+    ]
+  ],
+  "nums": [
+    [
+      "cash drawer",
+      "/ˈkæʃ ˌdrɔː/",
+      [
+        1331,
+        351
+      ],
+      [
+        1320,
+        286
+      ]
+    ],
+    [
+      "shopping bag",
+      "/ˈʃɒpɪŋ ˌbæɡ/",
+      [
+        1448,
+        277
+      ],
+      [
+        1480,
+        171
+      ]
+    ],
+    [
+      "shelf",
+      "/ʃelf/",
+      [
+        560,
+        271
+      ],
+      [
+        526,
+        218
+      ]
+    ],
+    [
+      "box",
+      "/bɒks/",
+      [
+        331,
+        237
+      ],
+      [
+        339,
+        190
+      ]
+    ],
+    [
+      "cabinet",
+      "/ˈkæbɪnət/",
+      [
+        815,
+        446
+      ],
+      [
+        812,
+        377
+      ]
+    ],
+    [
+      "clock",
+      "/klɒk/",
+      [
+        1146,
+        96
+      ],
+      [
+        1256,
+        88
+      ]
+    ],
+    [
+      "stool",
+      "/stuːl/",
+      [
+        924,
+        454
+      ],
+      [
+        884,
+        389
+      ]
+    ]
+  ],
+  "phrases": [
+    "buy a new phone",
+    "compare prices",
+    "try a new model",
+    "choose a phone case",
+    "check the battery life",
+    "charge the battery",
+    "connect a device",
+    "ask about the warranty",
+    "pay by card",
+    "keep the receipt",
+    "get a screen protector",
+    "set up a new phone"
+  ],
+  "adj": [
+    "cheap - expensive",
+    "new - old",
+    "light - heavy"
+  ],
+  "prep": [
+    "on the table",
+    "in the box",
+    "next to the tablet",
+    "behind the counter"
+  ],
+  "sent": [
+    "I'd like to buy a new phone.",
+    "How much is this one?",
+    "Does it come with a charger?",
+    "Can I try it first?",
+    "Have you got a case for it?",
+    "Can I pay by card?"
+  ],
+  "cs": [
+    [
+      "Does‿it come with‿a charger?",
+      "Link does‿it and with‿a; a /ə/."
+    ],
+    [
+      "Can‿I try it first?",
+      "Link can‿I; unstressed can /kən/."
+    ],
+    [
+      "Have you got‿a case for‿it?",
+      "Link got‿a; linking /r/ in for‿it."
+    ]
+  ],
+  "q": [
+    "Which phone would you buy?",
+    "Where is the card reader?",
+    "What is next to the tablet?"
+  ],
+  "challenge": "Ask about a phone and its price.",
+  "volume": "SOCIAL & PRACTICAL LIFE"
+}

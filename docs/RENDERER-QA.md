@@ -213,3 +213,7 @@ Six local digital pages EN-051–056; six matching anchored drafts in Git. Previ
 ## VIS-06 — EN-057 Repair shop, 2026-12-16
 
 Locked scripts matched the checkpoint exactly; 7/7 page geometry at 0.15 pt, 21/21 single-to-merged parity and 18/18 previous-preview parity at 1.7x/2x/3x, actual EN-057 Poppler 144 DPI review, zero anchor advisories, 77/77 extracted fields, NotoSans-Regular and Bold embedded and used. Library standalone has a differing container but identical three-scale raster and geometry. See [QA record](VIS-06-EN-057-QA.json).
+
+## VIS-06 — EN-058 Mobile phone shop, 2026-12-16
+
+Locked scripts matched the checkpoint exactly; 8/8 geometry at 0.15 pt, 24/24 single-to-merged parity and 21/21 previous-preview parity at 1.7x/2x/3x, actual EN-058 Poppler 144 DPI review, zero anchor advisories, 77/77 extracted fields, NotoSans-Regular and Bold embedded and used. Library standalone differs in container bytes but has identical three-scale raster and geometry. See [QA record](VIS-06-EN-058-QA.json).

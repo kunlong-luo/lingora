@@ -1,16 +1,16 @@
 {
   "task": "VIS-06",
   "status": "ACTIVE — partial",
-  "base_commit": "b7535490e0e9bb00af4f077e4c9ca84f2371eacd",
+  "base_commit": "f7d6bdb7d9904748789ab6cf1229d93e1cc1fca2",
   "owner_scope": "VIS-05 explicitly suspended; preserve all earlier source and binary records",
   "counts": {
-    "local_photos": 7,
-    "local_single_page_pdfs": 7,
-    "remote_anchored_drafts": 7,
+    "local_photos": 8,
+    "local_single_page_pdfs": 8,
+    "remote_anchored_drafts": 8,
     "remote_canonical_scenes": 0,
-    "remote_photos": 1,
+    "remote_photos": 2,
     "remote_full_visual_pdf": 0,
-    "remote_single_page_draft_pdfs": 1
+    "remote_single_page_draft_pdfs": 2
   },
   "scenes": [
     {
@@ -51,7 +51,7 @@
     {
       "scene": "EN-058",
       "title": "Mobile phone shop",
-      "status": "planned"
+      "status": "digitally checked sample; anchored JSON, photograph and single PDF in Git draft paths"
     },
     {
       "scene": "EN-059",
@@ -64,21 +64,21 @@
       "status": "planned"
     }
   ],
-  "next_scene": "EN-058",
+  "next_scene": "EN-059",
   "local_bundle": {
-    "name": "Lingora_VIS-06_EN-051-057_samples.zip",
-    "bytes": 159971100,
-    "sha256": "e4b047ba498825c874ab9aa42cc07d7a96bdc4f938e9139220a5ccb3b8c6763a",
-    "git_blob": "1325ad5953df349ae9af1fc6d12474894a47f6c4",
-    "members": 45,
+    "name": "Lingora_VIS-06_EN-051-058_samples.zip",
+    "bytes": 198313834,
+    "sha256": "3954704d62c8f7421f3d61a17328bed8ac4a522055822c8e016bebfd3a65c8d1",
+    "git_blob": "6a66b42e3d2db3bad835fde827272cdd9f19b7de",
+    "members": 51,
     "crc": "pass"
   },
   "local_preview": {
-    "name": "Lingora_Volume-06_EN-051-057_Preview_A4.pdf",
-    "bytes": 33434868,
-    "sha256": "739e99ad16ad1c16da7d8914f5a83ddb1844cb365041d560378a6f46c496f621",
-    "git_blob": "bbaa4c55c215af0aa25125f69b40eaad4cb53295",
-    "pages": 7
+    "name": "Lingora_Volume-06_EN-051-058_Preview_A4.pdf",
+    "bytes": 38067463,
+    "sha256": "ffc6af0cca70f5f2b4313a10dcbd59430bca9bfa5311905df9651a288b830eac",
+    "git_blob": "42fef5477d713e207a8923d3bd591be148c91f5b",
+    "pages": 8
   },
   "assets": [
     {
@@ -297,28 +297,56 @@
       "sha256": "221c4ee1bb3f7756611d010dfb390986381e88555661f8a7e94e02d45a3e4c1a",
       "git_blob": "c36caef36436e54aa67223cb2335011c8cebb17e",
       "remote_path": null
+    },
+    {
+      "path": "photos/EN-058.png",
+      "bytes": 2346452,
+      "sha256": "5f2070f71638a3d965531cc07aafa36edbba297afeaa1b9d9c4fd661c7ae1f55",
+      "git_blob": "b90b28b3586e06c28b1eb53922615e844739aa51",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/photos/EN-058.png"
+    },
+    {
+      "path": "scenes/EN-058.json",
+      "bytes": 4194,
+      "sha256": "c5d6eab8e90559c6f98a1172ceb4a657c6f32d86600f22709b4148b5426114dc",
+      "git_blob": "0556cb5e462aa8b27bc4325245c232326feb1d64",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/EN-058.json"
+    },
+    {
+      "path": "render/EN-058.pdf",
+      "bytes": 4633550,
+      "sha256": "cd71eeaf58608e0dba679c0bf13ef8053adb476703f384b7953a9dabf011fc96",
+      "git_blob": "f1c93a98a4741e8d65e956a2947a31259f18510a",
+      "remote_path": "volumes/volume-06-social-and-practical-life/drafts/render/EN-058.pdf"
+    },
+    {
+      "path": "review/EN-058.png",
+      "bytes": 1333874,
+      "sha256": "8ffca0135a862200f348af2d9eb2412fe2582d84b2ad83dec9ad59c455396791",
+      "git_blob": "709579a9ffca08ac28e85a67baaaad31db6c4a5f",
+      "remote_path": null
     }
   ],
-  "qa_record": "docs/VIS-06-EN-057-QA.json",
+  "qa_record": "docs/VIS-06-EN-058-QA.json",
   "blockers": [
-    "Prior EN-051–056 photo/PDF remote binaries remain pending; EN-057 photo and single PDF are exact checked Git blobs in draft paths, not canonical assets. Full-volume PDF/ZIP durable GitHub release remains pending.",
+    "EN-051–056 photo/PDF remote binaries remain pending; EN-057–058 photos and single PDFs are exact Git blobs in draft paths, not canonical. Full-volume PDF/ZIP durable GitHub release remains pending.",
     "Whole-volume editorial, independent dictionary, physical print, applicable listening, rights/release and canonical pairing pending."
   ],
-  "next_task": "VIS-06 recover exact seven-scene ZIP, preserve all 45 members, produce independent EN-058 Mobile phone shop scene, match visible vocabulary, render and inspect.",
+  "next_task": "VIS-06 recover exact eight-scene ZIP, preserve all 51 members, produce independent EN-059 Birthday party scene, match visible vocabulary, render and inspect.",
   "previous_bundle": {
-    "name": "Lingora_VIS-06_EN-051-056_samples.zip",
-    "bytes": 124291219,
-    "sha256": "2f0551d8a80bd1d72bbd1af49aa684e74d2a2d2af46586db64e7549bfe5de12d",
-    "git_blob": "8ca7276a494e3913282073b4369ed6f8b9bd8a60",
-    "members": 39,
+    "name": "Lingora_VIS-06_EN-051-057_samples.zip",
+    "bytes": 159971100,
+    "sha256": "e4b047ba498825c874ab9aa42cc07d7a96bdc4f938e9139220a5ccb3b8c6763a",
+    "git_blob": "1325ad5953df349ae9af1fc6d12474894a47f6c4",
+    "members": 45,
     "crc": "pass"
   },
   "previous_preview": {
-    "name": "Lingora_Volume-06_EN-051-056_Preview_A4.pdf",
-    "bytes": 28160969,
-    "sha256": "f231aabdaa4ae5e916d26d9396e8fe0afb70784c5b52b5f6f315551a86018dcb",
-    "git_blob": "3c8b27b0855eb44ffaa7cccf9628ef28f30b2202",
-    "pages": 6
+    "name": "Lingora_Volume-06_EN-051-057_Preview_A4.pdf",
+    "bytes": 33434868,
+    "sha256": "739e99ad16ad1c16da7d8914f5a83ddb1844cb365041d560378a6f46c496f621",
+    "git_blob": "bbaa4c55c215af0aa25125f69b40eaad4cb53295",
+    "pages": 7
   },
   "qa_records": [
     "docs/VIS-06-EN-051-QA.json",
@@ -327,16 +355,17 @@
     "docs/VIS-06-EN-054-QA.json",
     "docs/VIS-06-EN-055-QA.json",
     "docs/VIS-06-EN-056-QA.json",
-    "docs/VIS-06-EN-057-QA.json"
+    "docs/VIS-06-EN-057-QA.json",
+    "docs/VIS-06-EN-058-QA.json"
   ],
   "library_readback": {
     "bundle": "byte-identical",
     "preview": "byte-identical",
     "single": {
-      "name": "Lingora_EN-057_Repair-shop_A4.pdf",
-      "bytes": 5231741,
-      "sha256": "659346a87c6644d8b85fd353a292eebbf58574c163eca404295f0cc69c4b4997",
-      "original_in_zip_sha256": "f067566b25ebd55c75004d57221f661ec1676f93785e854e2187748a9eb2afb2",
+      "name": "Lingora_EN-058_Mobile-phone-shop_A4.pdf",
+      "bytes": 4658539,
+      "sha256": "4be3e3400d270789bda3fa4d617b70d29cc21fb84f1f42fbc64d9f17ae19075f",
+      "original_in_zip_sha256": "cd71eeaf58608e0dba679c0bf13ef8053adb476703f384b7953a9dabf011fc96",
       "pixel_parity_scales": [
         1.7,
         2,

@@ -275,3 +275,15 @@ EN-057 exact draft assets (not canonical):
 | `volumes/volume-06-social-and-practical-life/drafts/render/EN-057.pdf` | 5206752 | f067566b25ebd55c75004d57221f661ec1676f93785e854e2187748a9eb2afb2 | d30f4ee63f4c87265e8a799764f3935318a3dd99 |
 
 Library checkpoint files: `Lingora_VIS-06_EN-051-057_samples.zip` (159971100 bytes, SHA-256 `e4b047ba498825c874ab9aa42cc07d7a96bdc4f938e9139220a5ccb3b8c6763a`, 45 members, CRC and exact readback pass) and `Lingora_Volume-06_EN-051-057_Preview_A4.pdf` (33434868 bytes, SHA-256 `739e99ad16ad1c16da7d8914f5a83ddb1844cb365041d560378a6f46c496f621`, seven pages, exact readback pass). No GitHub release or canonical promotion. See [checkpoint](VIS-06-CHECKPOINT.json).
+
+## VIS-06 — EN-058 Mobile phone shop, 2026-12-16
+
+EN-058 exact draft assets (not canonical):
+
+| Git path | Bytes | SHA-256 | Git blob |
+|---|---:|---|---|
+| `volumes/volume-06-social-and-practical-life/drafts/photos/EN-058.png` | 2346452 | 5f2070f71638a3d965531cc07aafa36edbba297afeaa1b9d9c4fd661c7ae1f55 | b90b28b3586e06c28b1eb53922615e844739aa51 |
+| `volumes/volume-06-social-and-practical-life/drafts/EN-058.json` | 4194 | c5d6eab8e90559c6f98a1172ceb4a657c6f32d86600f22709b4148b5426114dc | 0556cb5e462aa8b27bc4325245c232326feb1d64 |
+| `volumes/volume-06-social-and-practical-life/drafts/render/EN-058.pdf` | 4633550 | cd71eeaf58608e0dba679c0bf13ef8053adb476703f384b7953a9dabf011fc96 | f1c93a98a4741e8d65e956a2947a31259f18510a |
+
+Library checkpoint files: `Lingora_VIS-06_EN-051-058_samples.zip` (198313834 bytes, SHA-256 `3954704d62c8f7421f3d61a17328bed8ac4a522055822c8e016bebfd3a65c8d1`, 51 members, CRC and exact readback pass) and `Lingora_Volume-06_EN-051-058_Preview_A4.pdf` (38067463 bytes, SHA-256 `ffc6af0cca70f5f2b4313a10dcbd59430bca9bfa5311905df9651a288b830eac`, eight pages, exact readback pass). No GitHub release or canonical promotion. See [checkpoint](VIS-06-CHECKPOINT.json).

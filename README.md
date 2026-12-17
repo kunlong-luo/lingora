@@ -129,3 +129,7 @@ Six local digital pages EN-051–056; six matching anchored drafts in Git. Previ
 ## VIS-06 — EN-057 Repair shop, 2026-12-16
 
 Volume 06 digital sample coverage is 7/10; the broader curriculum has 57/60 reported visual scenes (not released or all independently accepted). EN-057 is digitally reviewed; its draft JSON, photo and single-page PDF are in Git. Exact seven-scene package and preview are saved in the owner's Library. Next EN-058. [Checkpoint](docs/VIS-06-CHECKPOINT.json) · [EN-057 QA](docs/VIS-06-EN-057-QA.json) · [Handoff](docs/handoffs/VIS-06.md).
+
+## VIS-06 — EN-058 Mobile phone shop, 2026-12-16
+
+Volume 06 digital sample coverage is 8/10; the broader curriculum has 58/60 reported visual scenes (not released or all independently accepted). EN-057–058 draft JSON, photos and single-page PDFs are in Git. Exact eight-scene package and preview saved and read back in the owner's Library. Next EN-059. [Checkpoint](docs/VIS-06-CHECKPOINT.json) · [EN-058 QA](docs/VIS-06-EN-058-QA.json) · [Handoff](docs/handoffs/VIS-06.md).

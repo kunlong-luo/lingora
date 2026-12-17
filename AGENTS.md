@@ -127,3 +127,7 @@ Six local digital pages EN-051–056; six matching anchored drafts in Git. Previ
 ## VIS-06 — EN-057 Repair shop, 2026-12-16
 
 Current VIS-06 checkpoint: EN-051–057 digital samples complete; EN-057 source and exact photo/PDF blobs in Git draft paths. Continue EN-058 only; preserve all 45 previous ZIP members and check SHA-256. Do not repeat EN-051–057 generation. VIS-04 blocked, VIS-05 suspended unchanged. See [Checkpoint](docs/VIS-06-CHECKPOINT.json) · [EN-057 QA](docs/VIS-06-EN-057-QA.json) · [Handoff](docs/handoffs/VIS-06.md).
+
+## VIS-06 — EN-058 Mobile phone shop, 2026-12-16
+
+Current VIS-06 checkpoint: EN-051–058 digital samples complete; EN-057–058 sources and exact photo/PDF blobs in Git draft paths. Continue EN-059 only; preserve all 51 previous ZIP members and check SHA-256. Do not regenerate EN-051–058. VIS-04 blocked, VIS-05 suspended unchanged. See [Checkpoint](docs/VIS-06-CHECKPOINT.json) · [EN-058 QA](docs/VIS-06-EN-058-QA.json) · [Handoff](docs/handoffs/VIS-06.md).
